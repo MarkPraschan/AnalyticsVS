@@ -16,7 +16,7 @@
     "Clarity’s homepage says free forever. The same product’s FAQ still lists 100,000 recorded sessions per project per day and 30-day replay retention.",
     "PostHog bills recordings after 5,000 free web replays per month. Heatmap ingest is free, but the free plan only captures heatmaps on up to three pages.",
     "At 20,000 watchable replays per month, Growth’s 20k Hotjar pack lists $119/month, while PostHog’s published bands add up to $67.50.",
-    "Pro and Enterprise Hotjar dollars are unpublished. The Hotjar directory snapshot is still the older Plus/Business daily-session table."
+    "Pro and Enterprise Hotjar dollars are unpublished. The Hotjar profile still lists older Plus and Business daily-session bands."
   ],
   "heroCta": {
     "toolId": "hotjar",

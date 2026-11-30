@@ -10,7 +10,7 @@ const { tool } = Astro.props;
 const { pricing } = tool.data;
 ---
 
-<div class="overflow-x-auto rounded-xl border border-border">
+<div class="table-scroll rounded-xl border border-border">
   {
     pricing.tiers && pricing.tiers.length > 0 ? (
       <table class="data-table w-full border-collapse text-sm">

@@ -67,7 +67,7 @@ function renderMarkdownTable(lines: string[]): string {
     .map((row) => `<tr>${row.map((cell) => `<td>${inlineMarkdown(cell)}</td>`).join('')}</tr>`)
     .join('')}</tbody>`;
 
-  return `<div class="article-table-wrap overflow-x-auto"><table>${head}${tableBody}</table></div>`;
+  return `<div class="article-table-wrap table-scroll"><table>${head}${tableBody}</table></div>`;
 }
 
 export function renderReviewMarkdown(source: string | undefined | null): string {

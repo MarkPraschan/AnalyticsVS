@@ -581,12 +581,19 @@
     }
   }
 
+  .table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+  }
+
   .article-table-wrap {
     @apply mb-6;
   }
 
   .article-table-wrap table {
-    @apply mb-0;
+    @apply mb-0 w-full;
   }
 
   .article-table-wrap th:first-child,
@@ -1100,18 +1107,33 @@
   }
 
   .source-cite__summary {
+    position: relative;
     display: inline-flex;
-    min-height: 2.75rem;
-    min-width: 2.75rem;
-    margin: -0.7rem -0.45rem;
+    height: 1.125rem;
+    width: 1.125rem;
+    margin: 0 0.15em;
+    padding: 0;
     align-items: center;
     justify-content: center;
     border: 0;
     background: transparent;
-    padding: 0;
     cursor: pointer;
-    vertical-align: middle;
+    vertical-align: text-bottom;
     color: var(--color-indigo);
+  }
+
+  .source-cite__summary::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    transform: translate(-50%, -50%);
+  }
+
+  .table-scroll .source-cite__summary::after {
+    display: none;
   }
 
   .source-cite__summary:focus-visible {

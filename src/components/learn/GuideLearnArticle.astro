@@ -10,6 +10,7 @@ import ToolShortlist from '../ToolShortlist.astro';
 import RelatedLinks from '../RelatedLinks.astro';
 import TableOfContents from '../TableOfContents.astro';
 import AffiliateDisclosure from '../AffiliateDisclosure.astro';
+import WhatWeMeasured from '../WhatWeMeasured.astro';
 import { getCollection } from 'astro:content';
 import { getEntryUpdatedDate } from '../../lib/contentDates';
 import { markdownHasAffiliateLinks, renderReviewMarkdown } from '../../lib/markdown';
@@ -17,6 +18,12 @@ import { getToolById, getToolsByIds, isAffiliateTool } from '../../lib/tools';
 import { SITE, formatDate } from '../../lib/site';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../lib/schema';
 import { oneSentenceHook, pickQuickAnswerFacts } from '../../lib/aeo';
+import {
+  buildMeasuredSection,
+  collectEvidenceToolIds,
+  insertMeasuredToc,
+  isBestOfOrAlternativesPage,
+} from '../../lib/measured';
 
 interface Props {
   guide: CollectionEntry<'guides'>;
@@ -34,6 +41,10 @@ const titleHook = guide.data.answerUnderTitle?.trim()
   : oneSentenceHook(guide.data.description);
 
 const comparisons = await getCollection('comparisons');
+const [benchmarks, allTools] = await Promise.all([
+  getCollection('benchmarks'),
+  getCollection('tools'),
+]);
 const relatedComparisons = guide.data.relatedComparisons.flatMap((id) => {
   const comparison = comparisons.find((entry) => entry.id === id);
   return comparison ? [comparison] : [];
@@ -67,7 +78,25 @@ const quickAnswerFacts = pickQuickAnswerFacts(
   5,
 );
 
-const tocHeadings = [
+const measured = isBestOfOrAlternativesPage(guide.data.slug)
+  ? buildMeasuredSection(
+      collectEvidenceToolIds({
+        relatedTools: guide.data.relatedTools,
+        toolShortlist: guide.data.toolShortlist,
+        heroCtaToolId: guide.data.heroCta?.toolId,
+      }),
+      benchmarks,
+      allTools,
+    )
+  : null;
+
+const howToChooseIndex = guide.data.sections.findIndex((section) => section.id === 'how-to-choose');
+const sectionsBeforeChoose =
+  howToChooseIndex === -1 ? guide.data.sections : guide.data.sections.slice(0, howToChooseIndex);
+const sectionsFromChoose =
+  howToChooseIndex === -1 ? [] : guide.data.sections.slice(howToChooseIndex);
+
+const tocHeadings = insertMeasuredToc([
   ...guide.data.sections
     .filter((section) => section.inToc !== false)
     .map((section) => ({
@@ -78,7 +107,7 @@ const tocHeadings = [
   ...((guide.data.faq?.length ?? 0) > 0
     ? [{ depth: 2 as const, slug: 'faq', text: 'FAQ' }]
     : []),
-];
+], Boolean(measured));
 
 const schema = [
   buildArticleSchema({
@@ -179,7 +208,28 @@ const hasAffiliateCtas =
       }
 
       {
-        guide.data.sections.map((section) => (
+        sectionsBeforeChoose.map((section) => (
+          <>
+            <section id={section.id} class="mt-10">
+              <h2 class="article-heading">{section.title}</h2>
+              <div class="prose-content review-prose mt-4" set:html={renderReviewMarkdown(section.content)} />
+            </section>
+            {heroCtaTool && heroCtaAfterId === section.id && (
+              <ArticleSolutionCta
+                tool={heroCtaTool}
+                headline={guide.data.heroCta?.headline}
+                note={guide.data.heroCta?.note}
+                label={guide.data.heroCta?.label}
+              />
+            )}
+          </>
+        ))
+      }
+
+      {measured && <WhatWeMeasured model={measured} />}
+
+      {
+        sectionsFromChoose.map((section) => (
           <>
             <section id={section.id} class="mt-10">
               <h2 class="article-heading">{section.title}</h2>

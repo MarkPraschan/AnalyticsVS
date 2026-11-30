@@ -4,6 +4,7 @@ import ArticleLayout from '../../layouts/ArticleLayout.astro';
 import ArticleSolutionCta from '../ArticleSolutionCta.astro';
 import ComparisonCard from '../ComparisonCard.astro';
 import LearnBenchmarkMatrix from '../LearnBenchmarkMatrix.astro';
+import WhatWeMeasured from '../WhatWeMeasured.astro';
 import QuickAnswerCallout from '../QuickAnswerCallout.astro';
 import ToolMark from '../ToolMark.astro';
 import ToolShortlist from '../ToolShortlist.astro';
@@ -18,6 +19,12 @@ import { SITE, formatCategory, formatDate } from '../../lib/site';
 import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../lib/schema';
 import { oneSentenceHook, pickQuickAnswerFacts } from '../../lib/aeo';
 import type { BenchmarkEntry } from '../../lib/benchmarks';
+import {
+  buildMeasuredSection,
+  collectEvidenceToolIds,
+  insertMeasuredToc,
+  isBestOfOrAlternativesPage,
+} from '../../lib/measured';
 
 interface Props {
   post: CollectionEntry<'learn'>;
@@ -95,7 +102,25 @@ const matrixRows = post.data.relatedBenchmarks
       (b.benchmark.data.metrics?.transferSizeBytes ?? Number.POSITIVE_INFINITY),
   );
 
-const tocHeadings = [
+const measured = isBestOfOrAlternativesPage(post.data.slug)
+  ? buildMeasuredSection(
+      collectEvidenceToolIds({
+        relatedTools: post.data.relatedTools,
+        toolShortlist: post.data.toolShortlist,
+        heroCtaToolId: post.data.heroCta?.toolId,
+      }),
+      benchmarks,
+      allTools,
+    )
+  : null;
+
+const howToChooseIndex = post.data.sections.findIndex((section) => section.id === 'how-to-choose');
+const sectionsBeforeChoose =
+  howToChooseIndex === -1 ? post.data.sections : post.data.sections.slice(0, howToChooseIndex);
+const sectionsFromChoose =
+  howToChooseIndex === -1 ? [] : post.data.sections.slice(howToChooseIndex);
+
+const tocHeadings = insertMeasuredToc([
   ...(matrixRows.length > 0
     ? [{ depth: 2 as const, slug: 'performance-matrix', text: 'Performance matrix' }]
     : []),
@@ -109,7 +134,7 @@ const tocHeadings = [
   ...((post.data.faq?.length ?? 0) > 0
     ? [{ depth: 2 as const, slug: 'faq', text: 'FAQ' }]
     : []),
-];
+], Boolean(measured));
 
 const schema = [
   buildArticleSchema({
@@ -231,7 +256,28 @@ const hasAffiliateCtas =
       }
 
       {
-        post.data.sections.map((section) => (
+        sectionsBeforeChoose.map((section) => (
+          <>
+            <section id={section.id} class="mt-10">
+              <h2 class="article-heading">{section.title}</h2>
+              <div class="prose-content review-prose mt-4" set:html={renderReviewMarkdown(section.content)} />
+            </section>
+            {heroCtaTool && heroCtaAfterId === section.id && (
+              <ArticleSolutionCta
+                tool={heroCtaTool}
+                headline={post.data.heroCta?.headline}
+                note={post.data.heroCta?.note}
+                label={post.data.heroCta?.label}
+              />
+            )}
+          </>
+        ))
+      }
+
+      {measured && <WhatWeMeasured model={measured} />}
+
+      {
+        sectionsFromChoose.map((section) => (
           <>
             <section id={section.id} class="mt-10">
               <h2 class="article-heading">{section.title}</h2>

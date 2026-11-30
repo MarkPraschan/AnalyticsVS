@@ -91,6 +91,7 @@ Guides use the same URL space and the same writing rules as Learn posts (`answer
 - Index: `/compare/` auto-lists every comparison. Header nav already includes Comparisons.
 - Sitemap lastmod uses the comparison file plus its tool + review JSON.
 - Do not duplicate an existing pair (check `src/content/comparisons/` and `todo-comparisons.md`).
+- **Lead with first-party evidence.** After the quick answer (and before Who should pick which / How to choose), render `WhatWeMeasured` from recorded rows in `src/content/benchmarks/` only. Alternatives pages and best-of guides use the same component. Tool profiles show it when that tool has a recorded bench. Never invent or estimate script weight, load time, cookies, or request counts. If a mentioned tool has no recorded bench, omit the row and say so in the PR, not in invented copy. Takeaway copy is one expert-friend sentence from the measured bytes/ms. Cite: `Based on [our own benchmark](/benchmarks/) as of Month Dayth, Year.`
 
 Tool profiles: `src/content/tools/*.json` + optional `src/content/tool-reviews/*.json` → `/tools/[slug]/`.
 
@@ -147,7 +148,7 @@ Internal links, `mailto:`, and non-tool externals (social, GitHub, Better Launch
 - Feature presence (`heatmaps`, `cookieless`, …) must match `src/content/tools/<id>.json` **or** a vendor page you opened **today**. If they disagree, say so, follow the vendor page for the article, and flag the JSON snapshot as stale — do not silently pick the more convenient number.
 - Prices: keep `checkedOn` as an ISO day in data. In Learn prose, the sentence states the dollar amount with no “last we checked” / “about” hedge, and the tooltip uses “Based on Vendor's website as of Month Dayth, Year.” Never invent a tier.
 - Tool reviews already have `sources[]` `{ label, url, checkedOn }`. When you change a price/feature, update `checkedOn` to today.
-- Benchmarks: only published recorded metrics from `src/content/benchmarks/`.
+- Benchmarks: only published recorded metrics from `src/content/benchmarks/`. Comparison, alternatives, and best-of pages must surface those numbers in **What we measured** (`src/components/WhatWeMeasured.astro`) before How to choose. Do not fill cookie, request, or Lighthouse columns the fixture does not record.
 
 ## Build, preview, link-check, IndexNow
 

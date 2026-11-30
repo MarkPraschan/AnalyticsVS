@@ -11,7 +11,7 @@
     "postbuild": "node scripts/indexnow.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "test": "node --experimental-strip-types --test src/lib/toolOutbound.test.ts src/lib/site.test.ts",
+    "test": "node --experimental-strip-types --test src/lib/toolOutbound.test.ts src/lib/site.test.ts src/lib/measured.test.ts",
     "preview": "astro preview",
     "astro": "astro",
     "benchmark:install": "playwright install chromium",

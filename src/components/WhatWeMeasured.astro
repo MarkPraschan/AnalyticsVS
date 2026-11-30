@@ -1,0 +1,31 @@
+---
+import LearnBenchmarkMatrix from './LearnBenchmarkMatrix.astro';
+import SourceCite from './SourceCite.astro';
+import type { MeasuredSectionModel } from '../lib/measured';
+
+interface Props {
+  model: MeasuredSectionModel;
+}
+
+const { model } = Astro.props;
+const matrixRows = model.rows.map(({ benchmark, tool, label }) => ({
+  benchmark,
+  tool,
+  label,
+}));
+---
+
+<section id="what-we-measured" class="mt-10">
+  <h2 class="article-heading">What we measured</h2>
+  <p class="mt-3 text-base leading-relaxed text-fg">
+    {model.takeaway}
+    <SourceCite note={model.citeNote} />
+  </p>
+  <div class="mt-4">
+    <LearnBenchmarkMatrix rows={matrixRows} />
+  </div>
+</section>
+
+<script>
+  import '../scripts/source-cite.client.ts';
+</script>

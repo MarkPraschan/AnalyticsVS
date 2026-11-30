@@ -102,7 +102,7 @@
   }
 
   [id] {
-    scroll-margin-top: 100px;
+    scroll-margin-top: 7rem;
   }
 
   a {
@@ -575,6 +575,35 @@
     & td {
       @apply border border-border bg-base px-3 py-2;
     }
+
+    & p:has(+ .article-table-wrap) {
+      @apply mb-3 font-mono text-xs leading-relaxed text-muted;
+    }
+  }
+
+  .article-table-wrap {
+    @apply mb-6;
+  }
+
+  .article-table-wrap table {
+    @apply mb-0;
+  }
+
+  .article-table-wrap th:first-child,
+  .article-table-wrap td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    box-shadow: 1px 0 0 var(--color-border);
+  }
+
+  .article-table-wrap th:first-child {
+    z-index: 2;
+    background: var(--color-surface-raised);
+  }
+
+  .article-table-wrap td:first-child {
+    background: var(--color-base);
   }
 
   .data-table {
@@ -841,7 +870,7 @@
   }
 
   .quick-answer-callout {
-    @apply rounded-xl p-5 shadow-sm sm:p-6;
+    @apply rounded-xl p-4 shadow-sm sm:p-5;
     border: 1px solid transparent;
     background:
       linear-gradient(
@@ -863,10 +892,10 @@
   }
 
   .quick-answer-callout__body {
-    @apply mt-3 max-w-none text-base leading-relaxed text-fg/90;
+    @apply mt-2 max-w-none text-base leading-relaxed text-fg/90;
 
     & p {
-      @apply m-0;
+      @apply mb-2 last:mb-0;
     }
 
     & strong {
@@ -874,42 +903,28 @@
     }
   }
 
-  .key-takeaways {
-    @apply mt-10 rounded-xl p-5 shadow-sm sm:p-6;
-    border: 1px solid transparent;
-    background:
-      linear-gradient(
-        135deg in oklab,
-        color-mix(in oklab, var(--color-indigo) 6%, var(--color-surface)) 0%,
-        color-mix(in oklab, #fb923c 10%, var(--color-surface)) 100%
-      )
-      padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-indigo) 40%, #fb923c) border-box;
-  }
-
-  .key-takeaways__heading {
-    @apply font-heading text-lg font-semibold text-fg;
-  }
-
-  .key-takeaways__list {
-    @apply mt-4 grid gap-3;
-  }
-
-  .key-takeaways__item {
-    @apply flex items-start gap-3 text-sm leading-relaxed text-fg;
-  }
-
-  .key-takeaways__icon {
-    @apply mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-white;
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
+  .quick-answer-facts {
+    @apply mt-3 list-disc space-y-1 pl-5 text-sm leading-snug text-fg;
   }
 
   .article-solution-cta {
-    @apply mt-10 grid gap-5 rounded-xl border border-border bg-base p-5 shadow-sm sm:grid-cols-[1fr_min(18rem,100%)] sm:items-start sm:p-6;
+    @apply mt-4 rounded-xl border border-border bg-base p-4 shadow-sm;
   }
 
   .article-solution-cta--compact {
-    @apply mt-0 grid-cols-1 p-4;
+    @apply mt-0 p-3;
+  }
+
+  .article-pick-row {
+    @apply flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4;
+  }
+
+  .article-pick-row__reason {
+    @apply truncate text-sm leading-snug text-muted;
+  }
+
+  .article-pick-row .btn-primary {
+    @apply w-auto whitespace-nowrap;
   }
 
   .learn-sidebar {
@@ -934,7 +949,7 @@
   }
 
   .learn-hero {
-    min-height: 18rem;
+    min-height: 0;
   }
 
   .learn-hero__scrim {
@@ -1321,8 +1336,40 @@
     @apply relative inline-flex w-0 min-h-11 flex-1 items-center justify-center gap-2 px-4 py-4 text-center text-sm font-semibold text-neutral-900 no-underline transition hover:bg-surface-raised hover:text-neutral-900;
   }
 
+  .toc-list {
+    @apply space-y-1 text-sm;
+  }
+
   .toc-link {
-    @apply relative block py-0.5 pl-3 text-muted no-underline transition hover:text-indigo-dark;
+    @apply relative block truncate py-0.5 pl-3 text-muted no-underline transition hover:text-indigo-dark;
+  }
+
+  .toc-disclosure {
+    @apply mb-2 rounded-xl border border-border bg-base p-0 shadow-sm;
+  }
+
+  .toc-disclosure__summary {
+    @apply flex min-h-11 cursor-pointer list-none items-center px-4 font-heading text-sm font-semibold text-fg [&::-webkit-details-marker]:hidden;
+  }
+
+  .toc-disclosure nav {
+    @apply border-t border-border px-4 py-3;
+  }
+
+  .faq-list {
+    @apply mt-4 divide-y divide-border rounded-xl border border-border bg-base;
+  }
+
+  .faq-item {
+    @apply p-0;
+  }
+
+  .faq-item__summary {
+    @apply flex min-h-11 cursor-pointer list-none items-center px-4 py-3 font-heading text-sm font-semibold text-fg [&::-webkit-details-marker]:hidden;
+  }
+
+  .faq-item__answer {
+    @apply m-0 px-4 pb-3 text-sm leading-relaxed text-muted;
   }
 
   .toc-link::before {

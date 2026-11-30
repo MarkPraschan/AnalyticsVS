@@ -1,4 +1,6 @@
 ---
+import { articleTocLabel, isArticleTocSlug } from '../lib/aeo';
+
 interface Heading {
   depth: number;
   slug: string;
@@ -12,30 +14,55 @@ interface Props {
    * sticky would overlay stacked content. Disable when the parent column is already sticky.
    */
   sticky?: boolean;
+  /** Sidebar rail (default) or a collapsed disclosure for viewports below lg. */
+  variant?: 'sidebar' | 'disclosure';
+  /** Drop Quick answer, Key takeaways, Solution, Related*, and Sources entries. */
+  skipMeta?: boolean;
 }
 
-const { headings, sticky = true } = Astro.props;
-const filtered = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+const { headings, sticky = true, variant = 'sidebar', skipMeta = false } = Astro.props;
+const filtered = headings
+  .filter((h) => h.depth >= 2 && h.depth <= 3)
+  .filter((h) => (skipMeta ? isArticleTocSlug(h.slug) : true))
+  .map((h) => ({ ...h, text: skipMeta ? articleTocLabel(h.text) : h.text }));
+const isDisclosure = variant === 'disclosure';
 ---
 
 {
   filtered.length > 0 && (
-    <nav
-      class:list={['card', sticky && 'lg:sticky lg:top-28']}
-      aria-label="Table of contents"
-      data-toc
-    >
-      <p class="label-mono mb-3">On this page</p>
-      <ul class="space-y-2 text-sm">
-        {filtered.map((heading) => (
-          <li class:list={[heading.depth === 3 && 'ml-3']}>
-            <a href={`#${heading.slug}`} class="toc-link" data-toc-link>
-              {heading.text}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
+    isDisclosure ? (
+      <details class="toc-disclosure lg:hidden" data-toc>
+        <summary class="toc-disclosure__summary">On this page</summary>
+        <nav aria-label="On this page">
+          <ul class="toc-list">
+            {filtered.map((heading) => (
+              <li class:list={[heading.depth === 3 && 'ml-3']}>
+                <a href={`#${heading.slug}`} class="toc-link" data-toc-link>
+                  {heading.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </details>
+    ) : (
+      <nav
+        class:list={['card toc-rail', sticky && 'lg:sticky lg:top-28']}
+        aria-label="On this page"
+        data-toc
+      >
+        <p class="label-mono mb-3">On this page</p>
+        <ul class="toc-list">
+          {filtered.map((heading) => (
+            <li class:list={[heading.depth === 3 && 'ml-3']}>
+              <a href={`#${heading.slug}`} class="toc-link" data-toc-link>
+                {heading.text}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
   )
 }
 
@@ -45,16 +72,23 @@ const filtered = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
   function initTableOfContents() {
     tocObserver?.disconnect();
 
-    const nav = document.querySelector('[data-toc]');
-    if (!nav) return;
+    const navs = [...document.querySelectorAll('[data-toc]')];
+    if (!navs.length) return;
 
-    const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-toc-link]')];
-    const headings = links
-      .map((link) => {
-        const id = link.getAttribute('href')?.slice(1);
-        return id ? document.getElementById(id) : null;
-      })
-      .filter((heading): heading is HTMLElement => heading != null);
+    const links = navs.flatMap((nav) => [
+      ...nav.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'),
+    ]);
+    const headings = [
+      ...new Map(
+        links
+          .map((link) => {
+            const id = link.getAttribute('href')?.slice(1);
+            const el = id ? document.getElementById(id) : null;
+            return el ? ([el.id, el] as const) : null;
+          })
+          .filter((pair): pair is readonly [string, HTMLElement] => pair != null),
+      ).values(),
+    ];
 
     if (!headings.length) return;
 
@@ -80,7 +114,7 @@ const filtered = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
           setActive(visible[0].target.id);
         }
       },
-      { rootMargin: '-100px 0px -66% 0px', threshold: 0 },
+      { rootMargin: '-7rem 0px -66% 0px', threshold: 0 },
     );
 
     headings.forEach((heading) => tocObserver?.observe(heading));

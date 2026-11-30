@@ -92,7 +92,7 @@ const schema = [
 >
   {
     guide.data.featuredImage ? (
-      <header slot="header" class="learn-hero relative mb-10 overflow-hidden rounded-2xl border-4 border-white shadow-sm">
+      <header slot="header" class="learn-hero relative mb-6 overflow-hidden rounded-2xl border-4 border-white shadow-sm">
         <img
           src={guide.data.featuredImage}
           alt={guide.data.featuredImageAlt ?? ''}
@@ -103,11 +103,11 @@ const schema = [
           fetchpriority="high"
         />
         <div class="learn-hero__scrim rounded-none absolute inset-0" aria-hidden="true" />
-        <div class="relative max-w-xl px-5 py-8 sm:px-10 sm:py-12">
+        <div class="relative max-w-xl px-5 py-6 sm:px-10 sm:py-8">
           <div class="rounded-xl bg-base/95 p-5 shadow-sm sm:bg-transparent sm:p-0 sm:shadow-none">
             <p class="label-mono text-gradient-secondary">Guides · Written by {SITE.author}</p>
             <h1 class="heading-lg mt-3 text-gradient-primary">{guide.data.title}</h1>
-            <p class="page-intro mt-4">{guide.data.description}</p>
+            <p class="page-intro mt-3">{guide.data.description}</p>
             <div class="mt-4">
               <LastUpdated date={updatedDate} />
             </div>
@@ -121,7 +121,9 @@ const schema = [
     )
   }
 
-  <div class="mt-10 grid gap-10 lg:grid-cols-[1fr_240px]">
+  <TableOfContents headings={tocHeadings} variant="disclosure" skipMeta />
+
+  <div class="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
     <div class="min-w-0">
       {
         guide.data.sections.map((section) => (
@@ -190,7 +192,7 @@ const schema = [
       </section>
     </div>
     <aside class="hidden lg:block">
-      <TableOfContents headings={tocHeadings} />
+      <TableOfContents headings={tocHeadings} skipMeta />
     </aside>
   </div>
 </ArticleLayout>

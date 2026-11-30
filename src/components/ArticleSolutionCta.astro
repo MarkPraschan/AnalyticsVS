@@ -13,8 +13,7 @@ interface Props {
 
 const {
   tool,
-  headline = 'Get better results, faster',
-  note,
+  headline,
   label,
   compact = false,
 } = Astro.props;
@@ -28,28 +27,16 @@ const ctaLabel = label ?? `Get started with ${tool.data.name}`;
   id={compact ? undefined : 'solution-cta'}
   class:list={['article-solution-cta', compact && 'article-solution-cta--compact']}
 >
-  {
-    !compact && (
-      <div class="min-w-0">
-        <p class="label-mono text-gradient-secondary">Solution</p>
-        <h2 class="mt-2 font-heading text-xl font-semibold text-fg">{headline}</h2>
-        {note && <p class="mt-2 text-sm leading-relaxed text-muted">{note}</p>}
-        <p class="mt-3 text-sm text-muted">
-          Read the{' '}
-          <a href={`/tools/${tool.data.slug}/`}>{tool.data.name} profile</a> on AnalyticsVS, or
-          open the vendor site from the button.
-        </p>
-      </div>
-    )
-  }
   <AffiliateCTA
     name={tool.data.name}
     url={visitUrl}
     affiliate={affiliate}
     label={ctaLabel}
     tool={tool.data}
+    reason={compact ? undefined : headline}
+    layout={compact ? 'stack' : 'row'}
     flush
     placement="article_cta"
   />
-  {affiliate && <AffiliateDisclosure class={compact ? 'mt-2' : 'sm:col-span-2'} />}
+  {affiliate && <AffiliateDisclosure class="mt-2" />}
 </section>

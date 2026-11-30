@@ -6,13 +6,35 @@
   "publishedOn": "2026-10-18",
   "category": "how-to",
   "status": "published",
+  "featuredImage": "/learn/setup-events-ga4.jpg",
   "quickAnswer": "In GA4, start with enhanced measurement for automatic pageviews and scrolls, then add custom events only for decisions you actually review. Mark the critical ones as key events (conversions). Prefer a short, stable naming taxonomy over dozens of noisy tags fired from Google Tag Manager.",
   "keyTakeaways": [
-    "GA4 standard properties cost $0, but consent mode, Ads linking, and taxonomy work are not free in operator time.",
-    "Enhanced measurement covers many marketing sites without custom code. Add custom events only when a dashboard or experiment depends on them.",
-    "Duplicate tags (GTM plus hard-coded gtag) are a common reason event volume doubles overnight.",
+    "Standard GA4 properties cost $0. Consent Mode, Ads linking, and taxonomy work still cost operator time.",
+    "Duplicate tags (Google Tag Manager plus hard-coded gtag) are a common reason event volume doubles overnight.",
     "GA4 event counts are not comparable to Plausible pageviews or Fathom pageviews as if they were the same metric.",
-    "When the job is product funnels or feature flags, PostHog is the usual graduation path; when the job is privacy-first traffic, see Plausible or Fathom."
+    "When the job is product funnels or feature flags, PostHog is the usual graduation path. When the job is privacy-first traffic, see Plausible or Fathom."
+  ],
+  "heroCta": {
+    "toolId": "fathom",
+    "headline": "Want traffic plus a few goals, not a GA4 taxonomy?",
+    "note": "If enhanced measurement and key events feel like overkill, Fathom is a cookieless paid dashboard from $15/month at 100,000 pageviews, with a GA4 history importer on every plan. Referred customers get $10 off their first invoice.",
+    "label": "Try Fathom",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "When GA4 is more than you need",
+  "faq": [
+    {
+      "question": "What should I enable first in GA4?",
+      "answer": "After the GA4 tag is live, turn on enhanced measurement for pageviews, outbound clicks, and site search when configured. That covers many marketing sites before you write custom capture code."
+    },
+    {
+      "question": "What is a key event in GA4?",
+      "answer": "Key events are the conversions GA4 uses in exploration and Google Ads when linked. Mark signup, purchase, and other success events as key events. You can keep the list small even if you do not run ads."
+    },
+    {
+      "question": "When is GA4 overkill for events?",
+      "answer": "When nobody opens explorations, you only need traffic plus a few goals, or consent banners are the main pain. Privacy-first tools such as Plausible ($9/month at 10,000 pageviews) or Fathom ($15/month at 100,000 pageviews) are simpler. Product teams often graduate to PostHog for in-app funnels."
+    }
   ],
   "relatedComparisons": [
     "google-analytics-vs-plausible",
@@ -42,59 +64,64 @@
     {
       "href": "/tools/google-analytics-4/",
       "label": "GA4 profile"
+    },
+    {
+      "href": "/compare/google-analytics-vs-plausible/",
+      "label": "GA4 vs Plausible"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "GA4 vs PostHog"
+    },
+    {
+      "href": "/learn/setup-events-plausible-fathom/",
+      "label": "Events in Plausible and Fathom"
     }
   ],
-  "faq": [
+  "toolShortlist": [
     {
-      "question": "What should I enable first in GA4?",
-      "answer": "After the GA4 tag is live, turn on enhanced measurement for pageviews, outbound clicks, and site search when configured. That covers many marketing sites before you write custom capture code."
+      "toolId": "google-analytics-4",
+      "bestFor": "Teams that need Google Ads, Search Console, Looker Studio, or BigQuery and can live inside a short key-event list."
     },
     {
-      "question": "What is a key event in GA4?",
-      "answer": "Key events are the conversions GA4 uses in exploration and Google Ads when linked. Mark signup, purchase, and other success events as key events. You can keep the list small even if you do not run ads."
+      "toolId": "fathom",
+      "bestFor": "Marketing sites that want cookieless traffic plus a few named conversions, with a GA4 importer if you are leaving Google."
     },
     {
-      "question": "When is GA4 overkill for events?",
-      "answer": "When nobody opens explorations, you only need traffic plus a few goals, or consent banners are the main pain. Privacy-first tools such as Plausible ($9/month at 10k pageviews) or Fathom ($15/month at 100k pageviews) are simpler. Product teams often graduate to PostHog for in-app funnels."
+      "toolId": "posthog",
+      "bestFor": "Product teams that need in-app funnels, replay, or flags rather than a marketing event taxonomy."
     }
   ],
   "sections": [
     {
-      "id": "how-to-choose",
-      "title": "When GA4 is the right path",
-      "content": "GA4 is the default when your stack already lives inside Google’s ads and reporting tools.\n\nStay on [GA4](/tools/google-analytics-4/) when you bid on conversions in Google Ads, export to BigQuery, or rely on Search Console and Looker Studio workflows. Standard GA4 properties are **$0**.\n\nSwitch or supplement when consent banners, unused dashboards, or script weight are the pain. [Plausible](/tools/plausible/) Starter is **$9/month** at **10k** pageviews with a **30-day trial** and no card. [Fathom](/tools/fathom/) starts at **$15/month** at **100k** pageviews and includes a GA4 history importer on every plan.\n\nUse [PostHog](/tools/posthog/) when weekly meetings need product funnels, replay, or flags. The Cloud free tier includes about **1 million analytics events** per month (checked **November 30th, 2026**).\n\nUse [DataFast](/tools/datafast/) when Stripe channel revenue is the question, not GA explorations.\n\nSee [GA4 vs Plausible](/compare/google-analytics-vs-plausible/) and [GA4 vs PostHog](/compare/google-analytics-vs-posthog/).",
-      "inToc": true
-    },
-    {
       "id": "start-here",
-      "title": "Start with enhanced measurement",
-      "content": "After the GA4 tag is installed, turn on **enhanced measurement** for the basics: pageviews, outbound clicks, file downloads where applicable, and site search when configured.\n\nThat covers many marketing sites without custom code. Only add custom events when a dashboard, ad optimization, or experiment depends on them, such as signup submit, pricing CTA, download, or purchase.\n\nIn Admin → Data streams → your web stream → Enhanced measurement, confirm each toggle matches what you will actually look at. Turning everything on creates noise.",
-      "inToc": true
+      "title": "Start here",
+      "inToc": true,
+      "content": "To set up events in Google Analytics 4, install the tag, turn on enhanced measurement, add a short custom event list, mark key events, and QA in DebugView before you trust reports.{{cite:Based on [Google](https://support.google.com/analytics/answer/9267735)'s documentation as of November 30th, 2026.}} Standard GA4 properties are **$0**.\n\nAfter the GA4 tag is installed, turn on enhanced measurement for the basics: pageviews, outbound clicks, file downloads where applicable, and site search when configured. That covers many marketing sites without custom code. Only add custom events when a dashboard, ad optimization, or experiment depends on them, such as signup submit, pricing CTA, download, or purchase.\n\nIn Admin → Data streams → your web stream → Enhanced measurement, confirm each toggle matches what you will actually look at. Turning everything on creates noise."
     },
     {
       "id": "custom-events",
-      "title": "Custom events that stay useful",
-      "content": "Use stable names such as `signup_completed`, not `btn_click_hero_2`.\n\nAttach a few parameters (plan, location, value), not twenty. Send events via gtag, Google Tag Manager, or your framework’s analytics helper, and keep one owner for the event list.\n\nQA in **DebugView** (Admin → DebugView with debug mode on) before you trust exploration reports or mark conversions. Fire each new event once in staging with a known test session.",
-      "inToc": true
+      "title": "Custom events",
+      "inToc": true,
+      "content": "Use stable names such as `signup_completed`, not `btn_click_hero_2`.\n\nAttach a few parameters (plan, location, value), not twenty. Send events via gtag, Google Tag Manager, or your framework’s analytics helper, and keep one owner for the event list.\n\nQA in DebugView (Admin → DebugView with debug mode on) before you trust exploration reports or mark conversions. Fire each new event once in staging with a known test session."
     },
     {
       "id": "key-events",
-      "title": "Mark conversions as key events",
-      "content": "In GA4, mark the events that define success as **key events** (the UI formerly called these conversions).\n\nKey events power conversion reporting and Google Ads optimization when Ads is linked. If you do not run ads, you still benefit from a short key-event list for cleaner exploration reports.\n\nDo not mark every enhanced-measurement click as a key event. Pick the handful that match weekly decisions.",
-      "inToc": true
+      "title": "Key events",
+      "inToc": true,
+      "content": "In GA4, mark the events that define success as **key events** (the UI formerly called these conversions).\n\nKey events power conversion reporting and Google Ads optimization when Ads is linked. If you do not run ads, you still benefit from a short key-event list for cleaner exploration reports.\n\nDo not mark every enhanced-measurement click as a key event. Pick the handful that match weekly decisions."
     },
     {
       "id": "pitfalls",
       "title": "Common pitfalls",
-      "content": "Most GA4 event headaches come from install and governance mistakes, not from the event API itself.\n\n- **Duplicate tags** (GTM plus hard-coded gtag) double-count hits.\n- **Consent mode misconfiguration** can change event volume overnight when defaults or regions shift.\n- **Autocapture-style GTM clutter** with no owners produces dozens of unused events.\n- **Comparing GA4 counts to Plausible or Fathom pageviews** as if they were the same metric misleads stakeholders. Definitions differ.\n\nFor when GA4 is overkill, read [GA4 vs Plausible](/compare/google-analytics-vs-plausible/). For product depth, see [GA4 vs PostHog](/compare/google-analytics-vs-posthog/). For leaving GA while keeping history, see [migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/).",
-      "inToc": true
+      "inToc": true,
+      "content": "Most GA4 event headaches come from install and governance mistakes, not from the event API itself.\n\n- Duplicate tags (Google Tag Manager plus hard-coded gtag) double-count hits.\n- Consent Mode misconfiguration can change event volume overnight when defaults or regions shift.\n- Autocapture-style Google Tag Manager clutter with no owners produces dozens of unused events.\n- Comparing GA4 counts to Plausible or Fathom pageviews as if they were the same metric misleads stakeholders. Definitions differ.\n\nFor leaving GA while keeping history, see [migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/). For the vocabulary, see [what are analytics events?](/learn/what-are-analytics-events/)."
     },
     {
-      "id": "sources-checked",
-      "title": "Sources checked",
-      "content": "GA4 enhanced measurement and key events follow [Google Analytics documentation](https://support.google.com/analytics/answer/9267735). Alternatives priced **November 30th, 2026**:\n\n- GA4 standard property. **$0** (see [Google Analytics cost](/learn/google-analytics-cost/))\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews\n- [PostHog pricing](https://posthog.com/pricing). **1M analytics events/month** free allowance\n- Directory profiles for [GA4](/tools/google-analytics-4/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/)",
-      "inToc": false
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/) and keep the event list short. Standard properties are $0. Limits and hidden costs are in [Is Google Analytics free?](/learn/google-analytics-cost/).\n\nIf you mainly want cookieless traffic plus a few goals, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial, and includes a GA4 history importer on every plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} Use [Plausible](/tools/plausible/) instead if you already prefer that dashboard. The Starter plan is **$9/month** for up to 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\nIf weekly meetings need product funnels, replay, or flags, use [PostHog](/tools/posthog/). PostHog Cloud includes **1 million analytics events** and **5,000 session recordings** free every month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nIf you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. See [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nSee [GA4 vs Plausible](/compare/google-analytics-vs-plausible/) and [GA4 vs PostHog](/compare/google-analytics-vs-posthog/)."
     }
-  ],
-  "featuredImage": "/learn/setup-events-ga4.jpg"
+  ]
 }

@@ -6,13 +6,36 @@
   "publishedOn": "2026-10-19",
   "category": "how-to",
   "status": "published",
+  "featuredImage": "/learn/setup-events-posthog.jpg",
   "quickAnswer": "PostHog can autocapture many clicks, but durable product analytics still needs a small set of named custom events plus identify after login. Load the full web SDK inside your product app where funnels and retention matter. On a lightweight marketing site that only needs pageviews, prefer Plausible or Fathom (or a thinner PostHog config) and reserve PostHog for the app.",
   "keyTakeaways": [
-    "PostHog Cloud includes about 1 million analytics events per month on the free allowance (checked November 30th, 2026). Autocapture burns that quota fast if you leave it wide open.",
+    "PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month. Autocapture burns that quota fast if you leave it wide open.",
     "Autocapture is fine for exploration. It is a poor long-term contract for funnels because CSS and copy changes rename events under you.",
     "Without identify after authentication, pre-login events do not merge into the person profile and retention across signup breaks.",
     "PostHog’s default web bundle sits in our heavy script-performance cluster. That is often acceptable in a SaaS app, not ideal on a content homepage.",
     "If the job is Stripe revenue by channel without a warehouse, DataFast is the different tool. PostHog is for product events, replay, and flags."
+  ],
+  "heroCta": {
+    "toolId": "posthog",
+    "headline": "Load PostHog where funnels actually live",
+    "note": "Name a short event list, capture those events, and call identify after login. Keep Plausible or Fathom on the marketing site if you only need pageviews.",
+    "label": "View PostHog",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "When PostHog is more than you need",
+  "faq": [
+    {
+      "question": "Does PostHog need custom events if autocapture is on?",
+      "answer": "Yes, if you want stable funnels and retention reports. Autocapture labels interactions from DOM structure, which shifts when you redesign. Keep a short list of product events you capture explicitly for a year or more."
+    },
+    {
+      "question": "When should I use PostHog vs Plausible or Fathom on the marketing site?",
+      "answer": "Use Plausible or Fathom when the marketing site only needs traffic and a few goals. Plausible Starter is $9/month at 10,000 pageviews with a 30-day trial and no card. Fathom starts at $15/month at 100,000 pageviews; custom events count toward that allowance. Load PostHog where you need in-app funnels, feature flags, or experiments."
+    },
+    {
+      "question": "Is PostHog free for event tracking?",
+      "answer": "PostHog Cloud’s monthly free allowance includes 1 million analytics events and 5,000 session recordings, with no card required for the free tier. Session replay, flags, and warehouse rows have separate meters. Confirm posthog.com/pricing before you turn autocapture loose on a high-traffic site."
+    }
   ],
   "relatedComparisons": [
     "posthog-vs-plausible",
@@ -22,6 +45,7 @@
   "relatedTools": [
     "posthog",
     "plausible",
+    "fathom",
     "google-analytics-4",
     "datafast"
   ],
@@ -42,59 +66,64 @@
     {
       "href": "/tools/posthog/",
       "label": "PostHog profile"
+    },
+    {
+      "href": "/compare/posthog-vs-plausible/",
+      "label": "PostHog vs Plausible"
+    },
+    {
+      "href": "/compare/datafast-vs-posthog/",
+      "label": "DataFast vs PostHog"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
     }
   ],
-  "faq": [
+  "toolShortlist": [
     {
-      "question": "Does PostHog need custom events if autocapture is on?",
-      "answer": "Yes, if you want stable funnels and retention reports. Autocapture labels interactions from DOM structure, which shifts when you redesign. Keep a short list of product events you capture explicitly for a year or more."
+      "toolId": "posthog",
+      "bestFor": "Product teams that need named events, identify, replay, and flags inside the app."
     },
     {
-      "question": "When should I use PostHog vs Plausible or Fathom on the marketing site?",
-      "answer": "Use Plausible or Fathom when the marketing site only needs traffic and a few goals. Plausible Starter is $9/month at 10k pageviews with a 30-day trial and no card. Fathom starts at $15/month at 100k pageviews; custom events count toward that allowance. Load PostHog where you need in-app funnels, feature flags, or experiments."
+      "toolId": "fathom",
+      "bestFor": "Marketing homepages that only need cookieless pageviews and a handful of goals."
     },
     {
-      "question": "Is PostHog free for event tracking?",
-      "answer": "PostHog Cloud’s monthly free allowance includes about 1 million analytics events (checked November 30th, 2026). Session replay, flags, and warehouse rows have separate meters. Confirm posthog.com/pricing before you turn autocapture loose on a high-traffic site."
+      "toolId": "datafast",
+      "bestFor": "Indie SaaS whose north star is which channel produced Stripe revenue, not which in-app button was clicked."
     }
   ],
   "sections": [
     {
-      "id": "how-to-choose",
-      "title": "When PostHog is the right path",
-      "content": "PostHog is best when weekly decisions depend on product behavior, not only marketing traffic.\n\nChoose [PostHog](/tools/posthog/) when you need funnels, retention, feature flags, experiments, or session replay tied to named events. [PostHog pricing](https://posthog.com/pricing) (checked **November 30th, 2026**) includes **1 million analytics events** per month on the Cloud free allowance.\n\nChoose [Plausible](/tools/plausible/) or [Fathom](/tools/fathom/) for a marketing homepage that only needs pageviews and a handful of goals. Plausible Starter is **$9/month** at **10k** pageviews; Fathom hosted plans start at **$15/month** at **100k** pageviews, and Fathom custom events count toward that pageview allowance.\n\nChoose [DataFast](/tools/datafast/) when the north star is which channel produced **Stripe revenue**, not which button users clicked in the app. DataFast documents Starter from **$9/month** at **10k** events in our directory snapshot; confirm the homepage widget before you buy.\n\nChoose [GA4](/tools/google-analytics-4/) when Google Ads, Search Console, or BigQuery is non-negotiable. GA4 is **$0** on standard properties, with more consent and taxonomy work.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) and [web vs product analytics](/learn/web-vs-product-analytics/).",
-      "inToc": true
-    },
-    {
       "id": "autocapture-vs-custom",
-      "title": "Autocapture vs custom events",
-      "content": "Autocapture is great for exploration and debugging, but it is a poor long-term contract for funnels.\n\nWhen selectors and button copy change, autocapture renames interactions without warning. Define a short list of **product events** you will keep for at least a year, such as `signup_completed`, `project_created`, and `invite_sent`, and capture those explicitly with `posthog.capture()` (or your framework’s PostHog helper).\n\nTurn down or filter autocapture on high-traffic marketing pages if you only care about a few named events. Otherwise autocapture can burn the **1M events/month** free allowance on noise.",
-      "inToc": true
+      "title": "Autocapture vs custom",
+      "inToc": true,
+      "content": "To set up events in PostHog, define a short list of named product events, capture those explicitly, use autocapture only for exploration, and call identify after login.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}} PostHog Cloud includes **1 million analytics events** and **5,000 session recordings** free every month, with no card required for the free tier.\n\nAutocapture is great for exploration and debugging, but it is a poor long-term contract for funnels. When selectors and button copy change, autocapture renames interactions without warning. Define a short list of product events you will keep for at least a year, such as `signup_completed`, `project_created`, and `invite_sent`, and capture those explicitly with `posthog.capture()` (or your framework’s PostHog helper).\n\nTurn down or filter autocapture on high-traffic marketing pages if you only care about a few named events. Otherwise autocapture can burn the 1 million events per month free allowance on noise."
     },
     {
       "id": "identify",
-      "title": "Identify users after login",
-      "content": "Call `identify` with your stable user id once the session is authenticated so anonymous pre-login events merge into the person profile.\n\nWithout identify, retention and signup funnels split across anonymous and identified persons. The usual pattern is `posthog.identify(userId)` immediately after login or token refresh, optionally with person properties you want on every insight (plan, role, account creation date).\n\nGroup analytics for organizations or workspaces needs a parallel group identify pattern when you bill or report by account. PostHog documents `$groupidentify` for that path; wire it wherever account context becomes known.",
-      "inToc": true
+      "title": "Identify after login",
+      "inToc": true,
+      "content": "Call `identify` with your stable user id once the session is authenticated so anonymous pre-login events merge into the person profile.\n\nWithout identify, retention and signup funnels split across anonymous and identified persons. The usual pattern is `posthog.identify(userId)` immediately after login or token refresh, optionally with person properties you want on every insight (plan, role, account creation date).\n\nGroup analytics for organizations or workspaces needs a parallel group identify pattern when you bill or report by account. PostHog documents `$groupidentify` for that path; wire it wherever account context becomes known."
     },
     {
       "id": "where-to-load",
-      "title": "Where to load the script",
-      "content": "PostHog’s default web bundle is in our **heavy** [script performance](/learn/analytics-script-performance/) cluster.\n\nThat weight is often acceptable inside a SaaS app where product analytics is the job. On a content marketing site that only needs pageviews, prefer Plausible or Fathom on the marketing domain and keep PostHog on the authenticated product.\n\nYou can also run a thinner PostHog project on marketing (fewer autocapture rules, no replay) if you must keep one vendor. The default stack we see on indie SaaS is **Fathom or Plausible on marketing plus PostHog in the app**.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) for the category split and [DataFast vs PostHog](/compare/datafast-vs-posthog/) when revenue attribution competes with product events.",
-      "inToc": true
+      "title": "Where to load",
+      "inToc": true,
+      "content": "PostHog’s default web bundle is in our **heavy** [script performance](/learn/analytics-script-performance/) cluster.\n\nThat weight is often acceptable inside a SaaS app where product analytics is the job. On a content marketing site that only needs pageviews, prefer Plausible or Fathom on the marketing domain and keep PostHog on the authenticated product.\n\nYou can also run a thinner PostHog project on marketing (fewer autocapture rules, no replay) if you must keep one vendor. The default stack we see on indie SaaS is Fathom or Plausible on marketing plus PostHog in the app.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) for the category split and [DataFast vs PostHog](/compare/datafast-vs-posthog/) when revenue attribution competes with product events. The broader split is [web vs product analytics](/learn/web-vs-product-analytics/)."
     },
     {
       "id": "qa",
       "title": "QA checklist",
-      "content": "Ship events only after you prove they fire correctly in a staging project.\n\n1. Fire each custom event once in staging and confirm the name in PostHog’s activity or live events view.\n2. Confirm property types (strings vs numbers) match what dashboards expect.\n3. Verify identify merges pre- and post-login behavior on one test account.\n4. Recheck quota so autocapture is not burning the bill on pages you do not analyze.\n\nThen build **one** funnel that matches a real weekly decision, not a dozen unused insights nobody opens.",
-      "inToc": true
+      "inToc": true,
+      "content": "Ship events only after you prove they fire correctly in a staging project.\n\n1. Fire each custom event once in staging and confirm the name in PostHog’s activity or live events view.\n2. Confirm property types (strings vs numbers) match what dashboards expect.\n3. Verify identify merges pre- and post-login behavior on one test account.\n4. Recheck quota so autocapture is not burning the bill on pages you do not analyze.\n\nThen build one funnel that matches a real weekly decision, not a dozen unused insights nobody opens."
     },
     {
-      "id": "sources-checked",
-      "title": "Sources checked",
-      "content": "PostHog event and identify patterns follow [PostHog docs](https://posthog.com/docs/getting-started/send-events). Prices checked **November 30th, 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing). **1M analytics events/month** on the Cloud free allowance\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; custom events count toward allowance\n- [DataFast homepage pricing widget](https://datafa.st/#pricing). directory snapshot **Starter $9/month at 10k events**; **14-day trial**, no card on homepage FAQ\n- Directory profiles for [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
-      "inToc": false
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If weekly decisions depend on product behavior, not only marketing traffic, PostHog is the simpler choice. Choose it when you need funnels, retention, feature flags, experiments, or session replay tied to named events.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nIf the marketing homepage only needs pageviews and a handful of goals, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, and custom events count toward that allowance.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} Use [Plausible](/tools/plausible/) instead if you already prefer that dashboard. The Starter plan is **$9/month** for up to 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\nIf the north star is which channel produced Stripe revenue, not which button users clicked in the app, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}}\n\nIf Google Ads, Search Console, or BigQuery is non-negotiable, stay on [GA4](/tools/google-analytics-4/). Standard properties are $0, with more consent and taxonomy work. See [PostHog vs Plausible](/compare/posthog-vs-plausible/) and [web vs product analytics](/learn/web-vs-product-analytics/)."
     }
-  ],
-  "featuredImage": "/learn/setup-events-posthog.jpg"
+  ]
 }

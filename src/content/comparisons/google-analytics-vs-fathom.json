@@ -1,48 +1,52 @@
 {
   "title": "Google Analytics vs Fathom",
-  "description": "Google Analytics 4 vs Fathom Analytics — compare free Google ecosystem analytics vs privacy-first hosted web analytics.",
+  "description": "Google Analytics 4 vs Fathom Analytics. This page compares free Google ecosystem analytics vs privacy-first hosted web analytics.",
   "tools": [
     "google-analytics-4",
     "fathom"
   ],
   "category": "privacy-analytics",
   "winner": null,
-  "verdict": "Choose Fathom when you want a polished, privacy-oriented traffic dashboard without GA4 complexity or cookie-heavy tracking. Choose GA4 when Google Ads, Search Console, BigQuery, or free scale matter more than simplicity and privacy posture.",
-  "quickAnswer": "**Fathom** is the better fit if privacy, dashboard clarity, and a lightweight marketing report matter most. **Google Analytics 4** is the better fit if you need free deep analytics tied to Google’s advertising and data ecosystem.",
-  "bottomLine": "Fathom wins the \"I want analytics someone will actually open\" contest for many marketing sites. GA4 wins when paid search, app+web, or warehouse export are non-negotiable. Hosted Fathom starts at $15/month for 100K pageviews; GA4 standard remains $0 with higher compliance and learning costs.",
+  "verdict": "Google Analytics 4 is best when you want Ads, Search Console, Looker Studio, or BigQuery on a $0 standard property. Use Fathom if you need cookieless pages, referrers, and goals without Google’s dashboard.",
+  "quickAnswer": "Google Analytics 4 is best when Google Ads, Search Console, or BigQuery is weekly work and a **$0** standard property is enough. Use Fathom if you want cookieless traffic stats someone will actually open. Hosted Fathom starts at **$15/month** for 100,000 pageviews.",
+  "bottomLine": "Stay on GA4 when paid search, app-and-web properties, or warehouse export are non-negotiable. Switch to Fathom when the job is pages, referrers, and goals without cookie banners and GA4’s learning curve. Hosted Fathom starts at **$15/month** for 100,000 pageviews. Standard GA4 stays **$0**, with consent work and tagging time as the real cost.",
   "faq": [
     {
       "question": "Is Fathom a GA4 replacement?",
-      "answer": "For many blogs and marketing sites, yes — if you mainly need pages, referrers, UTMs, and goals. It does not replace Google Ads attribution, BigQuery export, or GA4’s exploratory depth."
+      "answer": "For many blogs and marketing sites, yes, if you mainly need pages, referrers, campaign tags, and goals. It does not replace Google Ads attribution, BigQuery export, or GA4’s exploratory depth."
     },
     {
       "question": "Does Fathom need a cookie banner?",
-      "answer": "Fathom is designed as privacy-first and cookie-light. Many teams run it without a banner in some EU contexts, but you should still verify with legal counsel for your jurisdiction and configuration."
+      "answer": "Fathom is designed as cookieless, privacy-first tracking and states that cookie banners are not required for its hosted product. Confirm that claim with counsel for your jurisdiction and configuration. GA4 commonly needs a consent setup in GDPR regions."
     },
     {
       "question": "Is Google Analytics free compared to Fathom?",
-      "answer": "GA4 standard is free. Fathom bills on pageview tiers (entry $15/month for 100K pageviews). Factor consent tooling and analyst time into GA4’s true cost."
+      "answer": "Standard Google Analytics 4 has no subscription fee. Hosted Fathom starts at $15/month for 100,000 pageviews. Consent tooling, Tag Manager time, and analyst work still sit on the GA4 side of the ledger even when the invoice is zero."
     },
     {
       "question": "Can I self-host Fathom?",
-      "answer": "Hosted Fathom Analytics is cloud-only. Fathom Lite is a separate free self-hosted product with fewer features and no vendor support. For open-source self-hosting with an active community, also compare Plausible and Umami."
+      "answer": "Hosted Fathom Analytics is cloud-only. Fathom Lite is a separate free self-hosted product with fewer features and no vendor support. For open-source self-hosting with an active community, compare Plausible Community Edition and Umami."
     },
     {
       "question": "Which script is lighter?",
-      "answer": "On our recorded Slow-4G fixture, Fathom transferred about 2.7&nbsp;KiB with roughly +251&nbsp;ms load overhead. GA4 transferred about 171&nbsp;KiB with roughly +1.16&nbsp;s overhead. See the benchmarks hub for full details."
+      "answer": "This page already shows recorded script measurements in What we measured. Open that section, then the benchmarks hub, for transfer size and Slow 4G load overhead. Do not treat guessed script weight as a substitute for those recorded rows."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Privacy vs ecosystem",
-      "content": "This is the classic GA escape tradeoff. Fathom trades Google’s free depth for a readable, privacy-oriented SaaS. If your growth engine is Google Ads, staying on GA4 (or running both) is usually safer than a hard cutover."
+      "title": "How to choose",
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf cookie banners are why you are shopping, switch to Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies.\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. See our [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) comparison."
     },
     {
-      "title": "Performance",
-      "content": "We publish recorded script benchmarks for both tools. Color bands on those pages use absolute thresholds documented on [methodology](/methodology/)."
+      "title": "Privacy vs Google’s stack",
+      "content": "This is the classic GA escape. Fathom trades Google’s free depth for a readable, cookieless SaaS. If your growth engine is Google Ads, staying on GA4 (or running both during a cutover) is usually safer than a hard switch.\n\nGA4 is not cookieless. [Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of November 30th, 2026.}} Fathom states no cookie banners are required for the hosted product. That is the vendor’s claim, not a regulator letter. Confirm with counsel.\n\nReady to switch? Follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/), including Fathom’s GA4 data importer."
+    },
+    {
+      "title": "Price and what you actually pay",
+      "content": "Standard GA4 is **$0**. Hosted Fathom starts at **$15/month** for 100,000 pageviews. Every hosted plan includes the same features and at least 50 sites. Custom events count toward the pageview allowance. The trial requires a card.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nGA4’s invoice can stay $0 while consent banners, Tag Manager, and optional BigQuery storage still add cost. Limits and hidden costs live in [Is Google Analytics free?](/learn/google-analytics-cost/).\n\nFathom will not replace Google Ads attribution, app-and-web properties, or warehouse-scale GA4. That is the point of the smaller bill."
     }
   ],
-  "afterVerdict": "Ready to switch? Follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/), including Fathom’s GA4 data importer, event mapping, and a side-by-side cutover.",
+  "afterVerdict": "If the job is pages, referrers, and goals rather than Google Ads or BigQuery, try [Fathom](https://usefathom.com/ref/U4V5UE). Referred customers get $10 off their first invoice. The migration walkthrough is [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/). Need payment revenue by channel instead? See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/).",
   "relatedLinks": [
     {
       "href": "/learn/switch-google-analytics-to-fathom/",
@@ -50,11 +54,11 @@
     },
     {
       "href": "/compare/fathom-vs-datafast/",
-      "label": "Fathom vs DataFast"
+      "label": "Fathom vs DataFast if revenue is the job"
     },
     {
       "href": "/compare/google-analytics-vs-datafast/",
-      "label": "Google Analytics vs DataFast"
+      "label": "Google Analytics vs DataFast for Stripe revenue"
     },
     {
       "href": "/learn/cookieless-analytics/",

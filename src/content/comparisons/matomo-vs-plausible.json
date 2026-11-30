@@ -1,108 +1,108 @@
 {
   "title": "Plausible vs Matomo",
-  "description": "Plausible vs Matomo — cookieless hosted analytics versus Matomo Cloud and On-Premise data ownership, with prices checked 24 Nov 2026.",
+  "description": "This page compares cookieless hosted Plausible with Matomo Cloud and On-Premise data ownership, including Cloud prices as of November 24th, 2026.",
   "tools": [
     "plausible",
     "matomo"
   ],
   "category": "privacy-analytics",
   "winner": null,
-  "verdict": "Choose Plausible Cloud when you want cookieless, hosted web analytics with a short setup and pageview pricing. Choose Matomo Cloud or On-Premise when you need GA-like reporting depth, ecommerce, heatmaps, or data on infrastructure you control. Fathom is the other hosted privacy option if you want many sites on one plan without Matomo’s suite.",
-  "quickAnswer": "Pick **Plausible Cloud** if you want cookieless hosted web analytics with a short setup. Pick **Matomo Cloud** or **On-Premise** if you need GA-like reporting depth, ecommerce, heatmaps, or data on infrastructure you own. This page answers both **Plausible vs Matomo** and **Matomo vs Plausible**.",
-  "bottomLine": "Most small marketing sites should start with **Plausible Cloud** (Starter **$9/month** at 10k pageviews, checked 24 Nov 2026). Move to **Matomo** when ownership, ecommerce depth, heatmaps, or a self-hosted requirement outweighs the extra setup. **Matomo Cloud** starts at **€22/month excl. tax** (USD **$26**) for 50k hits. **Plausible CE** and **Matomo On-Premise Community** are free software plus the server you run. **Fathom** is the hosted alternative if you want Plausible-like simplicity with 50 sites included from **$15/month** at 100k pageviews.",
+  "verdict": "Plausible Cloud is best when you want cookieless, hosted web analytics with a short setup and pageview pricing. Use Matomo Cloud or On-Premise if you need GA-like reporting depth, ecommerce, heatmaps, or data on infrastructure you control. Fathom is the other hosted privacy option if you want many sites on one plan without Matomo’s suite.",
+  "quickAnswer": "This page answers both Plausible vs Matomo and Matomo vs Plausible. Plausible Cloud is best if you want a cookieless hosted dashboard and pageview pricing from $9/month at 10,000 pageviews. Use Matomo Cloud or On-Premise if you need GA-like reporting depth, ecommerce, heatmaps, or data on infrastructure you own.",
+  "bottomLine": "Most small marketing sites should start with Plausible Cloud. Starter is $9/month at 10,000 pageviews. Move to Matomo when ownership, ecommerce depth, heatmaps, or a self-hosted requirement outweighs the extra setup. Matomo Cloud starts at €22/month excl. tax (USD $26) for 50,000 hits. Plausible Community Edition and Matomo On-Premise Community are free software plus the server you run. Fathom is the hosted alternative if you want Plausible-like simplicity with 50 sites included from $15/month at 100,000 pageviews.",
   "faq": [
     {
       "question": "Plausible vs Matomo: which should I pick?",
-      "answer": "Pick Plausible Cloud if you want a cookieless hosted dashboard, a 30-day trial, and pageview pricing from $9/month at 10k pageviews. Pick Matomo if you need deeper web analytics, ecommerce, heatmaps and session recording, many sites on one Cloud plan, or a self-hosted install you control. Fathom is the other hosted privacy option if you like Plausible’s simplicity and want 50 sites included from $15/month at 100k pageviews."
+      "answer": "Pick Plausible Cloud if you want a cookieless hosted dashboard, a 30-day trial, and pageview pricing from $9/month at 10,000 pageviews. Pick Matomo if you need deeper web analytics, ecommerce, heatmaps and session recording, many sites on one Cloud plan, or a self-hosted install you control. Fathom is the other hosted privacy option if you like Plausible’s simplicity and want 50 sites included from $15/month at 100,000 pageviews."
     },
     {
       "question": "What is Plausible Cloud vs Plausible Community Edition?",
-      "answer": "Plausible Cloud is the paid EU-hosted product with continuous releases, human support, and plan-gated features. Starter is $9/month at 10k pageviews for one site. Growth and Business cost more at the same pageview band; funnels, user journeys, and revenue tracking are on Business, not Starter. Plausible Community Edition (CE) is the free AGPLv3 self-hosted release: twice-yearly long-term releases, community support only, basic bot filtering, and those Cloud premium features omitted. You still pay for the server, CDN, and backups."
+      "answer": "Plausible Cloud is the paid EU-hosted product with continuous releases, human support, and plan-gated features. Starter is $9/month at 10,000 pageviews for one site. Growth and Business cost more at the same pageview band. Funnels, user journeys, and revenue tracking are on Business, not Starter. Plausible Community Edition is the free AGPLv3 self-hosted release: twice-yearly long-term releases, community support only, basic bot filtering, and those Cloud premium features omitted. You still pay for the server, CDN, and backups."
     },
     {
       "question": "Matomo Cloud vs On-Premise: which should I pick?",
-      "answer": "Pick Matomo Cloud if you want Matomo without running PHP and a database: hosting, automatic updates, security monitoring, and daily backups are included, and visitor data is stored in Frankfurt, Germany. Cloud starts at €22/month excl. tax (USD $26) for 50,000 hits and includes up to 30 websites. Pick On-Premise if you must choose the country or network the database lives on, or if hit volume makes Cloud expensive and you already have ops capacity. On-Premise Community is free; premium plugins ship as paid bundles from €230/month for Team."
+      "answer": "Pick Matomo Cloud if you want Matomo without running PHP and a database. Hosting, automatic updates, security monitoring, and daily backups are included, and visitor data is stored in Frankfurt, Germany. Cloud starts at €22/month excl. tax (USD $26) for 50,000 hits and includes up to 30 websites. Pick On-Premise if you must choose the country or network the database lives on, or if hit volume makes Cloud expensive and you already have ops capacity. On-Premise Community is free. Premium plugins ship as paid bundles from €230/month for Team."
     },
     {
       "question": "Which is cheaper, Plausible or Matomo?",
-      "answer": "For a single small site, Plausible Cloud Starter is usually cheaper: $9/month at 10k pageviews and $19/month at 100k (Starter prices on plausible.io, 24 Nov 2026). Matomo Cloud starts at €22/month excl. tax (USD $26) for 50k hits and includes up to 30 websites (matomo.org/pricing JSON-LD, 24 Nov 2026). Hits are not the same unit as pageviews, so do not compare those two numbers 1:1. Self-hosted Plausible CE and Matomo Community have no license fee; you pay hosting and maintenance. Fathom’s hosted floor is $15/month for 100k pageviews."
+      "answer": "For a single small site, Plausible Cloud Starter is usually cheaper: $9/month at 10,000 pageviews and $19/month at 100,000 pageviews. Matomo Cloud starts at €22/month excl. tax (USD $26) for 50,000 hits and includes up to 30 websites. Hits are not the same unit as pageviews, so do not compare those two numbers one to one. Self-hosted Plausible Community Edition and Matomo Community have no license fee. You pay hosting and maintenance. Fathom’s hosted floor is $15/month for 100,000 pageviews."
     },
     {
       "question": "Is Matomo more private than Plausible?",
-      "answer": "Both can be configured as privacy-friendly alternatives to GA4. Plausible Cloud is cookieless by default, does not store raw IP addresses, and processes visitor data in the EU. Matomo is not cookieless by default, but you can disable cookies (disableCookies in the tracker, or Force tracking without cookies in Privacy settings on Matomo 5+) and anonymize IP addresses; Cloud data is stored in Frankfurt, and On-Premise lets you choose the server. Privacy depends on the settings you turn on. Get legal advice for your case."
+      "answer": "Both can be configured as privacy-friendly alternatives to GA4. Plausible Cloud is cookieless by default, does not store raw IP addresses, and processes visitor data in the EU. Matomo is not cookieless by default, but you can disable cookies in the tracker or force tracking without cookies in Privacy settings on Matomo 5+, and anonymize IP addresses. Cloud data is stored in Frankfurt, and On-Premise lets you choose the server. Privacy depends on the settings you turn on. Get legal advice for your case."
     },
     {
       "question": "Can I self-host both Plausible and Matomo?",
-      "answer": "Yes. Plausible Community Edition is the open-source self-hosted edition. Matomo On-Premise is the product most teams mean by self-hosted Matomo. Matomo Cloud and Plausible Cloud are the managed alternatives if you want those dashboards without operating a server. Fathom Analytics is hosted; Fathom Lite is a separate free self-hosted download with fewer features."
+      "answer": "Yes. Plausible Community Edition is the open-source self-hosted edition. Matomo On-Premise is the product most teams mean by self-hosted Matomo. Matomo Cloud and Plausible Cloud are the managed alternatives if you want those dashboards without operating a server. Fathom Analytics is hosted. Fathom Lite is a separate free self-hosted download with fewer features."
     },
     {
       "question": "Which replaces Google Analytics more completely?",
-      "answer": "Matomo. Cloud plans include ecommerce tracking, goals, funnels, heatmaps and session recording, A/B testing, a tag manager, and a GA data importer among other reports. Plausible Cloud Starter covers pageviews, referrers, campaigns, and goals; Cloud Business adds funnels, user journeys, and revenue tracking. Use Plausible when that shorter list is the job."
+      "answer": "Matomo. Cloud plans include ecommerce tracking, goals, funnels, heatmaps and session recording, A/B testing, a tag manager, and a GA data importer among other reports. Plausible Cloud Starter covers pageviews, referrers, campaigns, and goals. Cloud Business adds funnels, user journeys, and revenue tracking. Use Plausible when that shorter list is the job."
     },
     {
       "question": "How does Fathom compare as a hosted alternative?",
-      "answer": "Fathom Analytics is a hosted, cookieless privacy analytics product in the same job as Plausible Cloud, not a Matomo replacement. Hosted plans start at $15/month for 100,000 pageviews, include at least 50 sites, and list the same analytics features on every plan. It is a fair hosted pick if you want simple traffic, UTMs, events, and revenue values without running Matomo or Plausible CE. It does not match Matomo’s ecommerce suite, heatmaps, or On-Premise control."
+      "answer": "Fathom Analytics is a hosted, cookieless privacy analytics product in the same job as Plausible Cloud, not a Matomo replacement. Hosted plans start at $15/month for 100,000 pageviews, include at least 50 sites, and list the same analytics features on every plan. It is a fair hosted pick if you want simple traffic, UTMs, events, and revenue values without running Matomo or Plausible Community Edition. It does not match Matomo’s ecommerce suite, heatmaps, or On-Premise control."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Verdict first",
-      "content": "**Plausible vs Matomo** is a hosting-and-depth choice, not a photo finish on the same dashboard.\n\n- **Start with Plausible Cloud** for a marketing site or blog that needs cookieless pageviews, referrers, UTMs, and goals without a server. Starter is **$9/month** at **10k** pageviews on the [Plausible homepage](https://plausible.io/) widget (checked **November 24th, 2026**; `plausible.io/pricing` currently 404s).\n- **Choose Matomo** when the weekly question is ecommerce, custom dimensions, heatmaps, a tag manager, or **data you host**. [Matomo Cloud](https://matomo.org/pricing/) starts at **€22/month excl. tax** (USD **$26**) for **50,000 hits** in the page’s JSON-LD (checked **November 24th, 2026**). On-Premise Community is free software.\n- **Fathom** is the other hosted privacy product if you want Plausible-like simplicity and **50 sites** on the entry plan (**$15/month** at 100k pageviews on [Fathom pricing](https://usefathom.com/pricing), checked **November 24th, 2026**). See [Fathom vs Matomo](/compare/fathom-vs-matomo/) for that pair. It is not a full Matomo substitute.\n\nOps cost for CE and On-Premise is covered in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "title": "How to choose",
+      "content": "Plausible vs Matomo is a hosting-and-depth choice, not a photo finish on the same dashboard.\n\nStart with Plausible Cloud for a marketing site or blog that needs cookieless pageviews, referrers, UTMs, and goals without a server. Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io/)'s website as of November 24th, 2026.}}\n\nChoose Matomo when the weekly question is ecommerce, custom dimensions, heatmaps, a tag manager, or data you host. [Matomo Cloud](https://matomo.org/pricing/) starts at **€22/month excl. tax** (USD $26) for 50,000 hits. On-Premise Community is free software.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nFathom is the other hosted privacy product if you want Plausible-like simplicity and 50 sites on the entry plan at $15/month for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 24th, 2026.}} See [Fathom vs Matomo](/compare/fathom-vs-matomo/) for that pair. It is not a full Matomo substitute.\n\nOps cost for Community Edition and On-Premise is covered in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
-      "title": "Pricing: Matomo Cloud vs On-Premise, Plausible Cloud vs CE",
-      "content": "Figures below were opened **November 24th, 2026**. Hits (Matomo) are not pageviews (Plausible/Fathom). Confirm the band that matches your traffic before you buy. Our [pricing calculator](/calculators/pricing/) uses directory snapshots that can lag the vendor page.\n\n| Product | What you pay | What you run | Source |\n|---|---|---|---|\n| **Plausible Cloud Starter** | **$9/month** at 10k pageviews; $19 at 100k; $29 at 200k; $49 at 500k; $69 at 1M; $89 at 2M; **$129 at 5M**; **$169 at 10M** | Vendor hosts it (EU). One site on Starter. | [plausible.io](https://plausible.io/) pricing widget |\n| **Plausible Cloud Growth / Business** | At 10k pageviews: Growth **$14/month**, Business **$19/month**. Same pageview slider as Starter. | Vendor hosts it. Growth: up to 3 sites. Funnels, user journeys, and revenue tracking are **Business** features. | Homepage widget + [subscription plans](https://plausible.io/docs/subscription-plans) |\n| **Plausible CE** | **$0** to Plausible. You pay server, CDN, backups, and upgrade time. | You host it. Twice-yearly CE releases; Cloud premium features omitted. | [Self-hosting docs](https://plausible.io/docs/self-hosting) |\n| **Matomo Cloud** | **€22/month excl. tax** (USD **$26**) at 50k hits; €38 / $42 at 100k; €75 / $85 at 300k; €118 / $139 at 600k; €172 / $204 at 1M; €334 / $399 at 2M; €822 / $975 at 5M; €1,600 / $1,900 at 10M. Up to **30 websites**. Data in **Frankfurt**. | Matomo hosts it (updates, monitoring, daily backups included). | [matomo.org/pricing](https://matomo.org/pricing/) JSON-LD + FAQ |\n| **Matomo On-Premise Community** | **€0** license. Unlimited users and hits. | You host PHP + database. | Same pricing page, JSON-LD “On-Premise – Free” |\n| **Matomo On-Premise bundles** | **Team from €230/month** (up to 4 users, 5M hits); **Business from €1,209/month** (20 users, 30M hits); **Enterprise from €2,834/month** (50 users, 100M hits). | You host it; bundles add premium plugins and email support. | Same pricing page On-Premise table |\n| **Fathom Analytics** (hosted alternative) | **$15/month** at 100k pageviews; 50 sites included. | Vendor hosts it. | [usefathom.com/pricing](https://usefathom.com/pricing) |\n\nThe directory pricing table later on this page now follows those **Starter** (Plausible) and **Cloud EUR** (Matomo) snapshots. Growth/Business and On-Premise bundles are not extra rows in that table — use this section for them."
+      "title": "Pricing",
+      "content": "Hits (Matomo) are not pageviews (Plausible or Fathom). Confirm the band that matches your traffic before you buy.\n\nPlausible Cloud Starter is $9/month at 10,000 pageviews, then $19 at 100k, $29 at 200k, $49 at 500k, $69 at 1M, $89 at 2M, $129 at 5M, and $169 at 10M. At 10,000 pageviews, Growth is $14/month and Business is $19/month on the same pageview slider. Starter includes one site. Growth includes up to 3 sites. Funnels, user journeys, and revenue tracking are Business features.{{cite:Based on [Plausible](https://plausible.io/)'s website as of November 24th, 2026.}}\n\nPlausible Community Edition is $0 to Plausible. You pay server, CDN, backups, and upgrade time. Releases are twice yearly, and Cloud premium features are omitted.{{cite:Based on [Plausible](https://plausible.io/docs/self-hosting)'s documentation as of November 24th, 2026.}}\n\nMatomo Cloud is **€22/month excl. tax** (USD $26) at 50,000 hits, then €38 / $42 at 100k, €75 / $85 at 300k, €118 / $139 at 600k, €172 / $204 at 1M, €334 / $399 at 2M, €822 / $975 at 5M, and €1,600 / $1,900 at 10M. Up to 30 websites. Data in Frankfurt. Matomo hosts it, with updates, monitoring, and daily backups included.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nMatomo On-Premise Community is a €0 license, unlimited users and hits. You host PHP and a database. On-Premise bundles add premium plugins and email support: Team from €230/month (up to 4 users, 5M hits), Business from €1,209/month (20 users, 30M hits), Enterprise from €2,834/month (50 users, 100M hits).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nHosted Fathom is $15/month at 100,000 pageviews with 50 sites included.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 24th, 2026.}}\n\nThe directory pricing table later on this page follows those Starter (Plausible) and Cloud (Matomo) snapshots. Growth, Business, and On-Premise bundles are not extra rows in that table. Use this section for them. Our [pricing calculator](/calculators/pricing/) uses directory snapshots that can lag the vendor page."
     },
     {
-      "title": "What you are actually choosing",
-      "content": "Plausible is a lightweight privacy analytics product. Most teams buy **Cloud**. **CE** is the same brand with a different feature and ops contract — do not mix the two lists ([Cloud vs CE table](https://plausible.io/docs/self-hosting)).\n\nMatomo is a full web analytics suite. **Cloud** includes the premium feature set (funnels, heatmaps and session recording, A/B testing, and more on [Matomo pricing](https://matomo.org/pricing/)). **On-Premise Community** is the free core; those extras are plugins or bundles.\n\nIf the weekly question is which pages and channels brought traffic, Plausible Cloud or hosted Fathom is enough. If the weekly question is ecommerce, custom dimensions, heatmaps, or data that never leaves your servers, look at Matomo. For the server-and-backup version of that split, read [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "title": "What you are choosing",
+      "content": "Plausible is a lightweight privacy analytics product. Most teams buy Cloud. Community Edition is the same brand with a different feature and ops contract. Do not mix the two lists. See Plausible’s [Cloud vs CE table](https://plausible.io/docs/self-hosting).\n\nMatomo is a full web analytics suite. Cloud includes the premium feature set (funnels, heatmaps and session recording, A/B testing, and more). On-Premise Community is the free core. Those extras are plugins or bundles.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nIf the weekly question is which pages and channels brought traffic, Plausible Cloud or hosted Fathom is enough. If the weekly question is ecommerce, custom dimensions, heatmaps, or data that never leaves your servers, look at Matomo. For the server-and-backup version of that split, read [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     }
   ],
-  "afterVerdict": "For Cloud vs CE, On-Premise Community vs paid bundles, and what a self-hosted box actually costs, see [self-hosted web analytics](/learn/self-hosted-web-analytics/). If the live question is hosted privacy analytics versus Matomo’s suite, see [Fathom vs Matomo](/compare/fathom-vs-matomo/).",
+  "afterVerdict": "For Cloud vs Community Edition, On-Premise Community vs paid bundles, and what a self-hosted box actually costs, see [self-hosted web analytics](/learn/self-hosted-web-analytics/). If the live question is hosted privacy analytics versus Matomo’s suite, see [Fathom vs Matomo](/compare/fathom-vs-matomo/).",
   "alsoConsider": [
     {
       "toolId": "fathom",
-      "note": "Hosted, cookieless web analytics in the same job as Plausible Cloud — not a Matomo-depth suite. Entry hosted plan is $15/month for 100k pageviews with 50 sites included (Fathom pricing, checked 24 Nov 2026).",
+      "note": "Hosted, cookieless web analytics in the same job as Plausible Cloud, not a Matomo-depth suite. The entry hosted plan is $15/month for 100,000 pageviews with 50 sites included.",
       "compareHref": "/compare/fathom-vs-matomo/",
-      "compareLabel": "Fathom vs Matomo"
+      "compareLabel": "Fathom vs Matomo for hosted privacy versus the suite"
     },
     {
       "toolId": "datafast",
-      "note": "Best when the question is which marketing channel drove paid customers (Stripe and similar), not only which pages got traffic."
+      "note": "Use DataFast when the question is which marketing channel drove paid customers (Stripe and similar), not only which pages got traffic."
     }
   ],
   "relatedLinks": [
     {
       "href": "/learn/self-hosted-web-analytics/",
-      "label": "Self-hosted web analytics (Matomo, Umami, Plausible CE)"
+      "label": "What self-hosting Matomo, Umami, or Plausible CE costs"
     },
     {
       "href": "/compare/fathom-vs-matomo/",
-      "label": "Fathom vs Matomo"
+      "label": "Fathom vs Matomo as the other hosted pair"
     },
     {
       "href": "/compare/google-analytics-vs-matomo/",
-      "label": "Google Analytics vs Matomo"
+      "label": "Matomo vs GA4 if Google’s ads stack still matters"
     },
     {
       "href": "/compare/google-analytics-vs-plausible/",
-      "label": "Google Analytics vs Plausible"
+      "label": "GA4 vs Plausible for Google versus cookieless traffic"
     },
     {
       "href": "/compare/plausible-vs-fathom/",
-      "label": "Plausible vs Fathom"
+      "label": "Plausible vs Fathom as hosted privacy peers"
     },
     {
       "href": "/learn/cookieless-analytics/",
-      "label": "Cookieless analytics primer"
+      "label": "What cookieless analytics gives up"
     },
     {
       "href": "/learn/best-privacy-first-analytics-tools/",
-      "label": "Best privacy-first web analytics tools"
+      "label": "Privacy-first web analytics shortlist"
     },
     {
       "href": "/learn/ga4-alternatives-gdpr/",
-      "label": "GA4 alternatives for GDPR"
+      "label": "GA4 alternatives when GDPR is the pain"
     }
   ],
   "seoTitle": "Plausible vs Matomo (2026): Price, Cloud vs Self-Host",

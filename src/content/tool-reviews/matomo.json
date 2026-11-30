@@ -1,47 +1,48 @@
 {
   "tool": "matomo",
   "reviewStatus": "reviewed",
-  "quickAnswer": "**Matomo** is the best fit when you need **GA-like depth with full data ownership** — self-hosted or EU cloud — and strong privacy controls. Skip it if you want zero ops and a five-minute setup — **Plausible** or **Fathom** are faster for simple marketing analytics.",
+  "quickAnswer": "Matomo is best when you need GA-like web analytics with full data ownership, either self-hosted or on Frankfurt Cloud. Matomo Cloud starts at €22/month excluding tax (USD $26) for 50,000 hits. Use Plausible or Fathom instead if you want zero ops and a five-minute setup.",
   "bestFor": [
-    "Organizations with **GDPR, HIPAA, or data-residency** requirements",
-    "Teams wanting **on-prem or self-hosted** analytics without Google processing",
-    "Sites needing **ecommerce, goals, and custom dimensions** beyond lightweight tools",
-    "Agencies managing multiple client properties from one Matomo instance"
+    "Organizations with GDPR or data-residency requirements that want analytics off Google’s infrastructure.",
+    "Teams that want on-prem or self-hosted analytics they fully own.",
+    "Sites needing ecommerce, goals, and custom dimensions beyond lightweight tools.",
+    "Agencies managing multiple client properties from one Matomo instance."
   ],
   "notFor": [
-    "Founders who want install-and-forget cloud analytics in 15 minutes",
-    "Teams without anyone to **maintain, patch, and backup** self-hosted software",
-    "Product-led teams needing feature flags and session replay — **PostHog** fits better",
-    "Indie Stripe revenue attribution — **DataFast** is more direct"
+    "Founders who want install-and-forget cloud analytics in 15 minutes.",
+    "Teams without anyone to maintain, patch, and back up self-hosted software, unless they choose Matomo Cloud.",
+    "Product-led teams needing feature flags and session replay as a core workflow. PostHog fits better.",
+    "Indie Stripe revenue attribution. DataFast is more direct."
   ],
   "sections": [
     {
       "id": "data-ownership",
       "title": "Data ownership",
       "dimension": "privacy-compliance",
-      "content": "Matomo's headline advantage is **you own the data**. Self-hosted deployments store hits on your servers; Matomo Cloud stores data in **Frankfurt, Germany** ([pricing FAQ](https://matomo.org/pricing/), checked **November 24th, 2026**). This appeals to public sector, healthcare-adjacent, and EU companies wary of Google Analytics transfers.\n\nMatomo can import GA data historically and mirrors many UA-era concepts teams already understand — easing migration psychologically even if GA4's model differs.\n\nOwnership comes with responsibility: backups, upgrades, and security patching for self-hosted installs."
+      "content": "Matomo is best when you must own the analytics database. Self-hosted deployments store hits on your servers. Matomo Cloud stores data in **Frankfurt, Germany**.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nThat appeals to public sector and EU companies wary of Google Analytics transfers. Matomo can import GA data historically and mirrors many Universal Analytics-era concepts teams already understand.\n\nOwnership comes with responsibility. Backups, upgrades, and security patching for self-hosted installs are yours. Matomo also documents cookieless tracking and anonymization options.{{cite:Based on [Matomo](https://matomo.org/faq/general/faq_157/)'s documentation as of November 24th, 2026.}}"
     },
     {
       "id": "feature-depth",
       "title": "Feature depth",
       "dimension": "analytics-scope",
-      "content": "Matomo covers **web analytics, ecommerce, goals, funnels, custom dimensions, and tag manager** (Matomo Tag Manager). Plugin marketplace extends media analytics, A/B testing, and more.\n\nDepth approaches GA4 for many marketing use cases while staying privacy-configurable — including **cookieless tracking** modes and anonymization options. It is still primarily **web analytics**, not a full product analytics suite.\n\nHeatmaps and session recording exist via plugins or integrations but are not as polished as Hotjar out of the box."
+      "content": "Matomo is best when you need web analytics depth closer to classic GA: ecommerce, goals, funnels, custom dimensions, and Matomo Tag Manager. A plugin marketplace extends media analytics, A/B testing, and more.\n\nIt is still primarily web analytics, not a full product-analytics suite. Heatmaps and session recording exist via plugins or Cloud extras, but they are not as polished as Hotjar out of the box.\n\nUse [Plausible](/tools/plausible/) if you only need a short privacy dashboard. Stay on [GA4](/tools/google-analytics-4/) if Google Ads is weekly work."
     },
     {
       "id": "deployment",
-      "title": "Matomo Cloud vs On-Premise (self-hosted)",
+      "title": "Cloud vs On-Premise",
       "dimension": "deployment",
-      "content": "Matomo comes in two hosting models, and both keep 100% data ownership.\n\n| | Matomo Cloud | Matomo On-Premise |\n|---|---|---|\n| Who hosts it | Matomo, on its servers | You, on your own servers |\n| Data location | Frankfurt, Germany | Wherever you put your servers |\n| Price | from €22/month excl. tax (USD $26) for 50K hits | Core software free (Community); paid plugin bundles from €230/month |\n| Updates, backups, security | Included: hosting, maintenance, automatic updates, security monitoring, daily backups | Your job |\n| Premium features (funnels, heatmaps, A/B tests) | Included in Cloud plans | Bought as plugins or bundles (Team, Business, Enterprise) |\n| Limits | Cloud plan: 30 websites, 30 team members, 24 months raw data retention, reports kept forever; published hit tiers through 10M hits/month in JSON-LD | Community: unlimited users and hits |\n\n**Choose Cloud** if nobody on your team wants to run PHP and a database, patch servers and test backups. **Choose On-Premise** if you need data in a specific country or on your own infrastructure, or if your traffic makes per-hit pricing expensive.\n\nYou can switch later: Matomo will import On-Premise data into Cloud or export Cloud data for self-hosting.\n\n### Matomo hosting: what self-hosting actually costs\nThe software is free, but you still pay for a server, a database, SSL, backups and someone to apply updates. Paid On-Premise bundles ([matomo.org/pricing](https://matomo.org/pricing/), **November 24th, 2026**) are Team from €230/month (up to 5M hits, 4 users), Business from €1,209/month (up to 30M hits, 20 users) and Enterprise from €2,834/month (up to 100M hits, 50 users). Server sizing depends on traffic; see Matomo's [installation docs](https://matomo.org/docs/installation/) for requirements.\n\n### Backups\nMatomo Cloud includes daily backups. On-Premise, back up the database and config yourself and test restores, since a lost database means lost history.\n\nFor server, backup, and compliance cost versus hosted plans across Matomo, Umami, and Plausible CE, see [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "content": "Matomo comes in two hosting models. Both keep data ownership.\n\n| | Matomo Cloud | Matomo On-Premise |\n|---|---|---|\n| Who hosts it | Matomo, on its servers | You, on your own servers |\n| Data location | Frankfurt, Germany | Wherever you put your servers |\n| Price | €22/month excl. tax (USD $26) for 50,000 hits | Core software free (Community); paid plugin bundles from €230/month |\n| Updates, backups, security | Hosting, maintenance, automatic updates, security monitoring, daily backups | Your job |\n| Premium features (funnels, heatmaps, A/B tests) | Included in Cloud plans | Bought as plugins or bundles (Team, Business, Enterprise) |\n| Limits | Cloud plan: 30 websites, 30 team members, 24 months raw data retention, reports kept forever; published hit tiers through 10 million hits/month | Community: unlimited users and hits |\n\nChoose Cloud if nobody on your team wants to run PHP and a database, patch servers, and test backups. Choose On-Premise if you need data in a specific country or on your own infrastructure, or if your traffic makes per-hit pricing expensive.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}}\n\nYou can switch later. Matomo will import On-Premise data into Cloud or export Cloud data for self-hosting.\n\n### What self-hosting actually costs\nThe software is free, but you still pay for a server, a database, SSL, backups, and someone to apply updates. Paid On-Premise bundles are Team from **€230/month** (up to 5 million hits, 4 users), Business from **€1,209/month** (up to 30 million hits, 20 users), and Enterprise from **€2,834/month** (up to 100 million hits, 50 users).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}} Server sizing depends on traffic. See Matomo's [installation docs](https://matomo.org/docs/installation/) for requirements.\n\n### Backups\nMatomo Cloud includes daily backups. On-Premise, back up the database and config yourself and test restores, since a lost database means lost history.\n\nFor server, backup, and compliance cost versus hosted plans across Matomo, Umami, and Plausible CE, see [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     }
   ],
-  "setupNotes": "**Typical setup (cloud):**\n\n1. Create a Matomo Cloud site or install self-hosted on your server.\n2. Add the **tracking JavaScript** snippet or use Matomo Tag Manager.\n3. Configure **goals**, ecommerce (if applicable), and user privacy settings.\n4. Set up **consent** integration if required in your regions.\n5. Validate tracking with Matomo's real-time debugger.\n\nSelf-hosted production installs need SSL, backups, and ongoing updates in addition to the tracking snippet.\n\n**Common pitfalls:** under-resourced self-hosting, misconfigured cookieless mode breaking attribution, and comparing \"hits\" to GA4 \"events\" without alignment.",
-  "pricingNotes": "**Matomo Cloud** bills by monthly hits. [Matomo pricing](https://matomo.org/pricing/) JSON-LD (checked **November 24th, 2026**) lists **€22/month excl. tax** (USD **$26**) for **50,000 hits**, then €38 / $42 at 100k, €75 / $85 at 300k, €118 / $139 at 600k, €172 / $204 at 1M, €334 / $399 at 2M, €822 / $975 at 5M, and €1,600 / $1,900 at 10M. Cloud Business includes up to **30 websites** and **30 team members**; data is stored in **Frankfurt, Germany**. Hosting, automatic updates, security monitoring, and daily backups are included.\n\n**On-Premise Community** is **€0** (unlimited users and hits); you pay the server. Paid On-Premise bundles on the same page: **Team from €230/month** (up to 4 users, 5M hits), **Business from €1,209/month** (20 users, 30M hits), **Enterprise from €2,834/month** (50 users, 100M hits). Premium plugins are included on Cloud and sold separately or as bundles On-Premise.\n\nUse our [pricing calculator](/calculators/pricing/) with your hit estimates, then confirm checkout on the vendor page.",
+  "setupNotes": "Typical setup for Cloud:\n\n1. Create a Matomo Cloud site, or install self-hosted on your server.\n2. Add the tracking JavaScript snippet or use Matomo Tag Manager.\n3. Configure goals, ecommerce if applicable, and user privacy settings.\n4. Set up consent integration if required in your regions.\n5. Validate tracking with Matomo's real-time debugger.\n\nSelf-hosted production installs need SSL, backups, and ongoing updates in addition to the tracking snippet.\n\nCommon pitfalls include under-resourced self-hosting, misconfigured cookieless mode breaking attribution, and comparing hits to GA4 events without alignment.",
+  "benchmarkNotes": "We recorded a Matomo script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
+  "pricingNotes": "Matomo Cloud bills by monthly hits. The published entry plan is **€22/month excluding tax** (USD **$26**) for **50,000 hits**, then €38 / $42 at 100k, €75 / $85 at 300k, €118 / $139 at 600k, €172 / $204 at 1M, €334 / $399 at 2M, €822 / $975 at 5M, and €1,600 / $1,900 at 10M.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 24th, 2026.}} Cloud Business includes up to 30 websites and 30 team members. Data is stored in Frankfurt, Germany. Hosting, automatic updates, security monitoring, and daily backups are included.\n\nOn-Premise Community is **€0** (unlimited users and hits). You pay the server. Paid On-Premise bundles on the same page: Team from **€230/month** (up to 4 users, 5 million hits), Business from **€1,209/month** (20 users, 30 million hits), Enterprise from **€2,834/month** (50 users, 100 million hits). Premium plugins are included on Cloud and sold separately or as bundles On-Premise.\n\nUse our [pricing calculator](/calculators/pricing/) with your hit estimates.",
   "limitations": [
-    "Self-hosted ops burden is non-trivial — not a weekend project at scale.",
-    "UI and onboarding are less modern than Fathom/Plausible for casual users.",
+    "Self-hosted operations are non-trivial. It is not a weekend project at scale.",
+    "The UI and onboarding are less modern than Fathom or Plausible for casual users.",
     "Product analytics, flags, and replay are not native core strengths.",
-    "Plugin ecosystem quality varies — vet before production dependency.",
-    "See the recorded Matomo script benchmark for transfer size and Slow 4G load overhead."
+    "Plugin ecosystem quality varies. Vet before making a production dependency.",
+    "Recorded script numbers are on this profile’s What we measured cards."
   ],
   "faq": [
     {
@@ -50,19 +51,19 @@
     },
     {
       "question": "Is Matomo really GDPR-friendly?",
-      "answer": "Matomo provides tools for anonymization, consent, and EU hosting, but compliance depends on your configuration and legal context — not the logo alone."
+      "answer": "Matomo provides tools for anonymization, consent, and EU hosting, but compliance depends on your configuration and legal context, not the logo alone."
     },
     {
       "question": "Matomo vs Plausible?",
-      "answer": "Plausible for simplicity and speed. Matomo when you need deeper reporting, ecommerce, or self-hosting with GA-like flexibility."
+      "answer": "Choose Plausible for simplicity and speed. Choose Matomo when you need deeper reporting, ecommerce, or self-hosting with GA-like flexibility."
     },
     {
       "question": "Matomo Cloud vs On-Premise: which should I choose?",
-      "answer": "Choose Matomo Cloud if you want Matomo without running servers: hosting, updates, security monitoring and daily backups are included, and data is stored in Frankfurt, Germany. Choose On-Premise if you need full control of where data lives or have the engineering time to maintain it."
+      "answer": "Choose Matomo Cloud if you want Matomo without running servers. Hosting, updates, security monitoring, and daily backups are included, and data is stored in Frankfurt, Germany. Choose On-Premise if you need full control of where data lives or have the engineering time to maintain it."
     },
     {
       "question": "Is self-hosted Matomo free?",
-      "answer": "The core Matomo On-Premise software (Community) is free with unlimited users and hits, but you pay for hosting and maintenance. Premium features such as funnels, heatmaps and A/B testing are paid plugins or bundles, starting from €230/month for the Team bundle (matomo.org/pricing, checked 24 Nov 2026)."
+      "answer": "The core Matomo On-Premise software (Community) is free with unlimited users and hits, but you pay for hosting and maintenance. Premium features such as funnels, heatmaps, and A/B testing are paid plugins or bundles, starting from 230 euros per month for the Team bundle."
     },
     {
       "question": "Can I move from Matomo On-Premise to Matomo Cloud later?",

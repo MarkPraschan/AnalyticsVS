@@ -1,45 +1,45 @@
 {
   "title": "PostHog vs Plausible",
-  "description": "PostHog vs Plausible — compare product analytics with flags and replay vs simple privacy-first web analytics.",
+  "description": "PostHog vs Plausible. This page compares product analytics with flags and replay vs simple privacy-first web analytics.",
   "tools": [
     "posthog",
     "plausible"
   ],
   "category": "product-analytics",
   "winner": null,
-  "verdict": "PostHog is a product analytics suite for SaaS teams that need events, funnels, retention, session replay, feature flags, and experiments. Plausible is a privacy-first web analytics tool for marketing sites that need clean traffic and goal reports without GA4 complexity.",
-  "quickAnswer": "**PostHog** is the better fit if you need **in-product behavior, flags, and experiments**. **Plausible** is the better fit if you need **simple, privacy-respecting website analytics** with a lightweight script and optional self-hosting.",
-  "bottomLine": "Do not treat these as peers unless you only need pageviews. For blogs and marketing sites, Plausible (or Fathom) wins on simplicity, privacy posture, and script weight. For product-led SaaS, PostHog wins on capability — at the cost of heavier instrumentation and a much larger script on our recorded benchmark.",
+  "verdict": "PostHog is best when SaaS teams need events, funnels, retention, session replay, feature flags, and experiments. Use Plausible if a marketing site needs clean traffic and goal reports without GA4 complexity.",
+  "quickAnswer": "PostHog vs Plausible is product analytics versus cookieless web analytics. PostHog is best if you need in-product behavior, flags, and experiments. Use Plausible if you need simple, privacy-respecting website analytics with a lightweight script and optional self-hosting.",
+  "bottomLine": "Do not treat these as peers unless you only need pageviews. For blogs and marketing sites, Plausible (or Fathom) wins on simplicity, privacy posture, and script weight. Plausible Cloud Starter is $9/month at 10,000 pageviews. For product-led SaaS, PostHog wins on capability, at the cost of heavier instrumentation and a much larger script on our recorded benchmark. PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month.",
   "faq": [
     {
       "question": "Can Plausible replace PostHog?",
-      "answer": "No for product teams. Plausible does not offer feature flags, experiments, session replay, or deep retention/cohort product analytics."
+      "answer": "No for product teams. Plausible does not offer feature flags, experiments, session replay, or deep retention and cohort product analytics."
     },
     {
       "question": "Can PostHog replace Plausible?",
-      "answer": "For basic website traffic, yes — but it is usually overkill. If you only need referrers and pageviews, Plausible is simpler, lighter, and often cheaper to operate mentally even when PostHog’s free tier covers events."
+      "answer": "For basic website traffic, yes, but it is usually overkill. If you only need referrers and pageviews, Plausible is simpler and lighter. PostHog’s free Cloud tier can cover light event volume, but the product is built for instrumentation, not a marketing dashboard."
     },
     {
       "question": "Which is better for a SaaS marketing site plus app?",
-      "answer": "Common pattern: Plausible (or similar) on the marketing site and PostHog in the product. Some teams run PostHog everywhere; weigh script weight and event taxonomy cost."
+      "answer": "A common pattern is Plausible (or similar) on the marketing site and PostHog in the product. Some teams run PostHog everywhere. Weigh script weight and event taxonomy cost."
     },
     {
-      "question": "Which is more privacy-friendly?",
-      "answer": "Plausible is designed as cookieless privacy-first web analytics. PostHog can be configured carefully (and self-hosted) but autocapture, identified users, and session replay increase privacy review surface."
+      "question": "Which is more privacy-friendly, PostHog or Plausible?",
+      "answer": "Plausible is designed as cookieless privacy-first web analytics. PostHog can be configured carefully and self-hosted, but autocapture, identified users, and session replay increase privacy review surface."
     },
     {
-      "question": "How do script sizes compare?",
-      "answer": "On our Slow-4G fixture, Plausible transferred about 3.2&nbsp;KiB with ~+250&nbsp;ms load overhead. PostHog transferred about 144&nbsp;KiB with ~+1.29&nbsp;s overhead. Full results are on the [benchmarks](/benchmarks/) pages."
+      "question": "How do PostHog and Plausible script sizes compare?",
+      "answer": "On our Slow-4G fixture, Plausible transferred about 3.2 KiB with about +250 ms load overhead. PostHog transferred about 144 KiB with about +1.29 s overhead. Full results are on the benchmarks pages."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Category mismatch is the point",
-      "content": "Founders often search this pair when deciding whether a \"simple analytics\" tool is enough. If your questions are product questions, Plausible will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy and noisy."
+      "title": "How to choose",
+      "content": "Founders often search PostHog vs Plausible when deciding whether a simple analytics tool is enough. If your questions are product questions, Plausible will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy and noisy.\n\nPlausible is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Plausible on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/) if you prefer Fathom’s hosted shape."
     },
     {
-      "title": "Self-hosting",
-      "content": "Both offer self-hosted paths. Plausible’s self-hosted edition is a lighter ops footprint than full PostHog (ClickHouse/Kafka class). Most startups should start on each vendor’s cloud and revisit self-hosting for compliance or cost later."
+      "title": "Pricing and self-hosting",
+      "content": "Plausible Cloud Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} PostHog Cloud includes 1 million analytics events and **5,000** session recordings free every month, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nBoth offer self-hosted paths. Plausible Community Edition is a lighter ops footprint than full PostHog. Most startups should start on each vendor’s cloud and revisit self-hosting for compliance or cost later. Ops primer: [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     }
   ],
   "seoTitle": "PostHog vs Plausible 2026: Product vs Privacy Analytics",

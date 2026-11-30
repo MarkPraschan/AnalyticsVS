@@ -26,18 +26,17 @@ const { rows } = Astro.props;
 ---
 
 <div class="table-scroll rounded-xl border border-border">
-  <table class="w-full min-w-[40rem] border-collapse bg-page text-left text-base">
+  <table class="w-full min-w-[36rem] border-collapse bg-page text-left text-[1rem]">
     <caption class="sr-only">
       Recorded analytics script benchmarks sorted by transfer size
     </caption>
     <thead>
       <tr class="border-b border-border bg-surface-raised text-sm text-muted">
-        <th scope="col" class="px-3 py-3 font-medium">Tool / install</th>
+        <th scope="col" class="px-3 py-3 font-medium">Tool</th>
         <th scope="col" class="px-3 py-3 font-medium">Transfer</th>
         <th scope="col" class="px-3 py-3 font-medium">Decoded</th>
         <th scope="col" class="px-3 py-3 font-medium">Load overhead</th>
         <th scope="col" class="px-3 py-3 font-medium">Loading</th>
-        <th scope="col" class="px-3 py-3 font-medium">Report</th>
       </tr>
     </thead>
     <tbody>
@@ -55,10 +54,13 @@ const { rows } = Astro.props;
           return (
             <tr class="border-b border-border last:border-b-0">
               <th scope="row" class="px-3 py-3 font-heading font-semibold text-fg">
-                <span class="flex items-center gap-2">
+                <a
+                  href={`/benchmarks/${data.slug}/`}
+                  class="flex items-center gap-2 text-fg no-underline hover:underline"
+                >
                   {tool && <ToolMark tool={tool.data} size="sm" href={false} />}
                   <span>{label}</span>
-                </span>
+                </a>
               </th>
               <td class:list={['px-3 py-3 tabular-nums', benchRatingClass(transferRating)]}>
                 <span title={benchRatingLabel(transferRating)}>{formatKib(transfer)}</span>
@@ -73,11 +75,6 @@ const { rows } = Astro.props;
                 <span title={benchRatingLabel(loadingRating)}>
                   {formatLoadingMode(data.install?.loading)}
                 </span>
-              </td>
-              <td class="px-3 py-3">
-                <a href={`/benchmarks/${data.slug}/`} class="font-medium no-underline hover:underline">
-                  Full report →
-                </a>
               </td>
             </tr>
           );

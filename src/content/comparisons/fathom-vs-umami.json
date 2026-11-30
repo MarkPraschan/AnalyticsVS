@@ -1,45 +1,49 @@
 {
   "title": "Fathom vs Umami",
-  "description": "Fathom Analytics vs Umami — compare polished hosted privacy analytics vs open-source self-hostable web analytics.",
+  "description": "Fathom Analytics vs Umami. This page compares polished hosted privacy analytics vs open-source self-hostable web analytics.",
   "tools": [
     "fathom",
     "umami"
   ],
   "category": "privacy-analytics",
   "winner": null,
-  "verdict": "Fathom (hosted) is the polished managed privacy analytics product with vendor support and a higher pageview-tier floor. Umami is the open-source / self-host path (plus Umami Cloud) for developers who want ownership and lower marginal cost at scale.",
-  "quickAnswer": "**Fathom** is the better fit if you want **managed, polished privacy analytics** without running infrastructure. **Umami** is the better fit if you want **MIT open source, self-hosting (or cheap cloud), and full data ownership** and can handle ops.",
-  "bottomLine": "Pick **hosted Fathom** for founders who want a clean dashboard and support, and will pay from ~$15/month for 100K pageviews. Pick **Umami** when Docker/VPS comfort is high and recurring SaaS analytics fees feel wrong. Also compare **Plausible** if you want open source plus a mature managed cloud middle ground.",
+  "verdict": "Fathom is best when you want managed, cookieless privacy analytics with vendor support and many sites on one plan. Use Umami if you want MIT open source, self-hosting or a cheap Cloud start, and full data ownership, and you can handle ops.",
+  "quickAnswer": "Fathom vs Umami is hosted polish versus open-source ownership. Fathom is best if you want managed privacy analytics without running infrastructure. Use Umami if you want MIT open source, self-hosting or Umami Cloud, and can maintain the stack.",
+  "bottomLine": "Pick hosted Fathom for founders who want a clean dashboard and support. Hosted plans start at $15/month for 100,000 pageviews, with a 7-day trial that requires a card and at least 50 sites on every plan. Pick Umami when Docker or VPS comfort is high and a SaaS analytics fee feels wrong. Umami Cloud Hobby is $0 up to 100,000 events. Pro is $20/month. Business is $200/month. Also compare Plausible if you want open source plus a mature managed cloud middle ground.",
   "faq": [
     {
       "question": "Is Fathom open source?",
-      "answer": "Hosted Fathom Analytics is proprietary SaaS. Fathom Lite is a separate free self-hosted product with fewer features and no vendor support — different from Umami’s MIT community model."
+      "answer": "Hosted Fathom Analytics is proprietary SaaS. Fathom Lite is a separate free self-hosted product with fewer features and no vendor support. That is different from Umami’s MIT community model."
     },
     {
       "question": "Is Umami easier than Fathom?",
-      "answer": "Hosted Fathom is easier for non-developers. Self-hosted Umami is easier for developers who already ship Docker apps and want zero analytics SaaS lock-in."
+      "answer": "Hosted Fathom is easier for non-developers. Self-hosted Umami is easier for developers who already ship Docker apps and want zero analytics SaaS lock-in. Umami Cloud Hobby is the managed start if you want Umami without ops."
     },
     {
-      "question": "Which is cheaper?",
-      "answer": "At low traffic, hosted Fathom’s $15/100K entry can beat some competitors’ site limits but costs more than a tiny VPS running Umami. At high traffic, self-hosted Umami often undercuts per-pageview SaaS if your time is cheap. Use the pricing calculator for SaaS tiers; add hosting for Umami self-host estimates."
+      "question": "Which is cheaper, Fathom or Umami?",
+      "answer": "At low traffic, hosted Fathom’s $15/month at 100,000 pageviews costs more than Umami Cloud Hobby at $0 for 100,000 events, and more than a tiny VPS running self-hosted Umami. At high traffic, self-hosted Umami often undercuts per-pageview SaaS if your time is cheap. Umami Cloud Pro is $20/month. Business is $200/month. Use the pricing calculator for SaaS tiers and add hosting for Umami self-host estimates."
     },
     {
-      "question": "Which has better privacy?",
-      "answer": "Both aim at privacy-friendly web analytics. Hosted Fathom keeps data on Fathom’s cloud; Umami self-hosted keeps data on your servers. Legal review still applies for either path."
+      "question": "Which has better privacy, Fathom or Umami?",
+      "answer": "Both aim at privacy-friendly web analytics. Hosted Fathom keeps data on Fathom’s cloud. Umami self-hosted keeps data on your servers. Legal review still applies for either path."
     },
     {
-      "question": "How do scripts compare?",
-      "answer": "Fathom’s recorded bench is lightweight (~2.7&nbsp;KiB transfer, ~+251&nbsp;ms overhead). Umami’s script weight is not yet recorded on AnalyticsVS."
+      "question": "How do Fathom and Umami scripts compare?",
+      "answer": "Fathom’s recorded bench is lightweight, about 2.7 KiB transfer and about +251 ms overhead. Umami’s script weight is not yet recorded on AnalyticsVS."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Triangle with Plausible",
-      "content": "We already publish Plausible vs Fathom and Plausible vs Umami. This page closes the third side: managed polish (Fathom) vs open-source ownership (Umami). Many teams still land on Plausible as the default compromise."
+      "title": "How to choose",
+      "content": "We already publish [Plausible vs Fathom](/compare/plausible-vs-fathom/) and [Plausible vs Umami](/compare/plausible-vs-umami/). This page closes the third side: managed polish versus open-source ownership.\n\nFathom is best when you want a hosted cookieless dashboard and support, with at least 50 sites on the entry plan. Use Umami if you want MIT-licensed self-hosting, or Umami Cloud Hobby when a **$0** hosted start is enough. Many teams still land on Plausible as the default compromise.\n\n[Fathom Lite](https://usefathom.com/pricing/lite) is a separate free self-hosted download with fewer features and no vendor support. It is not hosted Fathom in a container. Ops cost for self-hosting is in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
-      "title": "Affiliate status",
-      "content": "Fathom’s affiliate program exists but is not enabled on AnalyticsVS until signup is complete. Umami has no referral program here. See [disclosure](/disclosure/)."
+      "title": "Pricing",
+      "content": "Hosted Fathom starts at **$15/month** for up to 100,000 monthly pageviews, with a 7-day trial (card required) and at least 50 sites on every plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 19th, 2026.}}\n\nUmami Cloud Hobby is **$0** up to 100,000 events, one website, and six months of retention.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of November 30th, 2026.}} Pro is $20/month for 1 million events. Business is $200/month for 10 million events and 5,000 replays.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of August 2026.}} Self-hosted Umami has no license fee. You pay for the machine and the time to update it.\n\nRun hosted bands through the [pricing calculator](/calculators/pricing/). Add hosting for Umami self-host estimates."
+    },
+    {
+      "title": "Affiliate disclosure",
+      "content": "AnalyticsVS may earn a commission from [Fathom](https://usefathom.com/ref/U4V5UE) visit links. Referred Fathom customers get **$10** off their first invoice. Umami has no referral program here. Verdicts are independent. See [disclosure](/disclosure/)."
     }
   ],
   "seoTitle": "Fathom vs Umami 2026: Hosted vs Open-Source Analytics",

@@ -1,68 +1,68 @@
 {
   "title": "PostHog vs Hotjar",
-  "description": "PostHog vs Hotjar — compare product analytics with feature flags and experiments vs heatmaps, session recordings, and on-site surveys.",
+  "description": "PostHog vs Hotjar. This page compares product analytics with feature flags and experiments vs heatmaps, session recordings, and on-site surveys.",
   "tools": [
     "posthog",
     "hotjar"
   ],
   "category": "behavior-analytics",
   "winner": null,
-  "verdict": "PostHog is built for product and engineering teams that need event-based analytics, session replay tied to product metrics, feature flags, and experiments in one stack. Hotjar is built for marketing and UX teams that need heatmaps, session recordings, and on-site surveys to diagnose page-level friction — usually alongside a separate traffic or product analytics tool.",
-  "quickAnswer": "**PostHog** is the better fit if you need **product funnels, retention, feature flags, and experiments** with replay tied to those events. **Hotjar** is the better fit if you need **heatmaps, rage-click diagnosis, and on-page surveys** for marketing or UX optimization — and you already have (or will keep) a separate analytics baseline.",
-  "bottomLine": "Choose **PostHog** when your primary questions are product questions: activation, feature adoption, experiment outcomes, and engineering-owned instrumentation. Choose **Hotjar** when your primary questions are UX questions on specific pages: where people click, how far they scroll, and what feedback they leave. Teams sometimes use both — Hotjar for qualitative page diagnosis and PostHog for product telemetry — but picking one first depends on which team owns the problem.",
+  "verdict": "PostHog is best when product and engineering teams need event-based analytics, session replay tied to product metrics, feature flags, and experiments in one stack. Use Hotjar if marketing and UX teams need heatmaps, session recordings, and on-site surveys to diagnose page-level friction, usually alongside a separate traffic or product analytics tool.",
+  "quickAnswer": "PostHog vs Hotjar is product telemetry versus page-level UX. PostHog is best if you need product funnels, retention, feature flags, and experiments with replay tied to those events. Use Hotjar if you need heatmaps, rage-click diagnosis, and on-page surveys for marketing or UX, and you already have (or will keep) a separate analytics baseline.",
+  "bottomLine": "Choose PostHog when your primary questions are product questions: activation, feature adoption, experiment outcomes, and engineering-owned instrumentation. PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month. Choose Hotjar when your primary questions are UX questions on specific pages: where people click, how far they scroll, and what feedback they leave. Contentsquare Experience Analytics Free is $0. Growth is $39/month billed annually, or $49/month billed monthly. Teams sometimes use both, Hotjar for qualitative page diagnosis and PostHog for product telemetry, but picking one first depends on which team owns the problem.",
   "faq": [
     {
       "question": "Can Hotjar replace PostHog?",
-      "answer": "No for product analytics. Hotjar does not provide feature flags, A/B experiments, retention cohorts, or a full event taxonomy for SaaS product metrics. It complements traffic tools; it does not replace a product analytics platform."
+      "answer": "No for product analytics. Hotjar does not provide feature flags, A/B experiments, retention cohorts, or a full event taxonomy for SaaS product metrics. It complements traffic tools. It does not replace a product analytics platform."
     },
     {
       "question": "Can PostHog replace Hotjar?",
-      "answer": "Partially for session replay. PostHog includes replay and some visual tools, but Hotjar remains stronger for marketing-oriented heatmaps, scroll maps, and on-site survey/feedback widgets aimed at UX and growth teams."
+      "answer": "Partially for session replay. PostHog includes replay and some visual tools, but Hotjar remains stronger for marketing-oriented heatmaps, scroll maps, and on-site survey and feedback widgets aimed at UX and growth teams."
     },
     {
-      "question": "Which is better for a SaaS product team?",
+      "question": "Which is better for a SaaS product team, PostHog or Hotjar?",
       "answer": "PostHog in most cases. It ties user journeys to named events, flags, and experiments. Hotjar is still useful if marketers own landing-page conversion diagnosis and need heatmaps without waiting on engineering event schemas."
     },
     {
       "question": "Which is better for landing-page UX?",
-      "answer": "Hotjar for heatmaps, recordings scoped to key URLs, and surveys. Pair it with GA4, Plausible, or PostHog for traffic and conversion counts — Hotjar alone does not replace acquisition analytics."
+      "answer": "Hotjar for heatmaps, recordings scoped to key URLs, and surveys. Pair it with GA4, Plausible, or PostHog for traffic and conversion counts. Hotjar alone does not replace acquisition analytics."
     },
     {
-      "question": "How do privacy tradeoffs differ?",
-      "answer": "Both involve client-side capture that can include personal data when recording is enabled. Hotjar’s heatmaps and recordings typically need careful suppression and consent in regulated markets. PostHog’s replay and autocapture raise similar issues plus event identity — configure masking, consent, and retention for whichever tool you enable."
+      "question": "How do privacy tradeoffs differ between PostHog and Hotjar?",
+      "answer": "Both involve client-side capture that can include personal data when recording is enabled. Hotjar’s heatmaps and recordings typically need careful suppression and consent in regulated markets. PostHog’s replay and autocapture raise similar issues plus event identity. Configure masking, consent, and retention for whichever tool you enable."
     },
     {
-      "question": "Which is cheaper to start?",
-      "answer": "PostHog Cloud includes a large free event tier that works for many early startups. Hotjar’s free tier is limited by daily recorded sessions; paid plans start at $39/month for more session capacity. Compare your expected events vs recorded sessions in our pricing calculator."
+      "question": "Which is cheaper to start, PostHog or Hotjar?",
+      "answer": "PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month, which works for many early startups. Hotjar’s Experience Analytics Free plan is $0. Growth starts at $39/month billed annually, or $49/month billed monthly. Compare your expected events versus recorded sessions in our pricing calculator."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Replay is not the same product",
-      "content": "Both advertise **session replay**, but the surrounding product differs. PostHog replay is meant to sit next to **product events, funnels, and flags**. Hotjar replay sits next to **heatmaps and surveys** for page-level UX. If you only need “watch users on the pricing page,” Hotjar is usually the shorter path. If you need “watch users who failed activation after signup,” PostHog’s event-linked workflow wins."
+      "title": "How to choose",
+      "content": "Both advertise session replay, but the surrounding product differs. PostHog replay is meant to sit next to product events, funnels, and flags. Hotjar replay sits next to heatmaps and surveys for page-level UX.\n\nIf you only need to watch users on the pricing page, Hotjar is usually the shorter path. If you need to watch users who failed activation after signup, PostHog’s event-linked workflow wins.\n\nIf you are leaving Hotjar for reasons other than product analytics (price, surveys, or a free heatmap tool), see [Hotjar alternatives](/learn/hotjar-alternatives/). Dollar-for-dollar recording volume lives on [session replay pricing](/learn/session-replay-pricing/). Plan names live on [Hotjar pricing](/learn/hotjar-pricing/)."
     },
     {
-      "title": "Script weight context",
-      "content": "We have a recorded PostHog script benchmark on AnalyticsVS (~144&nbsp;KiB transfer, roughly +1.3&nbsp;s load overhead on our empty Slow-4G fixture). Hotjar’s script weight is not yet measured here — treat performance claims as pending until we publish a Hotjar fixture result."
+      "title": "Pricing",
+      "content": "PostHog Cloud includes 1 million analytics events and **5,000** web recordings free every month, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nHotjar is sold as Contentsquare Experience Analytics. Free is $0. Growth is **$39/month** billed annually, or $49/month billed monthly.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nRecorded PostHog script measurements are in What we measured on this page. Hotjar has no recorded AnalyticsVS fixture yet. Do not treat guessed script weight as a substitute. See [benchmarks](/benchmarks/)."
     },
     {
       "title": "Affiliate disclosure",
-      "content": "AnalyticsVS may earn a commission from Hotjar / Contentsquare visit links. PostHog links are direct (no affiliate program on our directory). This does not change comparison verdicts — see our [disclosure](/disclosure/)."
+      "content": "AnalyticsVS may earn a commission from Hotjar / Contentsquare visit links. PostHog links are direct, with no affiliate program on our directory. This does not change comparison verdicts. See [disclosure](/disclosure/)."
     }
   ],
-  "afterVerdict": "If you are leaving Hotjar for reasons other than product analytics — price, surveys, or a free overlay — see [Hotjar alternatives](/learn/hotjar-alternatives/) (Clarity, Mouseflow, Lucky Orange, FullStory, Crazy Egg, Contentsquare). Affiliate visit links for Hotjar use our Contentsquare partner URL; see [disclosure](/disclosure/).",
+  "afterVerdict": "If you are leaving Hotjar for reasons other than product analytics (price, surveys, or a free heatmap tool), see [Hotjar alternatives](/learn/hotjar-alternatives/) (Clarity, Mouseflow, Lucky Orange, FullStory, Crazy Egg, Contentsquare). Affiliate visit links for Hotjar use our Contentsquare partner URL; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
       "href": "/learn/website-heatmaps/",
-      "label": "Website heatmaps primer"
+      "label": "When heatmaps are the right tool"
     },
     {
       "href": "/learn/hotjar-alternatives/",
-      "label": "Hotjar alternatives"
+      "label": "Free and paid Hotjar alternatives"
     },
     {
       "href": "/learn/hotjar-pricing/",
-      "label": "Hotjar pricing explained"
+      "label": "Hotjar (Contentsquare) plan prices"
     }
   ],
   "seoTitle": "PostHog vs Hotjar 2026: Session Replay, Heatmaps & Pricing",

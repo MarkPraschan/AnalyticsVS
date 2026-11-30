@@ -1,38 +1,38 @@
 {
   "title": "Google Analytics vs DataFast",
-  "description": "Google Analytics 4 vs DataFast — compare free Google web analytics vs revenue attribution analytics for Stripe SaaS.",
+  "description": "Google Analytics 4 vs DataFast. This page compares free Google web analytics vs revenue attribution analytics for Stripe SaaS.",
   "tools": [
     "google-analytics-4",
     "datafast"
   ],
   "category": "product-analytics",
   "winner": null,
-  "verdict": "GA4 is free, deep, and tightly integrated with Google Ads and BigQuery — but revenue attribution for indie Stripe checkouts takes deliberate ecommerce event setup. DataFast is a paid, narrower tool that makes channel-to-revenue reporting the product for small SaaS teams willing to wire payment metadata.",
-  "quickAnswer": "**Google Analytics 4** is the better fit if you need **free, full-funnel web/app analytics** and Google ecosystem links. **DataFast** is the better fit if you primarily need **which marketing channel drove Stripe (or similar) revenue** with less GA4 instrumentation tax.",
-  "bottomLine": "Stay on **GA4** when ads attribution, BigQuery, or $0 SaaS cost dominate. Switch or add **DataFast** when your painful question is revenue-per-channel for a short online checkout path and you do not want to build that join in GA4. Many indie founders use DataFast for acquisition ROI and keep GA4 only if Google Ads demands it.",
+  "verdict": "Google Analytics 4 is best when you want free full-funnel web and app analytics plus Google Ads and BigQuery. Use DataFast if the weekly question is which blog post, ad, or referrer produced a paid customer, and you can connect a payment provider.",
+  "quickAnswer": "Google Analytics 4 is best when you need **$0** web and app analytics tied to Ads, Search Console, or BigQuery. Use DataFast if you primarily need which marketing channel drove Stripe (or similar) revenue without building that join in GA4. The DataFast Starter plan is **$9/month** for up to 10,000 events.",
+  "bottomLine": "Stay on GA4 when ads attribution, BigQuery, or a $0 SaaS line dominate. Add or switch to DataFast when the painful question is revenue per channel on a short online checkout path. Many indie founders use DataFast for acquisition ROI and keep GA4 only if Google Ads demands it.",
   "faq": [
     {
       "question": "Can GA4 do what DataFast does for Stripe?",
-      "answer": "GA4 can track purchases and revenue with ecommerce events, but matching marketing channels to Stripe payments usually means careful tagging, consent mode, and maintenance. DataFast’s product is that join via payment-provider connection and visitor/session metadata."
+      "answer": "GA4 can track purchases and revenue with ecommerce events, but matching marketing channels to Stripe payments usually means careful tagging, Consent Mode, and ongoing maintenance. DataFast’s product is that join via a payment-provider connection and visitor or session metadata."
     },
     {
       "question": "Can DataFast replace GA4?",
-      "answer": "For indie SaaS marketing analytics focused on traffic and revenue channels, often yes. It does not replace Google Ads native linking, app+web properties, or warehouse-scale analysis."
+      "answer": "For indie SaaS marketing analytics focused on traffic and revenue channels, often yes. It does not replace Google Ads native linking, app-and-web properties, or warehouse-scale analysis."
     },
     {
       "question": "Which is cheaper?",
-      "answer": "GA4 standard is free. DataFast is a paid SaaS from $9/month entry tiers. Compare whether free-but-complex beats paid-but-focused for your team’s time."
+      "answer": "Standard Google Analytics 4 has no subscription fee. DataFast Starter is $9/month for up to 10,000 events, with a 14-day free trial and no card required. Compare whether free-but-complex beats paid-but-focused for your team’s time."
     },
     {
       "question": "Is DataFast more private than GA4?",
-      "answer": "DataFast positions as privacy-friendly without ad-network tracking. GA4 typically involves cookies, Google processing, and consent banners in GDPR regions. DataFast default mode still uses first-party cookies for journeys/attribution; cookieless mode is available with tradeoffs."
+      "answer": "DataFast positions as privacy-friendly without ad-network tracking. GA4 typically involves cookies, Google processing, and consent banners in GDPR regions. DataFast’s default mode still uses first-party cookies for journeys and attribution. Cookieless mode is available, with weaker multi-day identity."
     },
     {
       "question": "Which script is lighter?",
-      "answer": "On our recorded benches, DataFast is in the lightweight cluster (~6&nbsp;KiB transfer, ~+260&nbsp;ms overhead). GA4 is heavy (~171&nbsp;KiB, ~+1.16&nbsp;s). See [benchmarks](/benchmarks/)."
+      "answer": "This page already shows recorded script measurements in What we measured. Open that section, then the benchmarks hub, for transfer size and Slow 4G load overhead. Do not treat guessed script weight as a substitute for those recorded rows."
     }
   ],
-  "afterVerdict": "For the broader **stripe attribution** / revenue attribution analytics job — DataFast’s processor join vs GA4 ecommerce events vs Fathom/Plausible valued events — see [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Affiliate visit links for DataFast use our partner URL; see [disclosure](/disclosure/).",
+  "afterVerdict": "If the real question is which traffic sources make money, read [Stripe attribution](/learn/stripe-revenue-attribution/). Try [DataFast](https://datafa.st/?via=analyticsvs) when you can connect Stripe (or similar) and pass visitor IDs into checkout. Stay on [GA4](/tools/google-analytics-4/) if Google Ads or BigQuery is weekly work. Want cookieless traffic without a payment join? See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/). Affiliate visit links use our partner URL; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
       "href": "/learn/stripe-revenue-attribution/",
@@ -40,21 +40,25 @@
     },
     {
       "href": "/learn/setup-events-datafast/",
-      "label": "Set up DataFast events and revenue"
+      "label": "How to set up DataFast events and revenue"
     },
     {
       "href": "/compare/fathom-vs-datafast/",
-      "label": "Fathom vs DataFast"
+      "label": "Fathom vs DataFast if you only need traffic or also revenue"
     },
     {
       "href": "/compare/google-analytics-vs-fathom/",
-      "label": "Google Analytics vs Fathom"
+      "label": "Google Analytics vs Fathom for cookieless traffic"
     }
   ],
   "editorialNotes": [
     {
+      "title": "How to choose",
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}}\n\nIf you only need cookieless pages, referrers, and goals, use [Fathom](/tools/fathom/) instead. Hosted Fathom starts at $15/month for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf explorations are sampled or BigQuery export is truncated, get a 360 quote or a warehouse tool. DataFast will not raise those ceilings."
+    },
+    {
       "title": "Instrumentation tax",
-      "content": "GA4’s tax is learning explorations, consent, and ecommerce event design. DataFast’s tax is connecting a payment provider and passing visitor/session IDs into checkout. Budget for whichever join you actually need."
+      "content": "GA4’s tax is learning explorations, consent, and ecommerce event design. DataFast’s tax is connecting a payment provider and passing visitor and session IDs into checkout.\n\nOn Stripe Checkout, DataFast’s docs say to pass visitor and session identifiers in session metadata after you connect Stripe. Missing metadata is the usual failure mode: revenue appears with direct or unknown sources.{{cite:Based on [DataFast](https://datafa.st/docs/stripe-checkout-api)'s documentation as of November 11th, 2026.}}\n\nDefault DataFast tracking uses first-party cookies. Cookieless mode turns that off. Identifiers rotate about every 24 hours, which weakens multi-day journeys and revenue attribution. Stay on the default script if channel-to-revenue matching is the job.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of November 11th, 2026.}}"
     },
     {
       "title": "Affiliate disclosure",

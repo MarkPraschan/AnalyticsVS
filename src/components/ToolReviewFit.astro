@@ -13,10 +13,10 @@ function renderFitItem(item: string) {
 }
 ---
 
-<section id="best-for" class="mt-10">
+<section id="best-for" class="tool-review-fit mt-10">
   <h2 class="article-heading">Who is it for?</h2>
   <div class="prose-content review-prose mt-4">
-    <h3 class="!mt-0">Good fit for…</h3>
+    <p class="fit-checklist__subheading fit-checklist__subheading--good !mt-0">Good fit for…</p>
     <ul class="fit-checklist">
       {
         review.bestFor.map((item) => (
@@ -28,9 +28,7 @@ function renderFitItem(item: string) {
       }
     </ul>
 
-    <h3>
-      Not a great fit for…
-    </h3>
+    <p class="fit-checklist__subheading fit-checklist__subheading--bad mt-6">Not a great fit for…</p>
     <ul class="fit-checklist">
       {
         review.notFor.map((item) => (

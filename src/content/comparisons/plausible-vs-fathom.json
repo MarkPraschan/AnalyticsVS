@@ -1,33 +1,42 @@
 {
   "title": "Plausible vs Fathom",
-  "description": "Plausible Analytics vs Fathom Analytics — two leading privacy-first analytics tools compared on pricing, features, and performance.",
+  "description": "Plausible Analytics vs Fathom Analytics. Two leading privacy-first analytics tools compared on pricing, features, and performance.",
   "tools": [
     "plausible",
     "fathom"
   ],
   "category": "privacy-analytics",
-  "verdict": "Both are excellent privacy-first alternatives to GA4. Plausible tends to be slightly cheaper at lower traffic tiers and offers open-source self-hosting. Fathom offers hosted simplicity plus Fathom Lite for free self-hosting with fewer features.",
-  "quickAnswer": "**Plausible** and **Fathom** are both strong privacy-first alternatives to GA4. The usual decider is traffic-tier pricing and whether you want managed hosting or self-hosting — see our head-to-head for specifics.",
-  "bottomLine": "You can't go wrong with either for privacy-focused web analytics. Choose **Plausible** for lower hosted entry pricing and open-source self-hosting. Choose **hosted Fathom Analytics** for a polished managed experience at moderate traffic, or **Fathom Lite** if you want free self-hosting and can handle ops yourself.",
+  "verdict": "Plausible is best when you want a lower hosted entry price, EU-hosted Cloud, and an open-source Community Edition you can self-host. Use hosted Fathom if you want a polished managed dashboard, the same features on every plan, and at least 50 sites included from $15/month at 100,000 pageviews. Use Fathom Lite only if you want a free self-hosted download and can handle ops yourself.",
+  "quickAnswer": "Plausible vs Fathom is two cookieless GA4 alternatives, not a photo finish on the same invoice. Plausible is best for a small site that wants Starter at $9/month for 10,000 pageviews, or for teams that will self-host Community Edition. Use hosted Fathom if you want many sites on one plan and a 7-day trial with a card required.",
+  "bottomLine": "You cannot go wrong with either for privacy-focused web analytics. Choose Plausible for lower hosted entry pricing and AGPLv3 self-hosting. Choose hosted Fathom Analytics for a managed experience at moderate traffic, with $15/month at 100,000 pageviews, 50 sites, and a 7-day trial that requires a card. Choose Fathom Lite if you want free self-hosting and can handle ops yourself.",
   "faq": [
     {
       "question": "Are Plausible and Fathom both cookieless?",
-      "answer": "Yes. Both tools are designed to work without cookies and without collecting personal data, making them popular GDPR-friendly choices."
+      "answer": "Yes. Both tools are designed to work without cookies and without collecting personal data, making them popular GDPR-friendly choices. Confirm consent needs with counsel for your jurisdiction."
     },
     {
-      "question": "Which is cheaper for a small blog?",
-      "answer": "Plausible starts at $9/month for 10K pageviews. Fathom starts at $15/month for 100K pageviews. For very small sites, Plausible is typically less expensive."
+      "question": "Which is cheaper for a small blog, Plausible or Fathom?",
+      "answer": "Plausible Cloud Starter is $9/month for 10,000 pageviews. Fathom starts at $15/month for 100,000 pageviews, with at least 50 sites included. For a very small single site, Plausible is typically less expensive. For many sites near 100,000 pageviews, Fathom’s included site floor can win."
     },
     {
-      "question": "Can I self-host either tool?",
-      "answer": "Plausible offers a self-hosted open-source edition. Fathom's hosted product (Fathom Analytics) is cloud-only, but Fathom Lite is a separate free self-hosted option with fewer features and no vendor support."
+      "question": "Can I self-host Plausible or Fathom?",
+      "answer": "Plausible offers a self-hosted open-source Community Edition. Fathom’s hosted product (Fathom Analytics) is cloud-only. Fathom Lite is a separate free self-hosted option with fewer features and no vendor support."
     },
     {
-      "question": "Do both support custom events?",
-      "answer": "Yes. Both Plausible and Fathom support custom event tracking for goals like signups, downloads, and button clicks."
+      "question": "Do Plausible and Fathom both support custom events?",
+      "answer": "Yes. Both Plausible and Fathom support custom event tracking for goals like signups, downloads, and button clicks. On Fathom, custom events count toward the pageview allowance."
     }
   ],
-  "editorialNotes": [],
+  "editorialNotes": [
+    {
+      "title": "How to choose",
+      "content": "Both are excellent privacy-first alternatives to GA4. The usual decider is traffic-tier pricing and whether you want managed hosting or self-hosting.\n\nPlausible is best when you want cookieless pageviews, referrers, and goals on EU-hosted Cloud, or when you will run Community Edition yourself. Use hosted Fathom if you want the same analytics features on every plan and at least **50 sites** included. Use Fathom Lite only if you accept fewer features and no vendor support.\n\nIf you need Stripe revenue by channel, neither is the product. See [Plausible vs DataFast](/compare/plausible-vs-datafast/) and [Fathom vs DataFast](/compare/fathom-vs-datafast/). If you need Matomo-depth ecommerce or heatmaps, see [Plausible vs Matomo](/compare/matomo-vs-plausible/) and [Fathom vs Matomo](/compare/fathom-vs-matomo/)."
+    },
+    {
+      "title": "Pricing and privacy",
+      "content": "Plausible Cloud Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} Hosted Fathom is **$15/month** at 100,000 pageviews, with a 7-day trial that requires a card and no free plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 19th, 2026.}} Both are cookieless by design. Plausible Cloud processes visitor data in the EU. Fathom states no cookie banner is required for its tracking. Confirm with counsel.\n\nPlausible Community Edition is AGPLv3 self-hosted software. Hosted Fathom Analytics is proprietary SaaS. Fathom Lite is a separate free self-hosted download, not the hosted product in a container. Primer: [cookieless analytics](/learn/cookieless-analytics/). Ops: [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+    }
+  ],
   "seoTitle": "Plausible vs Fathom Analytics 2026: Pricing & Features",
   "seoDescription": "Plausible vs Fathom Analytics compared: pricing by pageviews, privacy, EU hosting, script speed benchmarks and features. Pick the right privacy-first tool."
 }

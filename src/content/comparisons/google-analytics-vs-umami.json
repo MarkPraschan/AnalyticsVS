@@ -1,47 +1,48 @@
 {
   "title": "Google Analytics vs Umami",
-  "description": "Google Analytics 4 vs Umami — compare free Google analytics vs open-source self-hostable privacy-friendly web analytics.",
+  "description": "Google Analytics 4 vs Umami. This page compares free Google analytics vs open-source self-hostable privacy-friendly web analytics.",
   "tools": [
     "google-analytics-4",
     "umami"
   ],
   "category": "privacy-analytics",
   "winner": null,
-  "verdict": "Choose Umami when you want open-source, self-hostable (or Umami Cloud) web analytics with a simple dashboard and cookieless options. Choose GA4 when you need free Google ecosystem depth — Ads, Search Console, BigQuery — and can accept cookie/consent complexity.",
-  "quickAnswer": "**Umami** is the better fit if you want **MIT-licensed, self-hostable analytics** with essential metrics and low ops cost for developers. **Google Analytics 4** is the better fit if you need **free, deep marketing analytics** integrated with Google Ads and warehouses.",
+  "verdict": "Umami is best when you want MIT-licensed, self-hostable (or Umami Cloud) web analytics with a simple dashboard and cookieless options. Use Google Analytics 4 if you need free Google ecosystem depth (Ads, Search Console, BigQuery) and can accept cookie and consent complexity.",
+  "quickAnswer": "Google Analytics 4 is best when you need **$0** marketing analytics tied to Ads, Search Console, or BigQuery. Use Umami if you want MIT-licensed analytics you can self-host, or a small Cloud bill. Umami Cloud Hobby is **$0** up to 100,000 events.",
   "bottomLine": "Umami wins for technical teams escaping GA4 complexity and ownership concerns. GA4 wins for marketers living in Google’s stack. Non-technical teams who want managed privacy analytics without Docker should prefer Plausible Cloud or Fathom over self-hosted Umami.",
   "faq": [
     {
       "question": "Is Umami a full GA4 replacement?",
-      "answer": "For basic traffic reporting, often yes. It does not replace Google Ads linking, BigQuery export, app+web properties, or GA4’s exploratory analysis tools."
+      "answer": "For basic traffic reporting, often yes. It does not replace Google Ads linking, BigQuery export, app-and-web properties, or GA4’s exploratory analysis tools."
     },
     {
       "question": "Is Umami free?",
-      "answer": "Self-hosted Umami is free software; you pay for hosting. Umami Cloud is a paid managed option. GA4 standard remains free within Google’s limits."
+      "answer": "Self-hosted Umami is free software. You pay for hosting, updates, and backups. Umami Cloud Hobby is $0 up to 100,000 events, one website, and six months of retention. The Pro plan is $20/month for 1 million events. The Business plan is $200/month for 10 million events. Standard GA4 has no subscription fee."
     },
     {
       "question": "Does Umami need cookies?",
-      "answer": "Umami supports cookieless tracking configurations. Confirm your setup and legal requirements; self-hosting does not automatically equal compliance."
+      "answer": "Umami supports cookieless tracking configurations. Confirm your setup and legal requirements. Self-hosting does not automatically equal compliance."
     },
     {
       "question": "Who should not self-host Umami?",
-      "answer": "Teams without someone to handle deploys, upgrades, backups, and auth hardening. Use Umami Cloud, Plausible, or Fathom instead."
+      "answer": "Teams without someone to handle deploys, upgrades, backups, and auth hardening. Use Umami Cloud, Plausible Cloud, or Fathom instead."
     },
     {
       "question": "How does performance compare?",
-      "answer": "GA4’s recorded script is heavy on our fixture (~171&nbsp;KiB transfer, ~+1.16&nbsp;s overhead). Umami’s script weight is not yet published on AnalyticsVS — treat Umami performance as pending until we record a fixture."
+      "answer": "This page already shows recorded script measurements in What we measured. Open that section, then the benchmarks hub, for transfer size and Slow 4G load overhead. Do not treat guessed script weight as a substitute for those recorded rows."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Open source vs free SaaS",
-      "content": "GA4 is free as a Google SaaS with Google’s terms and infrastructure. Umami is free as software you operate (or pay Umami Cloud to operate). The cost shift is from vendor subscription to engineering time — or a smaller managed bill."
+      "title": "How to choose",
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you want MIT-licensed analytics you can operate yourself, [Umami](/tools/umami/) is the simpler open-source choice. Self-hosted Umami has no license fee. Umami Cloud Hobby is **$0** for 100,000 events per month, one website, and six-month retention.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of November 30th, 2026.}}\n\nIf nobody wants to run Docker, use [Plausible](/tools/plausible/) Cloud or [Fathom](/tools/fathom/) instead. Plausible Cloud Starter is $9/month at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 24th, 2026.}} Hosted Fathom starts at $15/month for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf you need heatmaps, flags, or warehouse pipelines, Umami is too narrow. Pair it or pick another tool. Ops cost for self-hosting is in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
-      "title": "Scope",
-      "content": "Umami intentionally stays narrow: pageviews, referrers, devices, countries, custom events. If you need heatmaps, flags, or warehouse pipelines, pair or pick another tool."
+      "title": "Open source vs free SaaS",
+      "content": "GA4 is free as a Google SaaS with Google’s terms and infrastructure. Umami is free as software you operate, or as a smaller managed Cloud bill. The cost shift is from vendor subscription to engineering time.\n\nThe Pro plan is **$20/month** for 1 million events. The Business plan is **$200/month** for 10 million events and 5,000 replays.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of August 2026.}} Heatmaps on Umami Cloud require Business+. Self-hosted heatmaps ship from v3.2+.\n\nUmami intentionally stays narrow: pageviews, referrers, devices, countries, custom events. That constraint is why technical teams finish the install. It is also why marketers who need Ads attribution stay on GA4."
     }
   ],
+  "afterVerdict": "If you will not run a server, [Fathom](https://usefathom.com/ref/U4V5UE) is hosted cookieless analytics from **$15/month** at 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} [Plausible Cloud](https://plausible.io/) is the other managed path. For ops cost on Matomo, Umami, and Plausible CE, read [self-hosted web analytics](/learn/self-hosted-web-analytics/).",
   "seoTitle": "Umami vs Google Analytics 4 (2026): Privacy, Cost, Features",
   "seoDescription": "Umami vs Google Analytics 4 compared: cookie-free open-source tracking vs Google's free platform. Privacy, pricing, self-hosting and features side by side."
 }

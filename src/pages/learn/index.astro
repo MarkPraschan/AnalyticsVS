@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getLearnFeedItems } from '../../lib/learn';
-import { formatCategory, formatMonthYear } from '../../lib/site';
+import { formatCategory, formatDate } from '../../lib/site';
 
 const items = await getLearnFeedItems();
 ---
@@ -53,7 +53,7 @@ const items = await getLearnFeedItems();
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <p class="label-mono text-gradient-secondary">{formatCategory(item.category)}</p>
                     <p class="text-xs text-indigo-700">
-                      <time datetime={item.date}>{formatMonthYear(item.date)}</time>
+                      <time datetime={item.date}>{formatDate(item.date)}</time>
                     </p>
                   </div>
                   <h2 class="mt-2 font-heading text-xl font-semibold text-fg">{item.title}</h2>

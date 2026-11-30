@@ -9,7 +9,7 @@ Site: [https://www.analyticsvs.com](https://www.analyticsvs.com). Stack: Astro 7
 Mirror Jake Ward’s “Anatomy of the Perfect Blog Post”:
 
 1. **Keyword-focused H1 and metadata.** `title` is the H1. `seoTitle` (max 70 chars) is the document `<title>` when set. `description` is the meta description (aim ~140–160 chars). Put the target query in the H1 and in the first sentence of the description.
-2. **Published and updated dates.** Set `publishedOn` (`YYYY-MM-DD`). The Learn template shows published + updated (file mtime via `getEntryUpdatedDate`). Do not hide dates.
+2. **Published and updated dates.** Set `publishedOn` (`YYYY-MM-DD` in frontmatter only). Rendered bylines use `formatDate` in `src/lib/site.ts`: **November 30th, 2026** (US month, ordinal day, comma, year). Do not put ISO `2026-11-30` or British `30 November 2026` in user-visible copy. Keep ISO in data fields and JSON-LD. Do not hide dates.
 3. **Author byline.** Keep it generic: `Written by AnalyticsVS` (`SITE.author` in `src/lib/site.ts`). Do **not** add a human author, reviewer, co-founder, or “Personally tested” badge — Learn posts are often agent-written and no named person should be credited unless a human actually wrote the article.
 4. **One summary, then the article.** Do **not** stack four boxes (hook + quick answer + key takeaways + solution card). Pattern:
    - **Hook** under the H1 (`answerUnderTitle`: one or two plain sentences that tell the reader what the page helps them do). Not a second verdict. `description` stays keyword-tight for the meta description.
@@ -24,7 +24,7 @@ Mirror Jake Ward’s “Anatomy of the Perfect Blog Post”:
 10. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
 11. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
 12. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
-13. **Evidence.** Every pricing or feature claim must be sourced (directory profile, comparison, benchmark, or a vendor URL checked the day you write). If you cannot verify it, leave it out. Do not dump “opened 30 November,” “homepage widget,” or “directory snapshot” into the body. Put those notes in a `{{cite:…}}` tooltip (`src/components/SourceCite.astro`, rendered from Learn markdown). Body text states the price in a full sentence (“Starter is $9/month for up to 10k events, with a 14-day free trial and no card required.”). If a figure is unverified, a short phrase like “about” or “last we checked” is enough; the details go in the tooltip.
+13. **Evidence.** Every pricing or feature claim must be sourced. If you cannot verify it, leave it out. Body text states the price in a full sentence (“Starter is $9/month for up to 10k events, with a 14-day free trial and no card required.”). Put the source in a `{{cite:…}}` tooltip. If a figure is unverified, a short phrase like “about” or “last we checked” is enough in the body.
 
 Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to final length; `QuickAnswerCallout` does not trim it. Optional `answerUnderTitle` is the hook under the H1 (one or two plain sentences) so the meta description can stay keyword-tight. Do not bring back a Key takeaways box or an in-body Solution card above the fold.
 
@@ -37,11 +37,13 @@ Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to fin
 - No em-dash chains. No fragment bullets in How to choose.
 - Do not trail a sentence with `Profile:`, `Compare:`, `Detail:`, or similar plus a link. Fold the link into the sentence (“see our GA4 vs Fathom comparison”).
 - Do not use jargon like “overlay,” “SKU,” or “VoC” unless you immediately define it in plain words.
-- Tool sections: best-for, then price, then the main limitation. Source dates and “how we know” belong in `{{cite:…}}` tooltips, not the sentence.
+- Tool sections: best-for, then price, then the main limitation. Source dates belong in `{{cite:…}}` tooltips, not the sentence.
+- Citation tooltips are one short line: `Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.` Optionally link the vendor name. Google docs: `Based on [Google](url)'s documentation as of November 30th, 2026.` If the figure came from our directory snapshot, still use that sentence with the snapshot date. Never mention widgets, static HTML, JSON-LD, directory snapshots, or “confirm before you buy” in the tooltip. Rumors: keep “about” in the body and tooltip `Based on partner blog estimates; Google does not publish a price.`
+- Visible dates always use `formatDate` / the same written form: November 30th, 2026. Do not show ISO or day-month-year in the UI.
 - Bold sparingly: at most one or two key facts per section (the decision-relevant number or verdict). Do not bold in bullet lists unless the lead term. Never bold “not”.
 - Keep every fact, price, date, and source link. Do not invent.
 
-Markdown source chips: `{{cite:The [Fathom pricing](https://usefathom.com/pricing) page, opened 30 November 2026.}}` renders `SourceCite` (a button with `aria-describedby`, `title`, and a tooltip that works on hover and mobile tap). Use the Astro component directly on non-markdown pages: `<SourceCite note="…" />`.
+Markdown source chips: `{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}` renders `SourceCite` (button, `aria-describedby`, `title`, hover and tap). Use `<SourceCite note="…" />` on non-markdown pages.
 
 ## `/learn/` articles
 
@@ -142,7 +144,7 @@ Internal links, `mailto:`, and non-tool externals (social, GitHub, Better Launch
 ## Source-checking (prices and features)
 
 - Feature presence (`heatmaps`, `cookieless`, …) must match `src/content/tools/<id>.json` **or** a vendor page you opened **today**. If they disagree, say so, follow the vendor page for the article, and flag the JSON snapshot as stale — do not silently pick the more convenient number.
-- Prices: quote the directory snapshot **and** the vendor pricing URL with a `checkedOn` date (ISO day), or quote only the vendor page checked today. Never invent a tier. In Learn prose, the date and snapshot note go in a `{{cite:…}}` tooltip; the sentence states the dollar amount.
+- Prices: keep `checkedOn` as an ISO day in data. In Learn prose, the sentence states the dollar amount and the tooltip uses “Based on Vendor's website as of Month Dayth, Year.” Never invent a tier.
 - Tool reviews already have `sources[]` `{ label, url, checkedOn }`. When you change a price/feature, update `checkedOn` to today.
 - Benchmarks: only published recorded metrics from `src/content/benchmarks/`.
 

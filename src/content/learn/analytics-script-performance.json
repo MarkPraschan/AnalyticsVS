@@ -104,7 +104,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "All performance numbers come from AnalyticsVS benchmark JSON under `/benchmarks/`, last published on the dates in each report slug. Vendor pricing cited for context only:\n\n- [Fathom pricing](https://usefathom.com/pricing) (checked **30 November 2026**)\n- [PostHog pricing](https://posthog.com/pricing) (checked **30 November 2026**)\n- Benchmark reports linked in the matrix above\n- [Methodology](/methodology/)",
+      "content": "All performance numbers come from AnalyticsVS benchmark JSON under `/benchmarks/`, last published on the dates in each report slug. Vendor pricing cited for context only:\n\n- [Fathom pricing](https://usefathom.com/pricing) (checked **November 30th, 2026**)\n- [PostHog pricing](https://posthog.com/pricing) (checked **November 30th, 2026**)\n- Benchmark reports linked in the matrix above\n- [Methodology](/methodology/)",
       "inToc": false
     }
   ]

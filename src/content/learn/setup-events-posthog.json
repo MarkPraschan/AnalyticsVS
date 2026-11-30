@@ -8,7 +8,7 @@
   "status": "published",
   "quickAnswer": "PostHog can autocapture many clicks, but durable product analytics still needs a small set of named custom events plus identify after login. Load the full web SDK inside your product app where funnels and retention matter. On a lightweight marketing site that only needs pageviews, prefer Plausible or Fathom (or a thinner PostHog config) and reserve PostHog for the app.",
   "keyTakeaways": [
-    "PostHog Cloud includes about 1 million analytics events per month on the free allowance (checked 30 November 2026). Autocapture burns that quota fast if you leave it wide open.",
+    "PostHog Cloud includes about 1 million analytics events per month on the free allowance (checked November 30th, 2026). Autocapture burns that quota fast if you leave it wide open.",
     "Autocapture is fine for exploration. It is a poor long-term contract for funnels because CSS and copy changes rename events under you.",
     "Without identify after authentication, pre-login events do not merge into the person profile and retention across signup breaks.",
     "PostHog’s default web bundle sits in our heavy script-performance cluster. That is often acceptable in a SaaS app, not ideal on a content homepage.",
@@ -55,14 +55,14 @@
     },
     {
       "question": "Is PostHog free for event tracking?",
-      "answer": "PostHog Cloud’s monthly free allowance includes about 1 million analytics events (checked 30 November 2026). Session replay, flags, and warehouse rows have separate meters. Confirm posthog.com/pricing before you turn autocapture loose on a high-traffic site."
+      "answer": "PostHog Cloud’s monthly free allowance includes about 1 million analytics events (checked November 30th, 2026). Session replay, flags, and warehouse rows have separate meters. Confirm posthog.com/pricing before you turn autocapture loose on a high-traffic site."
     }
   ],
   "sections": [
     {
       "id": "how-to-choose",
       "title": "When PostHog is the right path",
-      "content": "PostHog is best when weekly decisions depend on product behavior, not only marketing traffic.\n\nChoose [PostHog](/tools/posthog/) when you need funnels, retention, feature flags, experiments, or session replay tied to named events. [PostHog pricing](https://posthog.com/pricing) (checked **30 November 2026**) includes **1 million analytics events** per month on the Cloud free allowance.\n\nChoose [Plausible](/tools/plausible/) or [Fathom](/tools/fathom/) for a marketing homepage that only needs pageviews and a handful of goals. Plausible Starter is **$9/month** at **10k** pageviews; Fathom hosted plans start at **$15/month** at **100k** pageviews, and Fathom custom events count toward that pageview allowance.\n\nChoose [DataFast](/tools/datafast/) when the north star is which channel produced **Stripe revenue**, not which button users clicked in the app. DataFast documents Starter from **$9/month** at **10k** events in our directory snapshot; confirm the homepage widget before you buy.\n\nChoose [GA4](/tools/google-analytics-4/) when Google Ads, Search Console, or BigQuery is non-negotiable. GA4 is **$0** on standard properties, with more consent and taxonomy work.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) and [web vs product analytics](/learn/web-vs-product-analytics/).",
+      "content": "PostHog is best when weekly decisions depend on product behavior, not only marketing traffic.\n\nChoose [PostHog](/tools/posthog/) when you need funnels, retention, feature flags, experiments, or session replay tied to named events. [PostHog pricing](https://posthog.com/pricing) (checked **November 30th, 2026**) includes **1 million analytics events** per month on the Cloud free allowance.\n\nChoose [Plausible](/tools/plausible/) or [Fathom](/tools/fathom/) for a marketing homepage that only needs pageviews and a handful of goals. Plausible Starter is **$9/month** at **10k** pageviews; Fathom hosted plans start at **$15/month** at **100k** pageviews, and Fathom custom events count toward that pageview allowance.\n\nChoose [DataFast](/tools/datafast/) when the north star is which channel produced **Stripe revenue**, not which button users clicked in the app. DataFast documents Starter from **$9/month** at **10k** events in our directory snapshot; confirm the homepage widget before you buy.\n\nChoose [GA4](/tools/google-analytics-4/) when Google Ads, Search Console, or BigQuery is non-negotiable. GA4 is **$0** on standard properties, with more consent and taxonomy work.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) and [web vs product analytics](/learn/web-vs-product-analytics/).",
       "inToc": true
     },
     {
@@ -92,7 +92,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "PostHog event and identify patterns follow [PostHog docs](https://posthog.com/docs/getting-started/send-events). Prices checked **30 November 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing). **1M analytics events/month** on the Cloud free allowance\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; custom events count toward allowance\n- [DataFast homepage pricing widget](https://datafa.st/#pricing). directory snapshot **Starter $9/month at 10k events**; **14-day trial**, no card on homepage FAQ\n- Directory profiles for [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
+      "content": "PostHog event and identify patterns follow [PostHog docs](https://posthog.com/docs/getting-started/send-events). Prices checked **November 30th, 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing). **1M analytics events/month** on the Cloud free allowance\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; custom events count toward allowance\n- [DataFast homepage pricing widget](https://datafa.st/#pricing). directory snapshot **Starter $9/month at 10k events**; **14-day trial**, no card on homepage FAQ\n- Directory profiles for [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
       "inToc": false
     }
   ],

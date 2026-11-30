@@ -11,7 +11,7 @@
   "keyTakeaways": [
     "A durable event needs a stable name, useful properties, clear identity rules, and a dashboard that depends on it.",
     "Plausible and Fathom emphasize pageviews and simple goals. They support custom events but stay marketing-site focused.",
-    "PostHog Cloud includes 1 million events per month free on the monthly allowance checked 30 November 2026.",
+    "PostHog Cloud includes 1 million events per month free on the monthly allowance checked November 30th, 2026.",
     "Fathom counts custom events toward the pageview allowance on hosted plans.",
     "Ten well-named events beat a hundred noisy autocaptured clicks you never trust."
   ],
@@ -85,7 +85,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing references checked **30 November 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing) (custom events count toward pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free allowance)\n- Directory profiles for [GA4](/tools/google-analytics-4/), [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)",
+      "content": "Pricing references checked **November 30th, 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing) (custom events count toward pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free allowance)\n- Directory profiles for [GA4](/tools/google-analytics-4/), [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)",
       "inToc": false
     }
   ]

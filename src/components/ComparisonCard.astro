@@ -3,7 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import type { ToolEntry } from '../lib/tools';
 import ComparisonPairMarks from './ComparisonPairMarks.astro';
 import Reicon from './Reicon.astro';
-import { formatMonthYear } from '../lib/site';
+import { formatDate } from '../lib/site';
 
 interface Props {
   comparison: CollectionEntry<'comparisons'>;
@@ -26,7 +26,7 @@ const { comparison, tools, heading: Heading = 'h2', updatedDate } = Astro.props;
     {
       updatedDate && (
         <p class="comparison-card__updated shrink-0" role="note">
-          Updated <time datetime={updatedDate}>{formatMonthYear(updatedDate)}</time>
+          Updated <time datetime={updatedDate}>{formatDate(updatedDate)}</time>
         </p>
       )
     }

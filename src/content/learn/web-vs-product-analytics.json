@@ -94,7 +94,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Script numbers come from AnalyticsVS benchmark reports linked on [analytics script performance](/learn/analytics-script-performance/). Pricing checked **30 November 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/)",
+      "content": "Script numbers come from AnalyticsVS benchmark reports linked on [analytics script performance](/learn/analytics-script-performance/). Pricing checked **November 30th, 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/)",
       "inToc": false
     }
   ]

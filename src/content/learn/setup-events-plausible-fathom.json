@@ -8,7 +8,7 @@
   "status": "published",
   "quickAnswer": "Plausible and Fathom are pageview-first analytics tools. Add a handful of custom events or goals for key CTAs such as signup, contact, and download. They will not replace product funnels across accounts, and that limitation is intentional for privacy-first marketing sites.",
   "keyTakeaways": [
-    "Plausible Starter is $9/month at 10k pageviews with a 30-day trial and no card (checked 30 November 2026). Billing is primarily pageviews.",
+    "Plausible Starter is $9/month at 10k pageviews with a 30-day trial and no card (checked November 30th, 2026). Billing is primarily pageviews.",
     "Fathom hosted plans start at $15/month at 100k pageviews. Custom events count toward the monthly pageview allowance on every plan.",
     "Fathom attributes conversions to session first-touch referrers and UTMs so Stripe checkout pages do not overwrite campaign data when you send valued events.",
     "Aim for five or fewer named goals on a marketing site. Noisy GA4-style taxonomies do not fit these tools.",
@@ -49,7 +49,7 @@
   "faq": [
     {
       "question": "Do Plausible custom events cost extra?",
-      "answer": "Plausible bills primarily on monthly pageviews, not a separate event meter like event-based product analytics. Starter is $9/month at 10k pageviews on the homepage widget checked 30 November 2026. Events are about clarity in reports, not a second invoice line in the same way PostHog charges events."
+      "answer": "Plausible bills primarily on monthly pageviews, not a separate event meter like event-based product analytics. Starter is $9/month at 10k pageviews on the homepage widget checked November 30th, 2026. Events are about clarity in reports, not a second invoice line in the same way PostHog charges events."
     },
     {
       "question": "Do Fathom events count against my pageview plan?",
@@ -64,7 +64,7 @@
     {
       "id": "how-to-choose",
       "title": "When Plausible or Fathom is enough",
-      "content": "These tools fit marketing sites where the weekly ritual is traffic plus a few conversions, not account-level product analytics.\n\nChoose [Plausible](/tools/plausible/) when you want cookieless web analytics with codeless goals. [Plausible pricing](https://plausible.io/) (homepage widget, checked **30 November 2026**) shows **Starter $9/month** at **10k** monthly pageviews and a **30-day trial** with no card.\n\nChoose [Fathom](/tools/fathom/) when you want the same lane with a documented **GA4 history importer** on every plan. [Fathom pricing](https://usefathom.com/pricing) starts at **$15/month** for **100,000** pageviews. Custom events **count toward** that allowance.\n\nChoose [DataFast](/tools/datafast/) when Stripe revenue by channel matters more than cookieless pageviews. DataFast documents Plausible import, not GA import.\n\nChoose [PostHog](/tools/posthog/) for in-app funnels (**1M events/month** free on Cloud, checked **30 November 2026**). Choose [GA4](/tools/google-analytics-4/) when Google Ads or BigQuery is non-negotiable (**$0** standard).\n\nSee [Plausible vs Fathom](/compare/plausible-vs-fathom/) and [PostHog vs Plausible](/compare/posthog-vs-plausible/).",
+      "content": "These tools fit marketing sites where the weekly ritual is traffic plus a few conversions, not account-level product analytics.\n\nChoose [Plausible](/tools/plausible/) when you want cookieless web analytics with codeless goals. [Plausible pricing](https://plausible.io/) (homepage widget, checked **November 30th, 2026**) shows **Starter $9/month** at **10k** monthly pageviews and a **30-day trial** with no card.\n\nChoose [Fathom](/tools/fathom/) when you want the same lane with a documented **GA4 history importer** on every plan. [Fathom pricing](https://usefathom.com/pricing) starts at **$15/month** for **100,000** pageviews. Custom events **count toward** that allowance.\n\nChoose [DataFast](/tools/datafast/) when Stripe revenue by channel matters more than cookieless pageviews. DataFast documents Plausible import, not GA import.\n\nChoose [PostHog](/tools/posthog/) for in-app funnels (**1M events/month** free on Cloud, checked **November 30th, 2026**). Choose [GA4](/tools/google-analytics-4/) when Google Ads or BigQuery is non-negotiable (**$0** standard).\n\nSee [Plausible vs Fathom](/compare/plausible-vs-fathom/) and [PostHog vs Plausible](/compare/posthog-vs-plausible/).",
       "inToc": true
     },
     {
@@ -82,7 +82,7 @@
     {
       "id": "fathom",
       "title": "Fathom events",
-      "content": "Fathom is best for cookieless traffic plus goals when you may also send purchase values in cents.\n\nFathom’s model centers on simple site analytics plus goals for conversions. Use `fathom.trackEvent('newsletter signup')` after the embed loads. For revenue, send `_value` in **cents**: `fathom.trackEvent('Purchase', { _value: 1999 })`.\n\nYou do not pre-create events in the dashboard. Names cannot be renamed after collection starts, so pick stable labels before launch.\n\n[Fathom measurement docs](https://usefathom.com/docs/start/measurement) use session-level first-touch for referrers and UTMs. Event completions inherit the **first** campaign seen in the session so Stripe checkout pages do not overwrite ad data.\n\nCustom events **count toward** the monthly pageview allowance ([Fathom pricing FAQ](https://usefathom.com/pricing), checked **30 November 2026**). Compare UX and price with [Plausible vs Fathom](/compare/plausible-vs-fathom/).",
+      "content": "Fathom is best for cookieless traffic plus goals when you may also send purchase values in cents.\n\nFathom’s model centers on simple site analytics plus goals for conversions. Use `fathom.trackEvent('newsletter signup')` after the embed loads. For revenue, send `_value` in **cents**: `fathom.trackEvent('Purchase', { _value: 1999 })`.\n\nYou do not pre-create events in the dashboard. Names cannot be renamed after collection starts, so pick stable labels before launch.\n\n[Fathom measurement docs](https://usefathom.com/docs/start/measurement) use session-level first-touch for referrers and UTMs. Event completions inherit the **first** campaign seen in the session so Stripe checkout pages do not overwrite ad data.\n\nCustom events **count toward** the monthly pageview allowance ([Fathom pricing FAQ](https://usefathom.com/pricing), checked **November 30th, 2026**). Compare UX and price with [Plausible vs Fathom](/compare/plausible-vs-fathom/).",
       "inToc": true
     },
     {
@@ -94,7 +94,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Event setup follows vendor docs checked **30 November 2026**:\n\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Plausible ecommerce revenue tracking](https://plausible.io/docs/ecommerce-revenue-tracking)\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; events count toward allowance\n- [Fathom events overview](https://usefathom.com/docs/events/overview)\n- [Fathom ecommerce conversions](https://usefathom.com/docs/events/ecommerce-conversions)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/)",
+      "content": "Event setup follows vendor docs checked **November 30th, 2026**:\n\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Plausible ecommerce revenue tracking](https://plausible.io/docs/ecommerce-revenue-tracking)\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; events count toward allowance\n- [Fathom events overview](https://usefathom.com/docs/events/overview)\n- [Fathom ecommerce conversions](https://usefathom.com/docs/events/ecommerce-conversions)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/)",
       "inToc": false
     }
   ],

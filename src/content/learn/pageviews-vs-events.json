@@ -11,7 +11,7 @@
   "quickAnswer": "**Pageviews** answer traffic questions: how many visits, from where, to which URLs. **Custom events** answer action questions: signups, upgrades, and feature use. Most marketing sites start with pageviews. SaaS products usually need events in [PostHog](/tools/posthog/) or [GA4](/tools/google-analytics-4/). You can run a lightweight pageview tool on the marketing site and events in the app.",
   "keyTakeaways": [
     "For a SaaS app, event-based analytics is usually the better fit inside the product. Pageviews tell you which marketing or docs pages got traffic.",
-    "Plausible Starter is $9/month at 10k pageviews on the homepage widget checked 30 November 2026. Fathom hosted starts at $15/month for 100k pageviews.",
+    "Plausible Starter is $9/month at 10k pageviews on the homepage widget checked November 30th, 2026. Fathom hosted starts at $15/month for 100k pageviews.",
     "PostHog Cloud includes 1 million events per month free. Fathom counts custom events toward pageviews on hosted plans.",
     "If your weekly meeting stares at referrers and top pages, start web-first. If it stares at funnels and retention, start product-first.",
     "GA4 is $0 for standard use but needs more setup and consent work than cookieless web tools."
@@ -80,7 +80,7 @@
     {
       "id": "billing-gotchas",
       "title": "Billing gotchas",
-      "content": "How you are charged changes the incentives.\n\n- **Pageview tiers** on Plausible and Fathom hosted: more pages mean more cost. On Fathom, **custom events count toward** pageviews.\n- **Event volume** on PostHog Cloud and GA4 collection: autocapture and chatty SDKs can burn quota. PostHog includes **1M events** per month free.\n- **Session caps** on Hotjar: recordings are not the same unit as pageviews.\n\nPlausible Cloud **Starter $9**, **Growth $14**, and **Business $19** at **10k pageviews** per the homepage checked **30 November 2026**: Fathom hosted starts at **$15/month** for **100k pageviews** with a **7-day trial**.\n\nUse our [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on.",
+      "content": "How you are charged changes the incentives.\n\n- **Pageview tiers** on Plausible and Fathom hosted: more pages mean more cost. On Fathom, **custom events count toward** pageviews.\n- **Event volume** on PostHog Cloud and GA4 collection: autocapture and chatty SDKs can burn quota. PostHog includes **1M events** per month free.\n- **Session caps** on Hotjar: recordings are not the same unit as pageviews.\n\nPlausible Cloud **Starter $9**, **Growth $14**, and **Business $19** at **10k pageviews** per the homepage checked **November 30th, 2026**: Fathom hosted starts at **$15/month** for **100k pageviews** with a **7-day trial**.\n\nUse our [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on.",
       "inToc": true
     },
     {
@@ -92,7 +92,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing checked **30 November 2026**:\n\n- [Plausible homepage](https://plausible.io/) (Starter $9 / Growth $14 / Business $19 at 10k pageviews)\n- [Fathom pricing](https://usefathom.com/pricing) ($15/month at 100k pageviews; events count as pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/)",
+      "content": "Pricing checked **November 30th, 2026**:\n\n- [Plausible homepage](https://plausible.io/) (Starter $9 / Growth $14 / Business $19 at 10k pageviews)\n- [Fathom pricing](https://usefathom.com/pricing) ($15/month at 100k pageviews; events count as pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/)",
       "inToc": false
     }
   ]

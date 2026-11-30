@@ -13,7 +13,7 @@
     "Retention needs stable identity and a clear active event. Web analytics returning-visitor stats answer a different question.",
     "Indie SaaS often wants channel to paid customer via DataFast and Stripe. Marketplaces often want item-level purchase events in GA4 or PostHog.",
     "Instrument the failure event before you add session replay. Replay is expensive in privacy and script weight.",
-    "PostHog includes 5,000 session recordings per month on the free Cloud allowance checked 30 November 2026."
+    "PostHog includes 5,000 session recordings per month on the free Cloud allowance checked November 30th, 2026."
   ],
   "relatedComparisons": [
     "google-analytics-vs-posthog",
@@ -90,7 +90,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing checked **30 November 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory profiles for [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
+      "content": "Pricing checked **November 30th, 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory profiles for [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
       "inToc": false
     }
   ]

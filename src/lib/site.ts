@@ -93,18 +93,49 @@ export function formatCountWord(n: number, capitalize = false): string {
   return word.charAt(0).toUpperCase() + word.slice(1);
 }
 
+const MONTH_LONG = [
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
+] as const;
+
+export function ordinalDay(day: number): string {
+  const v = day % 100;
+  if (v >= 11 && v <= 13) return `${day}th`;
+  switch (day % 10) {
+    case 1:
+      return `${day}st`;
+    case 2:
+      return `${day}nd`;
+    case 3:
+      return `${day}rd`;
+    default:
+      return `${day}th`;
+  }
+}
+
+function toLocalNoonDate(date: Date | string): Date {
+  if (typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
+    return new Date(`${date}T12:00:00`);
+  }
+  return typeof date === 'string' ? new Date(date) : date;
+}
+
+/** User-visible dates: "November 30th, 2026". Keep ISO strings in data fields and JSON-LD. */
 export function formatDate(date: Date | string): string {
-  const d =
-    typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date)
-      ? new Date(`${date}T12:00:00`)
-      : typeof date === 'string'
-        ? new Date(date)
-        : date;
-  return d.toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-  });
+  const d = toLocalNoonDate(date);
+  const month = MONTH_LONG[d.getMonth()];
+  const day = ordinalDay(d.getDate());
+  return `${month} ${day}, ${d.getFullYear()}`;
 }
 
 /** Compact freshness label, e.g. "Oct 2026". */

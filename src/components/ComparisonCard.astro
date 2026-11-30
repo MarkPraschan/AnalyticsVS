@@ -34,7 +34,7 @@ const { comparison, tools, heading: Heading = 'h2', updatedDate } = Astro.props;
   <Heading class="mt-4 font-heading text-lg font-semibold text-fg sm:text-xl">
     {comparison.data.title}
   </Heading>
-  <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted">{comparison.data.verdict}</p>
+  <p class="mt-2 line-clamp-3 flex-1 text-base leading-[1.65] text-muted">{comparison.data.verdict}</p>
   <span class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-neutral-900">
     <Reicon name="book" />
     Read more

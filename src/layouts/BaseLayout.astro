@@ -47,23 +47,13 @@ const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '';
     <StructuredData data={allSchema} />
     <PostHog />
   </head>
-  <body class="relative flex min-h-screen flex-col">
+  <body class="relative flex min-h-screen flex-col bg-page">
     <PageLoader />
     <a href="#main-content" class="skip-link">Skip to main content</a>
-    <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
-      <div
-        class="glow-orb-primary absolute -top-[25%] -left-[15%] h-[50vh] w-[50vw] rounded-full opacity-[0.07] blur-[100px]"
-      >
-      </div>
-      <div
-        class="glow-orb-secondary absolute -right-[10%] -bottom-[15%] h-[45vh] w-[45vw] rounded-full opacity-[0.08] blur-[100px]"
-      >
-      </div>
-    </div>
     <SiteHeader transition:persist />
     <main
       id="main-content"
-      class="relative z-10 flex-1"
+      class="relative z-10 flex-1 bg-page"
       tabindex="-1"
       transition:animate={mainTransition}
     >

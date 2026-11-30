@@ -97,7 +97,7 @@
     {
       "id": "product",
       "title": "Product app",
-      "content": "Product analytics starts when logged-in users exist and you will act on funnels, not just pageviews.\n\n**PostHog** is built for named events, funnels, feature flags, and experiments. [PostHog pricing](https://posthog.com/pricing) (checked **30 November 2026**) includes **1 million analytics events** and **5,000 web session recordings** per month on the Cloud free allowance.\n\n**GA4** can log events too, with more reporting overhead and a heavier consent story.\n\nKeep the event list under ten until a chart changes a decision. Vocabulary: [What are analytics events?](/learn/what-are-analytics-events/) and [Pageviews vs events](/learn/pageviews-vs-events/).\n\nThe main limitation of skipping PostHog is that marketing tags will not tell you whether a new account invited a teammate or hit an activation milestone. Add product analytics only when that gap blocks roadmap calls.",
+      "content": "Product analytics starts when logged-in users exist and you will act on funnels, not just pageviews.\n\n**PostHog** is built for named events, funnels, feature flags, and experiments. [PostHog pricing](https://posthog.com/pricing) (checked **30 November 2026**) includes **1 million analytics events** and **5,000 web session recordings** per month on the Cloud free allowance.\n\n**GA4** can log events too, with more reporting overhead and a heavier consent story.\n\nKeep the event list under ten until a chart changes a decision. See [what are analytics events](/learn/what-are-analytics-events/) and [pageviews vs events](/learn/pageviews-vs-events/).\n\nThe main limitation of skipping PostHog is that marketing tags will not tell you whether a new account invited a teammate or hit an activation milestone. Add product analytics only when that gap blocks roadmap calls.",
       "inToc": true
     },
     {
@@ -109,13 +109,13 @@
     {
       "id": "default-stack",
       "title": "A default stack",
-      "content": "Marketing site: **Plausible** or **Fathom**: Product app: **PostHog**, once you have logged-in users. Revenue: **DataFast** or **GA4** ecommerce, when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings (Hotjar, or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
+      "content": "For the marketing site, use **Plausible** or **Fathom**. For the product app, add **PostHog** once people sign in. For revenue, use **DataFast** or **GA4** ecommerce when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings (Hotjar, or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
       "inToc": true
     },
     {
       "id": "sources-checked",
       "title": "Sources checked 30 November 2026",
-      "content": "- [Plausible homepage](https://plausible.io/)\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- [DataFast homepage](https://datafa.st/#pricing)\n- [DataFast cookieless docs](https://datafa.st/docs/gdpr-cookieless-tracking)\n- Directory: [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
+      "content": "- [Plausible homepage](https://plausible.io/)\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- [DataFast homepage](https://datafa.st/#pricing)\n- [DataFast cookieless docs](https://datafa.st/docs/gdpr-cookieless-tracking)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
       "inToc": false
     }
   ],

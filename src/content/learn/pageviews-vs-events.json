@@ -92,7 +92,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing checked **30 November 2026**:\n\n- [Plausible homepage](https://plausible.io/) (Starter $9 / Growth $14 / Business $19 at 10k pageviews)\n- [Fathom pricing](https://usefathom.com/pricing) ($15/month at 100k pageviews; events count as pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free)\n- Directory: [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/)",
+      "content": "Pricing checked **30 November 2026**:\n\n- [Plausible homepage](https://plausible.io/) (Starter $9 / Growth $14 / Business $19 at 10k pageviews)\n- [Fathom pricing](https://usefathom.com/pricing) ($15/month at 100k pageviews; events count as pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/)",
       "inToc": false
     }
   ]

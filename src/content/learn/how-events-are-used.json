@@ -72,7 +72,7 @@
     {
       "id": "revenue",
       "title": "Revenue",
-      "content": "Two common patterns:\n\n- **Ecommerce or purchase events** inside GA4 or PostHog when you control checkout instrumentation.\n- **Payment-provider attribution** such as DataFast plus Stripe that ties revenue to the visit that led to checkout.\n\nPick the pattern that matches how you sell. Indie SaaS often wants channel to paid customer. Marketplaces want item-level purchase events.\n\nPrimer: [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Compare [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
+      "content": "Two common patterns:\n\n- **Ecommerce or purchase events** inside GA4 or PostHog when you control checkout instrumentation.\n- **Payment-provider attribution** such as DataFast plus Stripe that ties revenue to the visit that led to checkout.\n\nPick the pattern that matches how you sell. Indie SaaS often wants channel to paid customer. Marketplaces want item-level purchase events.\n\nSee [Stripe revenue attribution](/learn/stripe-revenue-attribution/) for the payment join. Compare [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
       "inToc": true
     },
     {
@@ -84,13 +84,13 @@
     {
       "id": "governance",
       "title": "Governance",
-      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nOn Fathom hosted, custom events count toward the pageview allowance. On PostHog, chatty autocapture can burn the free **1M events** monthly allowance.\n\nDefinitions primer: [what are analytics events](/learn/what-are-analytics-events/). Billing units: [pageviews vs events](/learn/pageviews-vs-events/).",
+      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nOn Fathom hosted, custom events count toward the pageview allowance. On PostHog, chatty autocapture can burn the free **1M events** monthly allowance.\n\nStart with [what are analytics events](/learn/what-are-analytics-events/). Billing units are explained in [pageviews vs events](/learn/pageviews-vs-events/).",
       "inToc": true
     },
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing checked **30 November 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory: [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
+      "content": "Pricing checked **30 November 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory profiles for [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
       "inToc": false
     }
   ]

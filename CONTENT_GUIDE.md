@@ -33,6 +33,7 @@ Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to fin
 - Full sentences. A non-expert should understand the first sentence of every section without the rest of the article.
 - Decision-oriented summaries: “If you only need free heatmaps and recordings, use Microsoft Clarity.”
 - No em-dash chains. No fragment bullets in How to choose.
+- Do not trail a sentence with `Profile:`, `Compare:`, `Detail:`, or similar plus a link. Fold the link into the sentence (“see our GA4 vs Fathom comparison”).
 - Do not use jargon like “overlay,” “SKU,” or “VoC” unless you immediately define it in plain words.
 - Tool sections: best-for, then price, then the main limitation, then sourced detail.
 - Keep every fact, price, date, and source link. Do not invent.

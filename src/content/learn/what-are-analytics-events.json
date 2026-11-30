@@ -67,7 +67,7 @@
     {
       "id": "anatomy",
       "title": "Anatomy of a useful event",
-      "content": "A durable event usually has four parts.\n\n1. **A stable name** such as `signup_completed`, not `click_button_3`.\n2. **Properties** such as plan tier, source, error code, or value.\n3. **Identity rules** that say whether the row is an anonymous visitor or a logged-in user.\n4. **A reason to exist** in a decision or dashboard someone actually reads.\n\nNaming discipline beats volume. Governance primer: [how events are used](/learn/how-events-are-used/).",
+      "content": "A durable event usually has four parts.\n\n1. **A stable name** such as `signup_completed`, not `click_button_3`.\n2. **Properties** such as plan tier, source, error code, or value.\n3. **Identity rules** that say whether the row is an anonymous visitor or a logged-in user.\n4. **A reason to exist** in a decision or dashboard someone actually reads.\n\nNaming discipline beats volume. See [how events are used](/learn/how-events-are-used/) for naming and governance.",
       "inToc": true
     },
     {
@@ -85,7 +85,7 @@
     {
       "id": "sources-checked",
       "title": "Sources checked",
-      "content": "Pricing references checked **30 November 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing) (custom events count toward pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free allowance)\n- Directory: [GA4](/tools/google-analytics-4/), [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)",
+      "content": "Pricing references checked **30 November 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing) (custom events count toward pageviews)\n- [PostHog pricing](https://posthog.com/pricing) (1M events/month free allowance)\n- Directory profiles for [GA4](/tools/google-analytics-4/), [PostHog](/tools/posthog/), [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)",
       "inToc": false
     }
   ]

@@ -1,56 +1,60 @@
 {
   "title": "DataFast vs PostHog",
-  "description": "DataFast vs PostHog — compare revenue attribution for Stripe SaaS vs full product analytics, session replay, and feature flags.",
+  "description": "DataFast vs PostHog. This page compares revenue attribution for Stripe SaaS vs full product analytics, session replay, and feature flags.",
   "tools": [
     "datafast",
     "posthog"
   ],
   "category": "product-analytics",
   "winner": null,
-  "verdict": "DataFast is built to answer which marketing channels drive revenue for indie SaaS and Stripe-backed products. PostHog is built to answer how users behave inside your product — funnels, retention, replay, flags, and experiments. They overlap on events and funnels but optimize for different primary questions.",
-  "quickAnswer": "**DataFast** is the better fit if you need **revenue per channel** for a small SaaS on Stripe (or similar) with minimal analytics overhead. **PostHog** is the better fit if you need **in-product behavior**, session replay, feature flags, and experimentation — and you are willing to invest in event instrumentation.",
-  "bottomLine": "Choose **DataFast** when your north star is \"which landing page or campaign led to paid customers this week?\" Choose **PostHog** when your north star is \"which features drive activation and retention?\" Many growing SaaS teams eventually use both — DataFast for acquisition ROI and PostHog for product iteration — but neither is a drop-in substitute for the other.",
+  "verdict": "DataFast is best when you need which marketing channels drive revenue for indie SaaS and Stripe-backed products. Use PostHog if you need how users behave inside your product: funnels, retention, replay, flags, and experiments. They overlap on events and funnels but optimize for different primary questions.",
+  "quickAnswer": "DataFast vs PostHog is acquisition revenue versus in-product behavior. DataFast is best if you need revenue per channel for a small SaaS on Stripe (or similar) with minimal analytics overhead. Use PostHog if you need in-product behavior, session replay, feature flags, and experimentation, and you are willing to invest in event instrumentation.",
+  "bottomLine": "Choose DataFast when your north star is which landing page or campaign led to paid customers this week. Starter is $9/month at 10,000 events, with a 14-day free trial and no card required. Choose PostHog when your north star is which features drive activation and retention. PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month. Many growing SaaS teams eventually use both, DataFast for acquisition ROI and PostHog for product iteration, but neither is a drop-in substitute for the other.",
   "faq": [
     {
       "question": "Can DataFast replace PostHog?",
-      "answer": "No for product teams. DataFast does not offer session replay, feature flags, or deep in-app path analysis. It replaces the revenue-attribution slice of what you might otherwise hack together in GA4 or spreadsheets — not PostHog's product analytics core."
+      "answer": "No for product teams. DataFast does not offer session replay, feature flags, or deep in-app path analysis. It replaces the revenue-attribution slice of what you might otherwise hack together in GA4 or spreadsheets, not PostHog’s product analytics core."
     },
     {
       "question": "Can PostHog replace DataFast?",
-      "answer": "PostHog can track revenue events if you instrument purchases carefully, but it does not offer DataFast's out-of-the-box Stripe (and similar processor) revenue attribution with channel reports tuned for indie SaaS. PostHog is stronger for product behavior than plug-and-play payment attribution."
+      "answer": "PostHog can track revenue events if you instrument purchases carefully, but it does not offer DataFast’s out-of-the-box Stripe (and similar processor) revenue attribution with channel reports tuned for indie SaaS. PostHog is stronger for product behavior than plug-and-play payment attribution."
     },
     {
-      "question": "Which is better for a Stripe SaaS?",
+      "question": "Which is better for a Stripe SaaS, DataFast or PostHog?",
       "answer": "DataFast if you mainly need marketing-to-revenue attribution with lightweight setup tied to payment processors. PostHog if you need product funnels, user profiles, replay, and flags alongside (or instead of) channel-level revenue reporting."
     },
     {
-      "question": "Which is cheaper at low volume?",
-      "answer": "Both start around similar entry pricing for small event volumes — DataFast Starter from $9/month and PostHog's 1M events/month free tier on cloud. Compare your pageviews plus custom events in our pricing calculator; heavy instrumentation favors checking PostHog usage-based costs."
+      "question": "Which is cheaper at low volume, DataFast or PostHog?",
+      "answer": "DataFast Starter is $9/month at 10,000 events. PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month. Compare your pageviews plus custom events in our pricing calculator. Heavy instrumentation favors checking PostHog usage-based costs."
     },
     {
       "question": "Can PostHog be self-hosted?",
-      "answer": "Yes. PostHog offers open-source self-hosting for teams that want full data control. DataFast is cloud-only SaaS with no self-hosted edition."
+      "answer": "Yes. PostHog offers open-source self-hosting for teams that want full data control. PostHog’s docs note self-hosted deployments are unsupported and paid-plan features are Cloud-only. DataFast is cloud-only SaaS with no self-hosted edition."
     }
   ],
-  "afterVerdict": "Need the vocabulary and tool split for **stripe attribution** / revenue-per-channel reports — DataFast’s processor join vs Fathom/Plausible event values vs PostHog’s warehouse Stripe source vs GA4 ecommerce? See [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Affiliate visit links for DataFast use our partner URL; see [disclosure](/disclosure/).",
+  "afterVerdict": "Need the vocabulary and tool split for Stripe attribution and revenue-per-channel reports (DataFast’s processor join versus Fathom or Plausible event values versus PostHog’s warehouse Stripe source versus GA4 ecommerce)? See [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Affiliate visit links for DataFast use our partner URL; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
       "href": "/learn/stripe-revenue-attribution/",
-      "label": "Stripe revenue attribution primer"
+      "label": "How Stripe revenue attribution actually works"
     },
     {
       "href": "/learn/setup-events-datafast/",
-      "label": "Set up DataFast events and revenue"
+      "label": "How to set up DataFast events and revenue"
     }
   ],
   "editorialNotes": [
     {
-      "title": "Different instrumentation tax",
-      "content": "DataFast's setup tax is mostly **payment metadata wiring** (passing visitor/session IDs into Stripe Checkout or your processor). PostHog's setup tax is **event taxonomy** — naming signup, activation, and feature events consistently. Budget engineering time for whichever tool you pick; neither is zero-config for serious SaaS metrics."
+      "title": "How to choose",
+      "content": "DataFast’s setup tax is mostly payment metadata wiring: passing visitor and session IDs into Stripe Checkout or your processor. PostHog’s setup tax is event taxonomy: naming signup, activation, and feature events consistently. Budget engineering time for whichever tool you pick. Neither is zero-config for serious SaaS metrics.\n\nDataFast is best when the weekly question is which channel produced paying customers. Use PostHog if the weekly question is which features drive activation and retention. Many teams eventually use both. See [Stripe revenue attribution](/learn/stripe-revenue-attribution/) and [web vs product analytics](/learn/web-vs-product-analytics/)."
+    },
+    {
+      "title": "Pricing",
+      "content": "DataFast Starter is **$9/month** at 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}}\n\nPostHog Cloud includes 1 million analytics events and **5,000** session recordings free every month, then usage-based pricing.\n\nRun DataFast through the [pricing calculator](/calculators/pricing/). Heavy PostHog instrumentation favors checking PostHog’s own usage calculator."
     },
     {
       "title": "Affiliate disclosure",
-      "content": "AnalyticsVS may earn a commission from DataFast visit links. PostHog links are direct with no affiliate program on our directory. This does not affect comparison verdicts — see our [disclosure](/disclosure/)."
+      "content": "AnalyticsVS may earn a commission from DataFast visit links. PostHog links are direct with no affiliate program on our directory. This does not affect comparison verdicts. See [disclosure](/disclosure/)."
     }
   ],
   "seoTitle": "DataFast vs PostHog 2026: Revenue vs Product Analytics",

@@ -1,19 +1,19 @@
 {
   "title": "Google Analytics vs Hotjar",
-  "description": "Google Analytics 4 vs Hotjar — traffic and campaign measurement versus heatmaps, recordings, and on-site feedback.",
+  "description": "This page compares Google Analytics 4 traffic reports with Hotjar heatmaps, recordings, and on-site feedback.",
   "tools": [
     "google-analytics-4",
     "hotjar"
   ],
   "category": "behavior-analytics",
   "winner": null,
-  "verdict": "GA4 measures how people arrived and what they did in aggregate. Hotjar shows how they moved on a page. They answer different questions, and many teams run both.",
-  "quickAnswer": "**Google Analytics 4** is the traffic and conversion system: channels, events, and ads. **Hotjar** is the behavior system: heatmaps, session recordings, and surveys. Neither replaces the other.",
-  "bottomLine": "Keep **GA4** (or a privacy-first analytics tool) as the source for traffic and goals. Add **Hotjar** when a page is underperforming and you need to see clicks, scroll depth, and recordings. Hotjar's paid plans start at $39/month and bill by recorded sessions, not pageviews. GA4 standard stays free.",
+  "verdict": "Google Analytics 4 is best when you want channels, campaigns, and conversion totals. Use Hotjar if you already know the page and need heatmaps, session recordings, or on-site surveys. They answer different questions, and many teams run both.",
+  "quickAnswer": "**Google Analytics 4** is best when you want traffic, events, and ads measurement on a **$0** standard property. Use **Hotjar** if a page is underperforming and you need heatmaps, recordings, and surveys. Neither replaces the other.",
+  "bottomLine": "Keep GA4 (or a privacy-first traffic tool) as the source for visits and goals. Add Hotjar when a known URL needs clicks, scroll depth, and watchable recordings. Hotjar Growth starts at **$39/month** billed annually for 7,000 sessions. Standard GA4 stays **$0**.",
   "faq": [
     {
       "question": "Can Hotjar replace Google Analytics?",
-      "answer": "No. Hotjar does not replace channel reports, campaign attribution, or Google Ads measurement. Use it next to GA4, Plausible, or another analytics tool."
+      "answer": "No. Hotjar does not replace channel reports, campaign attribution, or Google Ads measurement. Use it next to GA4, Plausible, Fathom, or another analytics tool."
     },
     {
       "question": "Can Google Analytics replace Hotjar?",
@@ -25,16 +25,20 @@
     },
     {
       "question": "Is PostHog a closer Hotjar alternative?",
-      "answer": "For session replay tied to product events, yes. See our PostHog vs Hotjar comparison. For other heatmap and recording tools (Clarity, Mouseflow, Lucky Orange, FullStory, Crazy Egg), see the Hotjar alternatives roundup. Hotjar is still the more direct fit for marketing heatmaps and on-page surveys."
+      "answer": "For session replay tied to product events, yes. See our PostHog vs Hotjar comparison. For other heatmap and recording tools, including Clarity, Mouseflow, Lucky Orange, FullStory, and Crazy Egg, see the Hotjar alternatives roundup. Hotjar is still the more direct fit for marketing heatmaps and on-page surveys."
     }
   ],
   "editorialNotes": [
     {
+      "title": "How to choose",
+      "content": "If you need to know which channel or page lost traffic, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you already know the URL and need to see where people hesitate, add [Hotjar](https://invite.contentsquare.com/analyticsvs). Public Growth pricing starts at **$39/month** billed annually ($49/month billed monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nIf you only need free heatmaps and recordings, look at Microsoft Clarity on our [Hotjar alternatives](/learn/hotjar-alternatives/) list instead of paying for Growth packs.\n\nIf replay must follow product events and feature flags, use [PostHog](/tools/posthog/) rather than Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
+    },
+    {
       "title": "Use them for different jobs",
-      "content": "Open GA4 when you need to know which channel or page lost traffic. Open Hotjar when you already know the page and need to see where people hesitate. Stacking both adds script weight and a second privacy review, so add Hotjar to the pages where a recording would change a design decision."
+      "content": "Open GA4 when the question is acquisition. Open Hotjar when the question is the page. Stacking both adds script weight and a second privacy review, so add Hotjar only on URLs where a recording would change a design decision.\n\nIn 2026, Hotjar is sold as Contentsquare Experience Analytics. Public self-serve names are Free, Growth, Pro, and Enterprise. Experience Analytics **Free** is **$0** with up to 200,000 monthly sessions and replay sampled at 5% (max 10,000).{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nDo not use Hotjar as your only traffic analytics. Heatmaps do not answer which campaign sent a visit. Pair it with GA4, [Fathom](/tools/fathom/), or another pageview tool. Hosted Fathom starts at **$15/month** for 100,000 pageviews if you want cookieless traffic beside Hotjar.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}"
     }
   ],
-  "afterVerdict": "Need a heatmap or session-recording tool besides Hotjar? See [Hotjar alternatives](/learn/hotjar-alternatives/). Hotjar visit links may be affiliate; see [disclosure](/disclosure/).",
+  "afterVerdict": "Need a heatmap or session-recording tool besides Hotjar? See [Hotjar alternatives](/learn/hotjar-alternatives/) and the [website heatmaps](/learn/website-heatmaps/) primer. Hotjar visit links may be affiliate; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
       "href": "/learn/website-heatmaps/",
@@ -42,7 +46,7 @@
     },
     {
       "href": "/learn/hotjar-alternatives/",
-      "label": "Hotjar alternatives"
+      "label": "Hotjar alternatives if you need recordings without Hotjar"
     }
   ],
   "seoTitle": "Google Analytics vs Hotjar (2026): Traffic vs Behavior",

@@ -1,78 +1,79 @@
 {
   "tool": "google-analytics-4",
   "reviewStatus": "reviewed",
-  "quickAnswer": "**Google Analytics 4** is the default choice when you need **free, deep web and app analytics** with Google Ads and Search Console integration — especially at scale. Skip it if you want privacy-first simplicity, self-hosting, or to avoid cookie consent complexity — **Plausible**, **Fathom**, or **Matomo** are cleaner fits.",
+  "quickAnswer": "Google Analytics 4 is the default choice when you need free, deep web and app analytics with Google Ads and Search Console, especially at scale. Standard GA4 has no subscription fee. Use Plausible, Fathom, or Matomo instead if you want privacy-first simplicity, self-hosting, or to avoid cookie-consent work.",
   "bestFor": [
-    "Marketing teams running **Google Ads** or relying on Google marketing ecosystem",
-    "Sites and apps that need **event-based measurement** at high volume without per-hit SaaS fees",
-    "Organizations comfortable with **BigQuery export** for custom analysis",
-    "Teams that already have GA4 expertise and reporting workflows"
+    "Marketing teams running Google Ads or relying on Search Console, Looker Studio, and the rest of Google’s marketing stack.",
+    "Sites and apps that need event-based measurement at high volume without a per-hit SaaS invoice.",
+    "Organizations comfortable with BigQuery export for custom analysis inside published standard-property ceilings.",
+    "Teams that already have GA4 expertise and reporting workflows."
   ],
   "notFor": [
-    "Small sites that only need simple traffic stats and want minimal compliance overhead",
-    "Teams avoiding Google data processing or US cloud jurisdiction concerns",
-    "Privacy-first positioning without cookie banners — lightweight tools win here",
-    "Revenue attribution for indie Stripe SaaS without significant GA4 ecommerce setup — **DataFast** is simpler"
+    "Small sites that only need simple traffic stats and want minimal compliance overhead.",
+    "Teams avoiding Google data processing or US cloud jurisdiction concerns.",
+    "Privacy-first positioning without cookie banners. Lightweight cookieless tools win here.",
+    "Revenue attribution for indie Stripe SaaS without significant GA4 ecommerce setup. DataFast is simpler."
   ],
   "sections": [
     {
       "id": "measurement-model",
       "title": "Measurement model",
       "dimension": "analytics-scope",
-      "content": "GA4 uses an **event-based data model** — every interaction is an event with parameters. Pageviews, scrolls, purchases, and custom actions all flow through the same pipeline. This replaces Universal Analytics' session/pageview-centric model and requires relearning reports and explorations.\n\nStrength: flexible schema for web + app in one property. Weakness: easy to over-instrument and inflate event counts, making reports noisy without governance.\n\nFor marketing sites, start with **enhanced measurement** defaults and add custom events only where decisions depend on them."
+      "content": "GA4 is best when you want one event-based property for web and app. Every interaction is an event with parameters. Pageviews, scrolls, purchases, and custom actions flow through the same pipeline. This replaces Universal Analytics’ session-centric model and requires relearning reports and explorations.\n\nUniversal Analytics processing ended on **July 1st, 2023**. Remaining UA access ended on **July 1st, 2024**.{{cite:Based on [Google](https://support.google.com/analytics/answer/11583528)'s documentation as of November 24th, 2026.}}\n\nStrength: flexible schema for web plus app in one property. Weakness: easy to over-instrument and inflate event counts without governance.\n\nFor marketing sites, start with enhanced measurement defaults and add custom events only where decisions depend on them. Our [GA4 events primer](/learn/setup-events-ga4/) walks through the setup."
     },
     {
       "id": "integrations",
-      "title": "Google ecosystem & integrations",
+      "title": "Google ecosystem",
       "dimension": "integrations",
-      "content": "GA4's biggest advantage is **integration depth**: Google Ads linking, Search Console, Looker Studio, and optional **BigQuery export** (standard properties get limited free export; 360 unlocks more). If your growth stack is Google-centric, GA4 is the hub.\n\nNon-Google integrations exist via GTM and APIs but are rarely as seamless as native Google links. Teams on Meta Ads or other channels often still run GA4 alongside platform pixels.\n\nConsent Mode v2 and regional settings matter for EU traffic — misconfiguration can skew attribution and create compliance risk."
+      "content": "GA4 is best when your growth stack is Google-centric. Native links cover Google Ads, Search Console, Looker Studio, and optional [BigQuery export](https://support.google.com/analytics/answer/9358801).{{cite:Based on [Google](https://support.google.com/analytics/answer/9358801)'s documentation as of November 24th, 2026.}}\n\nNon-Google integrations exist via Tag Manager and APIs but are rarely as seamless as native Google links. Teams on Meta Ads or other channels often still run GA4 alongside platform pixels.\n\n[Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of November 24th, 2026.}} Misconfiguration can skew attribution and create compliance risk."
     },
     {
       "id": "cost",
       "dimension": "other",
-      "title": "How much does Google Analytics cost?",
-      "content": "Cost-intent readers (is Google Analytics free, GA4 vs 360 pricing, hidden costs): [Is Google Analytics free? What GA4 and GA 360 actually cost](/learn/google-analytics-cost/). This profile stays on product fit and setup.\n\n**Standard Google Analytics 4 is free.** Google Analytics 360 is the paid enterprise tier, sold as an annual contract through Google or a Google Sales Partner; Google doesn't publish a list price.\n\nWhat 360 buys you is higher limits and SLAs:\n\n| Limit | GA4 (free) | GA4 360 |\n|---|---|---|\n| Event data retention (explorations) | 2 or 14 months | Up to 50 months |\n| Event-scoped custom dimensions | 50 per property | 125 per property |\n| Key events | 30 | 50 |\n| Audiences | 100 | 400 |\n| Explore sampling limit | 10M events per query | 1B events per query |\n| BigQuery daily export | 1M events | Billions of events |\n| Data API quota | 200,000 tokens/day | 2M tokens/day |\n| Service level agreement | No | Yes |\n\n**Hidden costs of \"free\" GA4:** consent-banner and legal work in GDPR regions, Tag Manager setup and maintenance, and BigQuery storage and query charges billed by Google Cloud if you use the export. Large properties on the free tier are limited to 2 months of event-data retention.\n\nMost sites never need 360. If you are paying for GA4 mainly to avoid consent banners or data-transfer concerns, compare cookie-free tools like [Plausible](/tools/plausible/), [Fathom](/tools/fathom/) or [Ahrefs Web Analytics](/tools/ahrefs/), or use our [pricing calculator](/calculators/pricing/)."
+      "title": "Cost",
+      "content": "Cost-intent readers should start with [Is Google Analytics free?](/learn/google-analytics-cost/). This profile stays on product fit and setup.\n\nStandard Google Analytics 4 is **$0**. Google Analytics 360 is a custom annual contract through Google or a Sales Partner. Google publishes no list price.{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 17th, 2026.}}\n\nWhat 360 buys is higher limits and an SLA:\n\n| Limit | GA4 (standard) | Google Analytics 360 |\n|---|---|---|\n| Subscription | $0 | Custom annual contract; no public list price |\n| Event data retention (explorations) | 2 or 14 months; Large properties: 2 months | Up to 50 months |\n| Explore sampling | 10 million events per query | 1 billion events per query |\n| BigQuery daily export | 1 million events/day | Up to 20 billion events/day |\n| Data API quota | 200,000 tokens/day | 2 million tokens/day |\n| Key events | 30 | 50 |\n| Event-scoped custom dimensions | 50 per property | 125 per property |\n| Audiences | 100 | 400 |\n| Service level agreement | No | Yes |\n\nThe decision-relevant ceiling is **10 million events per query** in Explore on standard properties.{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 17th, 2026.}}\n\nHidden costs of free GA4 are consent-banner work in many GDPR regions, Tag Manager setup, analyst time, and BigQuery storage and query charges billed by Google Cloud if you export. Streaming BigQuery export adds $0.05 per gigabyte on the Google Cloud side.{{cite:Based on [Google](https://support.google.com/analytics/answer/9358801)'s documentation as of November 24th, 2026.}}\n\nMost sites never need 360. If you are shopping mainly to avoid consent banners, compare cookie-free tools like [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), or [Ahrefs Web Analytics](/tools/ahrefs/), or use our [pricing calculator](/calculators/pricing/)."
     },
     {
       "id": "privacy-compliance",
       "title": "Privacy & compliance",
       "dimension": "privacy-compliance",
-      "content": "GA4 is **not** a privacy-first tool in the Plausible sense. It uses cookies and identifiers, processes data on Google infrastructure, and typically requires **consent banners** in GDPR jurisdictions.\n\nGoogle offers **data retention controls**, IP anonymization options (context-dependent), and user deletion tools — but operational burden falls on you. Several EU regulators have scrutinized Google Analytics transfers; some organizations choose Matomo or EU-hosted alternatives for that reason.\n\nFree does not mean zero compliance cost — legal review and consent UX are part of the total price.\n\nIf consent banners or data transfers are the main reason you are looking at alternatives, compare a [free cookie-free alternative such as Ahrefs Web Analytics](/tools/ahrefs/)."
+      "content": "GA4 is not a privacy-first tool in the Plausible sense. It uses cookies and identifiers, processes data on Google infrastructure, and typically requires consent banners in GDPR jurisdictions.{{cite:Based on [Google](https://support.google.com/analytics/answer/14009343)'s documentation as of November 24th, 2026.}}\n\nGoogle offers data retention controls and user deletion tools. Operational burden still falls on you. Event-level data used in Explorations is kept for 2 or 14 months on standard properties. Large standard properties are forced to 2 months.{{cite:Based on [Google](https://support.google.com/analytics/answer/7667196)'s documentation as of November 17th, 2026.}}\n\nFree does not mean zero compliance cost. Legal review and consent UX are part of the total price.\n\nIf consent banners or data transfers are the main reason you are looking at alternatives, compare a [cookie-free option such as Ahrefs Web Analytics](/tools/ahrefs/) or read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/)."
     }
   ],
-  "setupNotes": "**Typical setup:**\n\n1. Create a GA4 property and web data stream.\n2. Install **gtag.js** or deploy via **Google Tag Manager**.\n3. Configure **key events** (conversions) and link Google Ads if applicable.\n4. Set data retention, internal traffic filters, and consent defaults.\n5. Validate with DebugView before trusting reports.\n\n**Common pitfalls:** duplicate tags inflating counts, missing consent mode in EU, treating GA4 like UA reports, and unbounded custom events without naming conventions.",
-  "pricingNotes": "GA4 standard is **free** for most sites within Google's collection limits. **Google Analytics 360** is a custom-priced annual contract (contact Google or a Sales Partner) for very large organizations needing SLAs, higher limits, and advanced BigQuery.\n\nHidden costs: GTM/consulting time, BigQuery storage/query bills, and compliance tooling. At low traffic, GA4 wins on price vs any paid privacy tool; at high traffic, \"free\" still holds for standard tier but ops complexity grows.\n\nUse our [pricing calculator](/calculators/pricing/) to compare GA4 ($0) against paid alternatives at your pageview level.",
+  "setupNotes": "Typical setup:\n\n1. Create a GA4 property and web data stream.\n2. Install gtag.js or deploy via Google Tag Manager.\n3. Configure key events (conversions) and link Google Ads if applicable.\n4. Set data retention, internal traffic filters, and consent defaults.\n5. Validate with DebugView before trusting reports.\n\nCommon pitfalls include duplicate tags inflating counts, missing Consent Mode in the EU, treating GA4 like Universal Analytics reports, and unbounded custom events without naming conventions.",
+  "benchmarkNotes": "We recorded a Google Analytics 4 script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
+  "pricingNotes": "Standard GA4 is **$0** for typical site and app volumes. Google Analytics 360 is a custom annual contract through Google or a Sales Partner. Google publishes no list price.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 17th, 2026.}}\n\nPartner blogs sometimes cite about $50,000 a year.{{cite:Based on partner blog estimates; Google does not publish a price.}} Treat it as a rumor until you have a quote.\n\nHidden costs include Tag Manager and consulting time, BigQuery storage and query bills, and compliance tooling. At low traffic, GA4 wins on subscription price versus any paid privacy tool. At high traffic, the standard tier is still $0, but sampling, export, and ops complexity grow.\n\nUse our [pricing calculator](/calculators/pricing/) to compare GA4 ($0) against paid alternatives at your pageview level. For the full cost walkthrough, see [Is Google Analytics free?](/learn/google-analytics-cost/).",
   "limitations": [
-    "Steep learning curve vs Plausible/Fathom — reports are powerful but not simple.",
+    "The learning curve is steep versus Plausible or Fathom. Reports are powerful but not simple.",
     "Privacy and EU transfer concerns push some teams to Matomo or EU-hosted tools.",
-    "No session replay or heatmaps natively — pair with Hotjar or PostHog.",
-    "Revenue attribution for custom Stripe flows requires deliberate ecommerce/event setup.",
-    "Script weight and performance vary by implementation — benchmark pending on AnalyticsVS."
+    "There is no native session replay or heatmaps. Pair with Hotjar or PostHog.",
+    "Revenue attribution for custom Stripe flows requires deliberate ecommerce and event setup.",
+    "Script weight and performance vary by implementation. Recorded numbers are on this profile’s What we measured cards."
   ],
   "faq": [
     {
       "question": "Is GA4 still free?",
-      "answer": "Yes, the standard GA4 property is free for typical site and app volumes. Enterprise 360 is a separate paid product."
+      "answer": "Yes. The standard GA4 property has no subscription fee for typical site and app volumes. Google Analytics 360 is a separate paid enterprise product."
     },
     {
-      "question": "GA4 vs Universal Analytics — what changed?",
-      "answer": "GA4 is event-based, uses different reports, and UA stopped processing in 2023. You cannot expect one-to-one metric parity with old UA dashboards."
+      "question": "GA4 vs Universal Analytics: what changed?",
+      "answer": "GA4 is event-based and uses different reports. Universal Analytics stopped processing on July 1st, 2023. Remaining UA access ended on July 1st, 2024. You cannot expect one-to-one metric parity with old UA dashboards."
     },
     {
       "question": "Do I need Google Tag Manager?",
-      "answer": "Not required, but GTM is the standard way to manage tags without code deploys. Simple sites can use gtag.js directly."
+      "answer": "It is not required, but Tag Manager is the usual way to manage tags without code deploys. Simple sites can use gtag.js directly."
     },
     {
       "question": "When should I pick Plausible instead?",
-      "answer": "When you want simple traffic analytics, fewer compliance headaches, and do not depend on Google Ads native reporting."
+      "answer": "When you want simple traffic analytics, fewer compliance headaches, and you do not depend on Google Ads native reporting."
     },
     {
       "question": "How much does Google Analytics 360 cost?",
-      "answer": "Google Analytics 360 is sold as a custom annual contract through Google or a Sales Partner, and Google does not publish a list price. It mainly buys higher limits (for example up to 50 months of event data retention vs 14, and billions of daily BigQuery export events vs 1 million) plus SLAs."
+      "answer": "Google Analytics 360 is sold as a custom annual contract through Google or a Sales Partner, and Google does not publish a list price. It mainly buys higher limits, for example up to 50 months of event data retention versus 14, Explore sampling at 1 billion events per query versus 10 million, and up to 20 billion daily BigQuery export events versus 1 million, plus an SLA."
     },
     {
       "question": "What are the limits of free GA4?",
-      "answer": "Free GA4 keeps event-level data for explorations for 2 or 14 months, allows 30 key events and 50 event-scoped custom dimensions, and exports 1 million events per day to BigQuery. Standard aggregated reports are not affected by the retention setting."
+      "answer": "Free GA4 keeps event-level data for explorations for 2 or 14 months, allows 30 key events and 50 event-scoped custom dimensions, samples Explore queries above 10 million events, and exports 1 million events per day to BigQuery. Standard aggregated reports are not affected by the retention setting."
     }
   ],
   "sources": [

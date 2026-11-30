@@ -1,95 +1,99 @@
 {
   "title": "Fathom vs PostHog",
-  "description": "Fathom vs PostHog — compare cookieless hosted web analytics for marketing sites against product analytics with session replay, feature flags, and experiments.",
+  "description": "Fathom vs PostHog. This page compares cookieless hosted web analytics for marketing sites against product analytics with session replay, feature flags, and experiments.",
   "tools": [
     "fathom",
     "posthog"
   ],
   "category": "product-analytics",
   "winner": null,
-  "verdict": "Fathom is a privacy-first web analytics product for marketing sites that need clean traffic and goal reports. PostHog is a product analytics suite for teams that need events, funnels, retention, session replay, feature flags, and experiments.",
-  "quickAnswer": "**Fathom** is the better fit if you need **simple, privacy-respecting website analytics**. **PostHog** is the better fit if you need **in-product behavior, flags, experiments, and session replay** — and you are willing to invest in event instrumentation.",
-  "bottomLine": "Do not treat these as peers unless you only need pageviews. For blogs and marketing sites, Fathom wins on simplicity, cookieless posture, and a light script. For product-led SaaS, PostHog wins on capability. Hosted Fathom starts at $15/month for 100K pageviews ([Fathom pricing](https://usefathom.com/pricing), checked November 19th, 2026). PostHog Cloud includes 1M analytics events and 5K session recordings free every month, then usage-based pricing ([PostHog pricing](https://posthog.com/pricing), checked November 19th, 2026).",
+  "verdict": "Fathom is best when a marketing site needs cookieless traffic and goal reports without product instrumentation. Use PostHog if you need events, funnels, retention, session replay, feature flags, and experiments inside the product.",
+  "quickAnswer": "Fathom vs PostHog is a web-versus-product choice. Fathom is best when you need simple, privacy-respecting website analytics. Use PostHog if you need in-product behavior, flags, experiments, and session replay, and you are willing to invest in event instrumentation.",
+  "bottomLine": "Do not treat these as peers unless you only need pageviews. For blogs and marketing sites, Fathom wins on simplicity, cookieless posture, and a light script. For product-led SaaS, PostHog wins on capability. Hosted Fathom starts at $15/month for 100,000 pageviews, with a 7-day trial that requires a card. PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month, then usage-based pricing.",
   "faq": [
     {
       "question": "Can Fathom replace PostHog?",
-      "answer": "No for product teams. Fathom does not offer feature flags, experiments, session replay, or deep retention/cohort product analytics. It covers marketing-site traffic, UTMs, events, and revenue tracking ([Fathom pricing](https://usefathom.com/pricing), checked November 19th, 2026)."
+      "answer": "No for product teams. Fathom does not offer feature flags, experiments, session replay, or deep retention and cohort product analytics. It covers marketing-site traffic, UTMs, events, and revenue tracking."
     },
     {
       "question": "Can PostHog replace Fathom?",
-      "answer": "For basic website traffic, yes — but it is usually overkill. If you only need referrers and pageviews, Fathom is simpler and designed as cookieless privacy analytics ([Fathom](https://usefathom.com/), checked November 19th, 2026). PostHog’s free Cloud tier can cover light event volume, but autocapture, identified users, and replay increase privacy review surface."
+      "answer": "For basic website traffic, yes, but it is usually overkill. If you only need referrers and pageviews, Fathom is simpler and designed as cookieless privacy analytics. PostHog’s free Cloud tier can cover light event volume, but autocapture, identified users, and replay increase privacy review surface."
     },
     {
       "question": "Which is better for a SaaS marketing site plus app?",
-      "answer": "Common pattern: Fathom (or similar) on the marketing site and PostHog in the product. Some teams run PostHog everywhere; weigh script weight, event taxonomy cost, and privacy review. See also Google Analytics vs PostHog and PostHog vs Plausible."
+      "answer": "A common pattern is Fathom on the marketing site and PostHog in the product. Some teams run PostHog everywhere. Weigh script weight, event taxonomy cost, and privacy review. See also Google Analytics vs PostHog and PostHog vs Plausible."
     },
     {
-      "question": "Which is more privacy-friendly?",
-      "answer": "Fathom is designed as cookieless privacy-first web analytics and states no cookie banner is required for its tracking ([Fathom](https://usefathom.com/), checked November 19th, 2026). PostHog can be configured carefully and offers US/EU Cloud regions, but product analytics features (identified users, session replay) expand what you collect ([PostHog pricing](https://posthog.com/pricing), checked November 19th, 2026)."
+      "question": "Which is more privacy-friendly, Fathom or PostHog?",
+      "answer": "Fathom is designed as cookieless privacy-first web analytics and states no cookie banner is required for its tracking. PostHog can be configured carefully and offers US and EU Cloud regions, but product analytics features such as identified users and session replay expand what you collect."
     },
     {
-      "question": "Can either be self-hosted?",
-      "answer": "Hosted Fathom Analytics is cloud-only; Fathom Lite is a separate free self-hosted option with fewer features and no vendor support ([Fathom Lite](https://usefathom.com/pricing/lite), checked November 19th, 2026). PostHog offers an MIT open-source self-host path; PostHog’s docs note self-hosted deployments are unsupported and paid-plan features are Cloud-only ([PostHog self-host docs](https://posthog.com/docs/self-host), checked November 19th, 2026)."
+      "question": "Can Fathom or PostHog be self-hosted?",
+      "answer": "Hosted Fathom Analytics is cloud-only. Fathom Lite is a separate free self-hosted option with fewer features and no vendor support. PostHog offers an MIT open-source self-host path. PostHog’s docs note self-hosted deployments are unsupported and paid-plan features are Cloud-only."
     },
     {
-      "question": "I mainly need session replay — is PostHog enough?",
-      "answer": "PostHog includes session replay on Cloud (5K recordings/month on the free allowance, then usage-based) ([PostHog pricing](https://posthog.com/pricing), checked November 19th, 2026). If your primary job is heatmaps and replay on a marketing site rather than product analytics, also look at Hotjar — see our Hotjar tool profile and PostHog vs Hotjar. Fathom does not offer session replay."
+      "question": "I mainly need session replay. Is PostHog enough?",
+      "answer": "PostHog includes session replay on Cloud, with 5,000 recordings per month on the free allowance, then usage-based pricing. If your primary job is heatmaps and replay on a marketing site rather than product analytics, also look at Hotjar. See our Hotjar tool profile and PostHog vs Hotjar. Fathom does not offer session replay."
     }
   ],
   "editorialNotes": [
     {
-      "title": "Category mismatch is the point",
-      "content": "Founders often search **Fathom vs PostHog** when deciding whether a simple analytics tool is enough. If your questions are product questions (activation, retention, flags), Fathom will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy."
+      "title": "How to choose",
+      "content": "Founders often search Fathom vs PostHog when deciding whether a simple analytics tool is enough. If your questions are product questions (activation, retention, flags), Fathom will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy.\n\nFathom is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Fathom on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/)."
     },
     {
-      "title": "Pricing checked today",
-      "content": "Fathom entry pricing and PostHog free-tier allowances were checked on November 19th, 2026 against [Fathom pricing](https://usefathom.com/pricing) and [PostHog pricing](https://posthog.com/pricing/). Usage-based PostHog costs depend on events, recordings, and flags — use each vendor’s calculator before you commit."
+      "title": "Pricing",
+      "content": "Hosted Fathom starts at **$15/month** for up to 100,000 monthly pageviews, with a 7-day trial (card required) and at least 50 sites on every plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 19th, 2026.}}\n\nPostHog Cloud includes 1 million analytics events and **5,000** session recordings free every month, then usage-based pricing for events, recordings, and flags.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}\n\nUse each vendor’s calculator before you commit. Run Fathom through our [pricing calculator](/calculators/pricing/) for pageview bands."
+    },
+    {
+      "title": "Privacy",
+      "content": "Fathom is cookieless by design and states no cookie banner is required for its tracking.{{cite:Based on [Fathom](https://usefathom.com/)'s website as of November 19th, 2026.}}\n\nPostHog can be configured carefully and offers US and EU Cloud regions. Autocapture, identified users, and session replay expand what you collect.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}\n\nHosted Fathom Analytics is cloud-only. Fathom Lite is a separate free self-hosted option with fewer features and no vendor support.{{cite:Based on [Fathom Lite](https://usefathom.com/pricing/lite)'s website as of November 19th, 2026.}} PostHog’s MIT self-host path exists; PostHog’s docs note self-hosted deployments are unsupported and paid-plan features are Cloud-only.{{cite:Based on [PostHog](https://posthog.com/docs/self-host)'s documentation as of November 19th, 2026.}}"
     }
   ],
   "alsoConsider": [
     {
       "toolId": "hotjar",
-      "note": "Heatmaps and session replay focused on understanding on-page behavior — useful if replay is the main gap and you do not need PostHog’s full product suite.",
+      "note": "Heatmaps and session replay focused on on-page behavior. Useful if replay is the main gap and you do not need PostHog’s full product suite.",
       "compareHref": "/compare/posthog-vs-hotjar/",
-      "compareLabel": "PostHog vs Hotjar"
+      "compareLabel": "PostHog vs Hotjar for replay and heatmaps"
     },
     {
       "toolId": "plausible",
       "note": "Another cookieless hosted web analytics option if you want a Fathom peer instead of product analytics.",
       "compareHref": "/compare/posthog-vs-plausible/",
-      "compareLabel": "PostHog vs Plausible"
+      "compareLabel": "PostHog vs Plausible for product versus traffic"
     },
     {
       "toolId": "datafast",
-      "note": "Choose DataFast when the question is which channel drove paid customers (Stripe and similar), not in-product funnels.",
+      "note": "Use DataFast when the question is which channel drove paid customers (Stripe and similar), not in-product funnels.",
       "compareHref": "/compare/datafast-vs-posthog/",
-      "compareLabel": "DataFast vs PostHog"
+      "compareLabel": "DataFast vs PostHog for revenue versus product"
     }
   ],
   "relatedLinks": [
     {
       "href": "/compare/google-analytics-vs-posthog/",
-      "label": "Google Analytics vs PostHog"
+      "label": "GA4 vs PostHog if Google Ads still matters"
     },
     {
       "href": "/compare/posthog-vs-plausible/",
-      "label": "PostHog vs Plausible"
+      "label": "PostHog vs Plausible as the other privacy peer"
     },
     {
       "href": "/compare/datafast-vs-posthog/",
-      "label": "DataFast vs PostHog"
+      "label": "DataFast vs PostHog for Stripe versus product"
     },
     {
       "href": "/compare/posthog-vs-hotjar/",
-      "label": "PostHog vs Hotjar"
+      "label": "PostHog vs Hotjar when replay is the job"
     },
     {
       "href": "/learn/web-vs-product-analytics/",
-      "label": "Web vs product analytics"
+      "label": "Web analytics versus product analytics"
     },
     {
       "href": "/tools/hotjar/",
-      "label": "Hotjar tool profile"
+      "label": "Hotjar if you only need heatmaps"
     }
   ],
   "seoTitle": "Fathom vs PostHog 2026: Web vs Product Analytics",

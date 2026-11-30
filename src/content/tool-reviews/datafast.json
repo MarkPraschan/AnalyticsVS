@@ -1,25 +1,25 @@
 {
   "tool": "datafast",
   "reviewStatus": "reviewed",
-  "quickAnswer": "**DataFast** is the best fit if you run a small SaaS or indie product on Stripe (or similar processors) and need to know which **marketing channels drive revenue**, not just traffic. Skip it if you need enterprise analytics, session replay, or deep in-product behavior analysis — **PostHog** or **GA4** are better starting points for that.",
+  "quickAnswer": "DataFast is best when you run a small SaaS or indie product on Stripe or a similar processor and need to know which marketing channels drive revenue, not just traffic. The Starter plan is $9/month for up to 10,000 events, with a 14-day trial and no card required. Use PostHog or GA4 instead if you need session replay, warehouse export, or deep in-product behavior.",
   "bestFor": [
-    "Indie hackers and solo founders shipping on Stripe, Lemon Squeezy, Polar, Paddle, or Shopify",
-    "Teams optimizing paid and organic channels against **revenue per visitor**",
-    "Multi-project operators who want one dashboard for several small sites (Growth plan)",
-    "Privacy-conscious teams that want lightweight web analytics without a GA4-style stack"
+    "Indie founders shipping on Stripe, Lemon Squeezy, Polar, Paddle, Shopify, or WooCommerce who want revenue next to referrers.",
+    "Teams optimizing paid and organic channels against revenue per visitor rather than pageviews alone.",
+    "Operators who need several small sites on one Growth plan.",
+    "Privacy-conscious teams that want lightweight web analytics without a GA4-style stack, and can choose default or cookieless tracking."
   ],
   "notFor": [
-    "Enterprises needing SSO, audit logs, warehouse export, or advanced access controls",
-    "Product teams that need session replay, heatmaps, or feature-flag-driven experimentation",
-    "Content sites with no payment flow — Plausible or Fathom cover traffic analytics more simply",
-    "Teams that cannot add payment-metadata wiring (Stripe Checkout metadata or Payment API calls)"
+    "Enterprises that need SSO, audit logs, warehouse export, or advanced access controls.",
+    "Product teams that need session replay, heatmaps, or feature-flag experiments. Use PostHog or Hotjar.",
+    "Content sites with no payment flow. Plausible or Fathom cover traffic analytics more simply.",
+    "Teams that cannot add payment-metadata wiring in Stripe Checkout or a Payment API call."
   ],
   "sections": [
     {
       "id": "revenue-attribution",
       "title": "Revenue attribution",
       "dimension": "revenue-attribution",
-      "content": "DataFast's headline feature is optional, and that matters. After you add a site and install the script, onboarding offers a third step: **Attribute revenue**. You can skip it and still get normal traffic analytics. Completing it is what turns DataFast into a \"which channel made money?\" tool instead of a pageview counter.\n\nSetup has two parts. First, [connect a payment provider](https://datafa.st/docs/connect-payment-provider) in Site Settings → Revenue — Stripe, Lemon Squeezy, Polar, Paddle, Shopify, WooCommerce, and similar. For Stripe, DataFast asks for a **restricted API key** so it can pull payment data into your dashboard. Shopify and WooCommerce integrations can handle more of the visitor-to-revenue link automatically; other stacks usually need a short follow-up step.\n\nSecond, [link payments to traffic](https://datafa.st/docs/revenue-attribution-guide). On the default (cookie) script, DataFast stores visitor and session IDs in first-party cookies. Your checkout needs to pass those IDs into the payment (for Stripe, typically Checkout or PaymentIntent **metadata**) so DataFast can match a sale back to the referrer, campaign, and landing page. Custom billing can use DataFast's Payment API instead.\n\nThis works best for online checkouts with a short path from click to payment. Long B2B deals that close offline are a weaker fit. Cookieless mode also weakens this path — see Privacy & compliance.",
+      "content": "DataFast is best when the weekly question is which blog post, ad, or referrer produced a paying customer. After you add a site and install the script, onboarding offers an optional **Attribute revenue** step. You can skip it and still get traffic analytics. Completing it is what turns DataFast into a channel-to-revenue tool.\n\nSetup has two parts. First, [connect a payment provider](https://datafa.st/docs/connect-payment-provider) in Site Settings. Stripe, Lemon Squeezy, Polar, Paddle, Shopify, WooCommerce, and similar are listed. For Stripe, DataFast asks for a restricted API key so it can pull payment data.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of November 11th, 2026.}}\n\nSecond, [link payments to traffic](https://datafa.st/docs/revenue-attribution-guide). On the default script, DataFast stores visitor and session IDs in first-party cookies. Your checkout needs to pass those IDs into the payment, typically Stripe Checkout or PaymentIntent metadata, so DataFast can match a sale back to the referrer, campaign, and landing page.{{cite:Based on [DataFast](https://datafa.st/docs/revenue-attribution-guide)'s documentation as of November 11th, 2026.}} Custom billing can use DataFast's Payment API instead.\n\nThis works best for online checkouts with a short path from click to payment. Long B2B deals that close offline are a weaker fit. Cookieless mode also weakens this path. See Privacy & compliance.",
       "figures": [
         {
           "src": "/reviews/datafast-revenue-attribution.jpg",
@@ -32,13 +32,13 @@
       "id": "web-analytics",
       "title": "Web analytics & funnels",
       "dimension": "analytics-scope",
-      "content": "Beyond revenue, DataFast covers standard **web analytics**: pageviews, referrers, devices, countries, and realtime visitors. You can define **goals and funnels** to see where visitors drop off before payment.\n\nCompared with GA4, reporting depth is intentionally narrower — fewer dimensions, no BigQuery export, no ad-platform native integrations. Compared with Plausible, you get **revenue-aware channel reports** that privacy-first tools do not offer out of the box.\n\nIf your primary question is \"which blog post led to sales this week?\", DataFast answers it directly. If your question is \"how do power users navigate our app?\", look at product analytics tools instead."
+      "content": "Beyond revenue, DataFast covers standard web analytics: pageviews, referrers, devices, countries, and realtime visitors. You can define goals and funnels to see where visitors drop off before payment.{{cite:Based on [DataFast](https://datafa.st/docs/conversion-funnels)'s documentation as of November 11th, 2026.}}\n\nCompared with GA4, reporting depth is narrower. There is no BigQuery export and no native Google Ads link. Compared with Plausible, you get revenue-aware channel reports that privacy-first tools do not offer out of the box.\n\nIf your question is how power users navigate the app, look at product analytics instead."
     },
     {
       "id": "privacy-compliance",
       "title": "Privacy & compliance",
       "dimension": "privacy-compliance",
-      "content": "DataFast is built as a **privacy-friendly** alternative to ad-heavy analytics stacks. It does not use third-party advertising cookies or a cross-site tracking network, and it publishes GDPR-oriented documentation.\n\nWhen you install DataFast, you choose how visitor identity works. The **default** option stores a small first-party cookie so DataFast can recognize the same visitor across visits. That is what makes multi-day customer journeys and **revenue attribution** work when you connect Stripe or another payment tool.\n\n**Cookieless mode** turns that off. DataFast's own confirmation screen explains the trade-offs: there are no cookies for visitor IDs, which is better for privacy, but multi-day journeys and revenue attribution get weaker because visitor IDs rotate about every 24 hours. You also lose the User and Journey tabs, returning-visitor breakdowns, and visit-count filters.\n\nIf your main goal is knowing which marketing channel led to a sale, stay on the default mode. If you mainly want simpler traffic stats with less persistent identity, cookieless may fit better. That cookieless-vs-revenue trade-off is why DataFast is a use-case pick — not the default — in our [privacy-first web analytics](/learn/best-privacy-first-analytics-tools/) roundup. Either way, check consent requirements with a lawyer or privacy advisor for your markets. DataFast is cloud-only. Plan retention is **3 years on Starter** and **5+ years on Growth** according to vendor pricing pages. Teams that need to keep all analytics data on their own servers should look at Matomo self-hosted instead.",
+      "content": "DataFast is built as a privacy-friendly alternative to ad-heavy analytics stacks. It does not use third-party advertising cookies or a cross-site tracking network, and it publishes GDPR-oriented documentation.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of November 11th, 2026.}}\n\nWhen you install DataFast, you choose how visitor identity works. The default option stores a small first-party cookie so DataFast can recognize the same visitor across visits. That is what makes multi-day journeys and revenue attribution work when you connect Stripe or another payment tool.\n\nCookieless mode turns that off. There are no cookies for visitor IDs, which is better for privacy, but multi-day journeys and revenue attribution get weaker because visitor IDs rotate about every 24 hours.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of November 11th, 2026.}} You also lose the User and Journey tabs, returning-visitor breakdowns, and visit-count filters.\n\nIf your main goal is knowing which marketing channel led to a sale, stay on the default mode. If you mainly want simpler traffic stats with less persistent identity, cookieless may fit better. That trade-off is why DataFast is a use-case pick in our [privacy-first web analytics](/learn/best-privacy-first-analytics-tools/) roundup. DataFast is cloud-only. Plan retention is **3 years on Starter** and **5+ years on Growth**.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Teams that need to keep all analytics data on their own servers should look at Matomo self-hosted instead.",
       "figures": [
         {
           "src": "/reviews/datafast-cookieless-mode.jpg",
@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "setupNotes": "**Typical setup (Stripe SaaS):**\n\n1. Add your site in the DataFast dashboard, then install tracking via the **script snippet**, **npm**, **Shopify**, or **WordPress** path (Next.js has a dedicated guide).\n2. Choose default or **cookieless** tracking, then paste the snippet into your site `<head>` or app shell.\n3. Optionally open **Attribute revenue**, pick Stripe (or another provider), and connect it — Stripe uses a **restricted API key** from your Stripe account.\n4. Link payments to traffic by passing DataFast's visitor and session IDs into Stripe Checkout or PaymentIntent **metadata** (or follow the Shopify / WooCommerce guides if those integrations apply).\n5. Confirm a test payment shows up with referrer and channel data in the dashboard.\n\nFor basic Stripe connections, DataFast pulls payment data from the provider API after you connect the key. The metadata step is what ties each sale back to a visit.\n\n**Common pitfalls:** enabling cookieless when you still need multi-day revenue attribution, skipping the metadata link so revenue appears without clear sources, cookies blocked before payment on a different subdomain, and counting custom product events that inflate tier usage.",
+  "setupNotes": "Typical setup for a Stripe SaaS:\n\n1. Add your site in the DataFast dashboard, then install tracking via the script snippet, npm, Shopify, or WordPress path. Next.js has a dedicated guide.\n2. Choose default or cookieless tracking, then paste the snippet into your site head or app shell.\n3. Optionally open Attribute revenue, pick Stripe or another provider, and connect it. Stripe uses a restricted API key from your Stripe account.\n4. Link payments to traffic by passing DataFast visitor and session IDs into Stripe Checkout or PaymentIntent metadata, or follow the Shopify or WooCommerce guides if those integrations apply.\n5. Confirm a test payment shows up with referrer and channel data in the dashboard.\n\nFor basic Stripe connections, DataFast pulls payment data from the provider API after you connect the key. The metadata step is what ties each sale back to a visit.\n\nCommon pitfalls include enabling cookieless when you still need multi-day revenue attribution, skipping the metadata link so revenue appears without clear sources, cookies blocked before payment on a different subdomain, and counting custom product events that inflate tier usage.",
   "setupFigures": [
     {
       "src": "/reviews/datafast-install-script.jpg",
@@ -56,23 +56,23 @@
       "caption": "The install step offers Script, npm, Shopify, or WordPress, plus an optional cookieless tracking checkbox before you copy the snippet."
     }
   ],
-  "benchmarkNotes": "DataFast offers two tracking scripts — the default version and a cookieless version — so we measured both under the same conditions.\n\nThe noteworthy result is how close they are. Cookieless is a little smaller to download, and neither script blocked the page in our tests. If you are choosing between them for speed alone, there is not much to gain. The real difference is the privacy and reporting trade-off covered in Privacy & compliance. Exact sizes and timings are in the cards below.",
+  "benchmarkNotes": "DataFast offers two tracking scripts, the default version and a cookieless version, so we measured both under the same conditions.\n\nThe noteworthy result is how close they are. Cookieless is a little smaller to download, and neither script blocked the page in our tests. If you are choosing between them for speed alone, there is not much to gain. The real difference is the privacy and reporting trade-off covered in Privacy & compliance. Exact sizes and timings are in the cards below.",
   "benchmarkFigures": [],
-  "pricingNotes": "Plans combine a **base subscription** with **event-volume tiers**. The [DataFast homepage widget](https://datafa.st/#pricing) (checked **November 11th, 2026**) shows **Starter $9/month** at **10k** events (1 site, 1 seat, 3 years retention) and **Growth $19/month** at **10k** events (30 sites, 30 seats, 5+ years). Starter then scales **$19 / 100k**, **$29 / 200k**, **$49 / 500k**, **$69 / 1M**, **$89 / 2M**, **$129 / 5M**, **$169 / 10M**.\n\nEvents are **pageviews, payments, and goals** across sites. A **14-day free trial** with **no card** (`$0.00 due today` on the widget) lowers evaluation risk.\n\nUse our [pricing calculator](/calculators/pricing/) with pageviews + custom events to estimate your band.",
+  "pricingNotes": "Plans combine a base subscription with event-volume tiers. The Starter plan is **$9/month** for up to 10,000 events, with 1 site, 1 seat, and 3 years of retention. Growth is **$19/month** at 10,000 events, with 30 sites, 30 seats, and 5+ years of retention.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Starter then scales $19 at 100k, $29 at 200k, $49 at 500k, $69 at 1M, $89 at 2M, $129 at 5M, and $169 at 10M.\n\nEvents are pageviews, payments, and goals across sites. There is a 14-day free trial with no card required.\n\nUse our [pricing calculator](/calculators/pricing/) with pageviews plus custom events to estimate your band.",
   "limitations": [
-    "Revenue attribution is optional for traffic analytics, but connecting a payment provider and linking checkout metadata (or using Shopify/WooCommerce integrations) is required if you want channel-to-revenue reports.",
-    "Cookieless mode weakens multi-day journeys and revenue attribution (visitor IDs rotate about every 24 hours) and removes User/Journey tabs and related filters.",
-    "No session replay, heatmaps, or A/B testing — pair with Hotjar or PostHog if you need behavior tooling.",
-    "Cloud-only — no self-hosted deployment."
+    "Revenue attribution is optional for traffic analytics, but connecting a payment provider and linking checkout metadata, or using Shopify or WooCommerce integrations, is required if you want channel-to-revenue reports.",
+    "Cookieless mode weakens multi-day journeys and revenue attribution because visitor IDs rotate about every 24 hours, and it removes User and Journey tabs and related filters.",
+    "There is no session replay, heatmaps, or A/B testing. Pair with Hotjar or PostHog if you need behavior tooling.",
+    "DataFast is cloud-only. There is no self-hosted deployment."
   ],
   "faq": [
     {
       "question": "Does DataFast replace Google Analytics?",
-      "answer": "For marketing sites that only need traffic reports, probably not — GA4 is free and deeper for ad integrations. DataFast makes sense when revenue per channel is the metric you optimize for and you use a supported payment processor."
+      "answer": "For marketing sites that only need traffic reports, probably not. GA4 is free and deeper for ad integrations. DataFast makes sense when revenue per channel is the metric you optimize for and you use a supported payment processor."
     },
     {
       "question": "Should I use cookieless or default tracking?",
-      "answer": "Choose the default mode if you care about revenue attribution and recognizing visitors across multiple days — that is DataFast's main job. Choose cookieless when you prefer less persistent visitor identity and can accept weaker attribution plus fewer journey and returning-visitor reports. In our benchmarks, the cookieless script is only a little smaller to download."
+      "answer": "Choose the default mode if you care about revenue attribution and recognizing visitors across multiple days. That is DataFast's main job. Choose cookieless when you prefer less persistent visitor identity and can accept weaker attribution plus fewer journey and returning-visitor reports. In our benchmarks, the cookieless script is only a little smaller to download."
     },
     {
       "question": "Which payment providers work out of the box?",
@@ -83,7 +83,7 @@
       "answer": "Connecting Stripe is mostly pasting a restricted API key in DataFast. Linking each payment back to a marketing visit usually means adding DataFast's visitor and session IDs to Stripe Checkout or PaymentIntent metadata on your site. Skip that second step and you may see revenue totals without clear channel attribution."
     },
     {
-      "question": "DataFast vs Plausible — when do I pick each?",
+      "question": "DataFast vs Plausible: when do I pick each?",
       "answer": "Pick Plausible for simple, privacy-first traffic analytics without payments. Pick DataFast when you sell online and need to know which channels produce paying customers, not just visits."
     }
   ],

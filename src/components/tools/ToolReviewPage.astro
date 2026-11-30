@@ -145,14 +145,14 @@ const schema = [
       {
         relatedComparisons.length > 0 && (
           <nav aria-label={`${tool.data.name} comparisons`} class="mt-6 text-sm">
-            <span class="font-semibold text-fg">Compare {tool.data.name}:</span>{' '}
+            <span class="font-semibold text-fg">See how {tool.data.name} compares with</span>{' '}
             {relatedComparisons.map(({ comparison, tools: pair }, index) => {
               const other = pair.find((entry) => entry.data.id !== tool.data.id);
               return (
                 <>
                   {index > 0 && ' · '}
                   <a href={`/compare/${comparison.id}/`}>
-                    {tool.data.name} vs {other?.data.name}
+                    {other?.data.name}
                   </a>
                 </>
               );
@@ -163,7 +163,7 @@ const schema = [
       {
         relatedComparisons.length === 0 && fallbackTools.length > 0 && (
           <nav aria-label={`${tool.data.name} comparisons`} class="mt-6 text-sm">
-            <span class="font-semibold text-fg">Compare with:</span>{' '}
+            <span class="font-semibold text-fg">Also look at</span>{' '}
             {fallbackTools.map((related, index) => (
               <>
                 {index > 0 && ' · '}

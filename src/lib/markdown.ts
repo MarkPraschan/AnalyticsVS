@@ -1,4 +1,5 @@
 import { AFFILIATE_HREF_PATTERN } from './affiliate';
+import { plainTextFromCiteNote, renderSourceCiteHtml } from './sourceCite';
 
 export { AFFILIATE_HREF_PATTERN };
 
@@ -21,13 +22,22 @@ function linkAttributes(href: string): string {
   return ` target="_blank" rel="${rel}" data-placement="inline_article"`;
 }
 
-function inlineMarkdown(text: string): string {
+function applyInlineMarkdown(text: string): string {
   return text
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/`([^`]+)`/g, '<code class="review-inline-code">$1</code>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_match, label: string, href: string) => {
       return `<a href="${href}"${linkAttributes(href)}>${label}</a>`;
     });
+}
+
+function inlineMarkdown(text: string): string {
+  return applyInlineMarkdown(
+    text.replace(/\{\{cite:([\s\S]+?)\}\}/g, (_match, inner: string) => {
+      const note = inner.trim();
+      return renderSourceCiteHtml(applyInlineMarkdown(note), plainTextFromCiteNote(note));
+    }),
+  );
 }
 
 function isMarkdownTable(lines: string[]): boolean {

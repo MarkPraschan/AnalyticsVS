@@ -1094,6 +1094,85 @@
     @apply opacity-100;
   }
 
+  .source-cite {
+    position: relative;
+    display: inline;
+  }
+
+  .source-cite__summary {
+    display: inline-flex;
+    min-height: 2.75rem;
+    min-width: 2.75rem;
+    margin: -0.7rem -0.45rem;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    vertical-align: middle;
+    color: var(--color-indigo);
+  }
+
+  .source-cite__summary:focus-visible {
+    outline: 2px solid var(--color-indigo);
+    outline-offset: 2px;
+    border-radius: 9999px;
+  }
+
+  .source-cite__glyph {
+    display: inline-flex;
+    height: 1.125rem;
+    width: 1.125rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 9999px;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .source-cite__panel {
+    position: absolute;
+    bottom: calc(100% - 0.35rem);
+    left: 50%;
+    z-index: 30;
+    width: max-content;
+    max-width: min(18.5rem, calc(100vw - 2rem));
+    transform: translateX(-50%);
+    border: 1px solid var(--color-border);
+    border-radius: 0.5rem;
+    background: var(--color-base);
+    padding: 0.625rem 0.75rem;
+    text-align: left;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.45;
+    color: var(--color-muted);
+    box-shadow: 0 10px 24px rgb(15 23 42 / 0.12);
+  }
+
+  .source-cite:not(.is-open) .source-cite__panel {
+    display: none;
+  }
+
+  .source-cite__panel a {
+    color: var(--color-indigo);
+  }
+
+  .source-cite__panel p {
+    margin: 0;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .source-cite:hover .source-cite__panel,
+    .source-cite:focus-within .source-cite__panel {
+      display: block;
+    }
+  }
+
   .review-prose {
     @apply max-w-none;
 

@@ -3,19 +3,19 @@
   "slug": "website-heatmaps",
   "description": "Website heatmaps show where visitors click and scroll. See which AnalyticsVS tools include heatmaps and session recordings, plus when Hotjar or Matomo fits.",
   "seoTitle": "Website Heatmaps: How They Work and Which Tools Include Them",
-  "answerUnderTitle": "A website heatmap overlays clicks, movement, or scroll depth on a page so you can see where attention goes. It does not replace traffic analytics. On AnalyticsVS, Hotjar and Matomo list heatmaps; pair them with Fathom, DataFast, Plausible, or GA4 for visits and channels.",
+  "answerUnderTitle": "A website heatmap shows where people click, move, or scroll on a page. It does not replace traffic analytics. Here is how heatmaps differ from session replay, and which AnalyticsVS tools include them.",
   "publishedOn": "2026-11-06",
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/website-heatmaps.webp",
   "featuredImageAlt": "Pixel-art illustration of a team inspecting a giant website heatmap labeled Website Heatmaps, with click, movement, and scroll hotspots, plus Hotjar and Matomo workstations.",
-  "quickAnswer": "**Website heatmaps** aggregate where people click, move, or scroll on a URL. **Session recordings** replay one visit. Neither replaces pageview analytics. [Hotjar](/tools/hotjar/) and [Matomo](/tools/matomo/) have heatmaps in our feature matrix. [PostHog](/tools/posthog/) is flagged for session recordings. [Fathom](/tools/fathom/) and [DataFast](/tools/datafast/) stay in the traffic/revenue lane — add a behavior tool only when a recording would change a layout.",
+  "quickAnswer": "A **website heatmap** is a picture of where many visitors click, move, or scroll on one URL. **Session recordings** replay a single visit. Neither replaces pageview or channel reporting. [Hotjar](/tools/hotjar/) and [Matomo](/tools/matomo/) list heatmaps in our directory. [PostHog](/tools/posthog/) documents heatmaps in vendor docs but our directory flag is still stale. [Fathom](/tools/fathom/) and [DataFast](/tools/datafast/) stay in the traffic and revenue lane.",
   "keyTakeaways": [
-    "A website heatmap answers layout questions on a known URL. It does not tell you which channel sent the visit.",
-    "Hotjar is the AnalyticsVS behavior tool built around heatmaps, session replays, and surveys.",
-    "Matomo Cloud includes heatmap and session recording features; On-Premise treats them as a paid plugin/bundle.",
-    "Fathom, Plausible, DataFast, and Umami do not list heatmaps — keep them for traffic (and DataFast for Stripe revenue).",
-    "Session replay (Hotjar, Matomo, PostHog) is a different artifact: one visitor, not an aggregate overlay."
+    "Click maps, move maps, and scroll maps answer layout questions on a page you already know matters. They do not tell you which ad or email sent the visitor.",
+    "Session replay is a different artifact: one visitor’s path in order, not an aggregate overlay on the page.",
+    "Matomo Cloud includes heatmaps and session recording; On-Premise bundles them from the Team tier upward.",
+    "PostHog heatmap ingest is free, but the free Cloud plan only captures heatmaps on up to three pages.",
+    "Umami Cloud heatmaps and session replays require Business or Enterprise on the vendor docs; self-hosted Umami can include heatmaps and replays on recent versions."
   ],
   "heroCta": {
     "toolId": "hotjar",
@@ -34,7 +34,7 @@
     },
     {
       "question": "Which AnalyticsVS tools include heatmaps?",
-      "answer": "Our feature matrix marks heatmaps on Hotjar and Matomo. PostHog is marked for session recordings, not heatmaps. Fathom, DataFast, Plausible, Umami, Ahrefs, and GA4 are not heatmap tools in the directory."
+      "answer": "Our feature matrix marks heatmaps on Hotjar and Matomo. PostHog is marked for session recordings; vendor docs also describe heatmaps, but our directory `heatmaps` flag is still false from an older snapshot. Fathom, DataFast, Plausible, Umami, Ahrefs, and GA4 are not heatmap tools in the directory."
     },
     {
       "question": "Are website heatmaps cookieless?",
@@ -42,7 +42,7 @@
     },
     {
       "question": "Hotjar vs PostHog for heatmaps?",
-      "answer": "Choose Hotjar when the job is marketing or UX diagnosis on specific URLs (heatmaps, recordings, surveys). Choose PostHog when the job is product-event replay tied to funnels and flags. Details: PostHog vs Hotjar."
+      "answer": "Choose Hotjar when the job is marketing or UX diagnosis on specific URLs (heatmaps, recordings, surveys). Choose PostHog when the job is product-event replay and vendor-documented heatmaps tied to funnels and flags. Details: PostHog vs Hotjar."
     }
   ],
   "relatedComparisons": [
@@ -122,38 +122,45 @@
   "sections": [
     {
       "id": "what-is-a-website-heatmap",
-      "title": "What a website heatmap actually shows",
-      "content": "A **website heatmap** is an aggregate picture of a URL. Click maps show where pointers hit. Move maps show hover paths. Scroll maps show how far people reach before they leave.\n\nThat is a layout question: did the pricing table sit below the fold, did the CTA fight the nav, did people rage-click a non-button.\n\nIt is not an acquisition question. Heatmaps will not tell you that Google Ads outspent organic, or that a blog post sent the visit. For that you still need [web analytics](/learn/web-vs-product-analytics/) — [Fathom](/tools/fathom/), [Plausible](/tools/plausible/), [DataFast](/tools/datafast/), or [GA4](/tools/google-analytics-4/)."
-    },
-    {
-      "id": "heatmaps-vs-recordings-vs-analytics",
-      "title": "Heatmaps vs session recordings vs web analytics",
-      "content": "| Job | Artifact | Directory examples |\n|---|---|---|\n| Where do people click or scroll on this URL? | Website heatmap (aggregate) | Hotjar, Matomo |\n| What did one visitor do, in order? | Session recording / session replay | Hotjar, Matomo, PostHog |\n| How many visits, from which channel? | Web analytics | Fathom, Plausible, GA4, DataFast |\n| Which channel produced paid customers? | Revenue attribution | DataFast |\n\nUse a heatmap when you already know the page is important. Use a recording when the heatmap is noisy and you need the story of one session. Use Fathom or GA4 every week regardless.\n\n### Do not swap one for the other\n[Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/) exists because the tools answer different questions. Hotjar does not replace channel reports. GA4 does not give you a click map."
-    },
-    {
-      "id": "which-tools-include-heatmaps",
-      "title": "Which AnalyticsVS tools include heatmaps",
-      "content": "The directory `heatmaps` flag is **true** for [Hotjar](/tools/hotjar/) and [Matomo](/tools/matomo/). It is **false** for Fathom, DataFast, Plausible, Umami, Ahrefs, GA4, and PostHog. The `session_recordings` flag is **true** for Hotjar, Matomo, and PostHog.\n\n### Hotjar\nHotjar is the behavior-analytics product in the directory: click, move, and scroll heatmaps, session recordings, and on-site surveys. Our [Hotjar review](/tools/hotjar/) positions it as a complement to traffic analytics, not a replacement.\n\nHotjar's public [pricing page](https://www.hotjar.com/pricing/) (checked 6 November 2026) lists an Experience Analytics **Free** plan that includes heatmaps and session replays, and a **Growth** plan from **$39/month** on annual billing (**$49/month** billed monthly). Session capture rates and data-retention windows vary by plan — read the vendor table before you budget. Our [Hotjar profile](/tools/hotjar/) still snapshots older Plus/Business bands; when they disagree, trust the vendor page and update the profile.\n\nAffiliate visit links use the Contentsquare partner URL already configured in `src/content/tools/hotjar.json`.\n\n### Matomo\n[Matomo](/tools/matomo/) is web analytics first. Heatmaps and session recording ship with **Matomo Cloud**. On **On-Premise**, they sit in paid plugins or bundles — Matomo's [pricing page](https://matomo.org/pricing/) (checked 6 November 2026) includes Heatmaps & Session Recording from the **Team** bundle (**from €230/month**). Cloud also lists Heatmap & Session Recording as a hosted feature.\n\nChoose Matomo when you already want GA-like reports plus an overlay, and you accept Cloud cost or On-Premise ops. See [Google Analytics vs Matomo](/compare/google-analytics-vs-matomo/).\n\n### PostHog (replay, not a heatmap flag)\n[PostHog](/tools/posthog/) is marked for **session recordings**, product analytics, flags, and experiments — not heatmaps — in our feature matrix. PostHog's own [session replay docs](https://posthog.com/session-replay) (checked 6 November 2026) describe recordings tied to events, rage clicks, and funnels. Their marketing also lists a separate Heatmaps app; we have **not** flipped `features.heatmaps` to true, so this article does not recommend PostHog as a heatmap tool.\n\nFor the job split, read [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\n### Tools that skip heatmaps on purpose\n[Fathom](/tools/fathom/), [Plausible](/tools/plausible/), [Umami](/tools/umami/), and [DataFast](/tools/datafast/) are cookieless or privacy-first **traffic** (and DataFast **revenue**) tools. None list heatmaps or session recordings. That is a feature if you want a light [cookieless analytics](/learn/cookieless-analytics/) stack. Add Hotjar or Matomo only on the URLs where a recording would change a design."
-    },
-    {
-      "id": "when-to-add-a-heatmap",
-      "title": "When a heatmap is the right next step",
-      "content": "Add a heatmap tool when all of these are true:\n\n1. A page already gets meaningful traffic (your web analytics tool said so).\n2. A conversion on that page is stuck, and you cannot see why from events alone.\n3. Someone on the team will **watch** recordings or heatmaps on a schedule — not install and forget.\n\nSkip it when you are still guessing which URL matters, when the site is mostly an API, or when policy forbids recording DOM content.\n\nSaaS startups often need product events more than click maps. Start with [how to choose analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/), then add Hotjar for a few marketing URLs if UX owns those pages."
-    },
-    {
-      "id": "privacy-and-performance",
-      "title": "Privacy, consent, and script weight",
-      "content": "Recordings capture DOM content and interactions. Treat them as personal-data processing. Configure field suppression, exclude admin URLs, and honor consent where required. Our Hotjar review is explicit: recording tools face stricter scrutiny than cookie-light pageview tags.\n\nMixing Fathom (cookieless traffic) with Hotjar (behavior) is a common stack. It is two privacy reviews, not one. See [cookieless analytics](/learn/cookieless-analytics/) before you assume the Fathom install makes the heatmap script “fine.”\n\nScript cost: we have a **recorded** [PostHog script benchmark](/learn/analytics-script-performance/). Hotjar’s script weight is **not** recorded on AnalyticsVS yet — do not quote a number. Measure Core Web Vitals after install."
+      "title": "What heatmaps show",
+      "inToc": true,
+      "content": "A **website heatmap** is an aggregate picture of one URL. **Click maps** show where pointers hit. **Move maps** show hover paths. **Scroll maps** show how far people reach before they leave.\n\nThat is a layout question: did the pricing table sit below the fold, did the CTA fight the nav, did people rage-click a non-button.\n\nIt is not an acquisition question. Heatmaps will not tell you that Google Ads outspent organic or that a blog post sent the visit. For channels and volume you still need [web analytics](/learn/web-vs-product-analytics/): [Fathom](/tools/fathom/), [Plausible](/tools/plausible/), [DataFast](/tools/datafast/), or [GA4](/tools/google-analytics-4/)."
     },
     {
       "id": "how-to-choose",
-      "title": "How to choose among heatmap and replay tools",
-      "content": "1. **Marketing page UX** — start with [Hotjar](https://invite.contentsquare.com/analyticsvs). Keep [Fathom](https://usefathom.com/ref/U4V5UE) or GA4 for traffic.\n2. **Already on Matomo** — turn on Cloud heatmaps, or budget the On-Premise Team bundle, instead of adding a second overlay vendor.\n3. **Product funnels and flags** — [PostHog](/tools/posthog/) replay. Do not expect our directory to treat it as a heatmap replacement.\n4. **Stripe revenue, no overlay** — [DataFast](https://datafa.st/?via=analyticsvs) does not include heatmaps; pair it with Hotjar only if a checkout URL needs a click map.\n\nRun expected volume through the [pricing calculator](/calculators/pricing/). For a wider heatmap and session-recording roundup — Clarity, Mouseflow, Lucky Orange, FullStory, Crazy Egg, Contentsquare, and when to stay on Hotjar — see [Hotjar alternatives](/learn/hotjar-alternatives/).\n\n### Put the next step on the calendar\nA heatmap tool earns its fee when someone reviews the top five URLs every week. If that ritual will not happen, stay on Fathom or GA4 and fix copy with qualitative support tickets instead."
+      "title": "How to choose",
+      "content": "If the job is marketing or landing-page UX on a few URLs, start with [Hotjar](https://invite.contentsquare.com/analyticsvs) and keep [Fathom](https://usefathom.com/ref/U4V5UE) or GA4 for traffic.\n\nIf you already run [Matomo](/tools/matomo/), turn on Cloud heatmaps or budget the On-Premise Team bundle instead of adding a second overlay vendor.\n\nIf replay must follow product events, flags, and experiments, use [PostHog](/tools/posthog/) and read [PostHog vs Hotjar](/compare/posthog-vs-hotjar/). Do not expect our directory heatmap flag to match vendor docs yet.\n\nIf you only need **$0** heatmaps and recordings and will review them weekly, [Microsoft Clarity](https://clarity.microsoft.com/) is on the [Hotjar alternatives](/learn/hotjar-alternatives/) list.\n\nIf Stripe revenue matters more than click maps, use [DataFast](https://datafa.st/?via=analyticsvs) and add Hotjar or Clarity only on checkout URLs that need a heatmap or recording overlay.\n\nRun expected volume through the [pricing calculator](/calculators/pricing/). A heatmap tool only pays off when someone reviews the top URLs on a schedule.",
+      "inToc": true
+    },
+    {
+      "id": "heatmaps-vs-recordings-vs-analytics",
+      "title": "Heatmaps vs replay vs traffic",
+      "content": "| Job | Artifact | Directory examples |\n|---|---|---|\n| Where do people click or scroll on this URL? | Website heatmap (aggregate) | Hotjar, Matomo |\n| What did one visitor do, in order? | Session recording / session replay | Hotjar, Matomo, PostHog |\n| How many visits, from which channel? | Web analytics | Fathom, Plausible, GA4, DataFast |\n| Which channel produced paid customers? | Revenue attribution | DataFast |\n\nUse a heatmap when you already know the page is important. Use a recording when the heatmap is noisy and you need one visitor’s story. Use Fathom or GA4 every week regardless.\n\n[Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/) exists because the tools answer different questions. Hotjar does not replace channel reports. GA4 does not give you a click map.",
+      "inToc": true
+    },
+    {
+      "id": "which-tools-include-heatmaps",
+      "title": "Tools with heatmaps",
+      "content": "The directory `heatmaps` flag is **true** for [Hotjar](/tools/hotjar/) and [Matomo](/tools/matomo/). It is **false** for Fathom, DataFast, Plausible, Umami, Ahrefs, GA4, and PostHog in our JSON, though PostHog’s vendor docs describe heatmaps. The `session_recordings` flag is **true** for Hotjar, Matomo, and PostHog.\n\n### Hotjar\n\nHotjar is best for marketing teams that want click, move, and scroll heatmaps plus session recordings and on-site surveys in one product.\n\n**Price:** Experience Analytics **Free** is **$0**; **Growth** starts at **$39/month** billed annually (**$49/month** monthly) for **7,000 sessions** (last verified Experience Analytics table; hotjar.com/pricing returned **403** on **30 November 2026**).\n\nThe main limitation is that Hotjar is not traffic analytics. Pair it with Fathom or DataFast. Full SKUs: [Hotjar pricing](/learn/hotjar-pricing/). Our [Hotjar profile](/tools/hotjar/) still snapshots older Plus and Business bands.\n\n### Matomo\n\nMatomo is best if you want GA-like reports plus heatmaps in one suite.\n\n[Matomo pricing](https://matomo.org/pricing/) JSON-LD (checked **30 November 2026**) lists Cloud at **€22/month excl. tax** (USD **$26**) for **50,000 hits**; **100k** is **€38 / $42**; **300k** is **€75 / $85**: On-Premise **Team** is **from €230/month** and includes Heatmaps and Session Recording.\n\nThe main limitation is cost and ops on On-Premise. See [Google Analytics vs Matomo](/compare/google-analytics-vs-matomo/).\n\n### PostHog\n\nPostHog is best when heatmaps and replay should sit next to product events and flags, not when you need on-page surveys.\n\n[PostHog heatmap docs](https://posthog.com/docs/toolbar/heatmaps) (checked **30 November 2026**) describe heatmaps, scrollmaps, and clickmaps. Heatmap ingest is **free**: On the **free** plan, capture applies to **up to 3 pages**; toolbar viewing needs **pay-as-you-go**.\n\nThe main limitation is our directory still marks `features.heatmaps: false`. Follow vendor docs and treat the JSON flag as stale. Read [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\n### Traffic tools without heatmaps\n\n[Fathom](/tools/fathom/), [Plausible](/tools/plausible/), [Umami](/tools/umami/), and [DataFast](/tools/datafast/) focus on traffic or revenue. None list heatmaps in our directory. [Umami docs](https://umami.is/docs) note Cloud heatmaps and session replays on **Business and Enterprise**; self-hosted Umami **v3.2+** can include heatmaps and **v3.1+** session replays. Umami Pro and Business monthly dollar amounts did not appear in static HTML on **30 November 2026** (directory snapshot: Pro **$20**, Business **$200**).\n\nAdd a behavior tool only on URLs where a heatmap or recording overlay would change a design.",
+      "inToc": true
+    },
+    {
+      "id": "when-to-add-a-heatmap",
+      "title": "When to add one",
+      "content": "Add a heatmap tool when all of these are true.\n\nA page already gets meaningful traffic according to your web analytics tool.\n\nA conversion on that page is stuck, and you cannot see why from events alone.\n\nSomeone on the team will **watch** recordings or heatmaps on a schedule, not install and forget.\n\nSkip it when you are still guessing which URL matters, when the site is mostly an API, or when policy forbids recording page content.\n\nSaaS startups often need product events more than click maps. Start with [how to choose analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/), then add Hotjar for a few marketing URLs if UX owns those pages.",
+      "inToc": true
+    },
+    {
+      "id": "privacy-and-performance",
+      "title": "Privacy and performance",
+      "content": "Recordings capture page content and interactions. Treat them as personal-data processing. Configure field suppression, exclude admin URLs, and honor consent where required. Our Hotjar review is explicit: recording tools face stricter scrutiny than cookie-light pageview tags.\n\nMixing Fathom (cookieless traffic) with Hotjar (behavior) is a common stack. It is two privacy reviews, not one. See [cookieless analytics](/learn/cookieless-analytics/) before you assume the Fathom install makes the heatmap script compliant.\n\nScript cost: we have a **recorded** [PostHog script benchmark](/learn/analytics-script-performance/). Hotjar’s script weight is **not** recorded on AnalyticsVS yet. Measure Core Web Vitals after install.",
+      "inToc": false
     },
     {
       "id": "sources-checked",
-      "title": "Sources checked for this article",
-      "content": "Feature flags come from AnalyticsVS tool JSON (`heatmaps`, `session_recordings`). Prices and product packaging below were checked on **6 November 2026**:\n\n- [Hotjar / Contentsquare pricing](https://www.hotjar.com/pricing/)\n- [Matomo Cloud and On-Premise pricing](https://matomo.org/pricing/)\n- [PostHog session replay](https://posthog.com/session-replay)\n- [Fathom pricing](https://usefathom.com/pricing) (traffic tool; no heatmap claim)\n- Directory profiles: [Hotjar](/tools/hotjar/), [Matomo](/tools/matomo/), [PostHog](/tools/posthog/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)\n- Comparisons: [PostHog vs Hotjar](/compare/posthog-vs-hotjar/), [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/)\n\nWhere the directory snapshot (Aug–Oct 2026) disagrees with a vendor page checked today, this article follows the vendor page and says so. We do not invent tools that are not in the directory."
+      "title": "Sources checked",
+      "content": "Feature flags come from AnalyticsVS tool JSON (`heatmaps`, `session_recordings`). Product packaging checked **30 November 2026** where noted:\n\n- [Hotjar pricing](https://www.hotjar.com/pricing/). **403** on direct fetch; prices from last verified Experience Analytics table\n- [Matomo pricing](https://matomo.org/pricing/). Cloud JSON-LD and On-Premise Team bundle\n- [PostHog heatmaps docs](https://posthog.com/docs/toolbar/heatmaps)\n- [Umami pricing](https://umami.is/pricing) and docs (Cloud Business and Enterprise for heatmaps and replays)\n- [Fathom pricing](https://usefathom.com/pricing) (traffic only; no heatmap claim)\n- Directory: [Hotjar](/tools/hotjar/), [Matomo](/tools/matomo/), [PostHog](/tools/posthog/), [Fathom](/tools/fathom/), [DataFast](/tools/datafast/)\n- Comparisons: [PostHog vs Hotjar](/compare/posthog-vs-hotjar/), [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/)\n\nWhere the directory snapshot disagrees with a vendor page checked today, this article follows the vendor page and says so.",
+      "inToc": false
     }
   ]
 }

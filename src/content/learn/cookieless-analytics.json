@@ -3,20 +3,27 @@
   "slug": "cookieless-analytics",
   "description": "Cookieless analytics explained: how cookieless web analytics tracks visits without cookies, consent and accuracy trade-offs, plus Fathom and DataFast.",
   "seoTitle": "Cookieless Analytics: How Cookieless Web Analytics Works (2026)",
-  "answerUnderTitle": "Cookieless analytics measures traffic without a long-lived analytics cookie. Cookieless web analytics is the same idea on marketing sites: pages, referrers, and simple goals with weaker returning-visitor identity. Fathom is built this way; DataFast can run in cookieless mode.",
+  "answerUnderTitle": "Cookieless web analytics counts visits without a long-lived analytics cookie. Here is which tools work that way, what accuracy you give up, and why cookieless is not the same as skipping privacy law work.",
   "publishedOn": "2026-10-15",
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/cookieless-analytics.jpg",
-  "quickAnswer": "**Cookieless analytics** (also called cookieless web analytics) measures traffic without storing a long-lived analytics cookie on the visitor’s device. That often reduces consent-banner friction in the EU, but it can change how returning visitors and sessions are counted. Fathom, DataFast (cookieless mode), Plausible, Umami, and Ahrefs Web Analytics sit in this lane; GA4 and PostHog typically rely on cookies or similar storage for full identity.",
+  "quickAnswer": "**Cookieless analytics** measures traffic without storing a long-lived first-party analytics cookie on the visitor's device. That often softens consent-banner friction for simple traffic stats, but returning-visitor and cross-device counts are usually weaker than cookie-based Google Analytics 4. On AnalyticsVS, **Fathom**, **Plausible**, **Umami**, and **Ahrefs Web Analytics** sit in the cookieless-by-default lane; **DataFast** offers an optional cookieless script with weaker multi-day identity. **GA4** and **PostHog** typically need cookies or similar storage for full identity stitching.",
+  "keyTakeaways": [
+    "Cookieless analytics and cookieless web analytics mean you avoid a long-lived analytics cookie. They do not mean you can skip GDPR, ePrivacy, a privacy policy, or counsel review.",
+    "Fathom, Plausible, Umami, and Ahrefs Web Analytics are cookieless-by-default on our directory. DataFast's default script uses cookies; its cookieless option rotates identifiers about every 24 hours per the vendor FAQ checked 30 November 2026.",
+    "Hosted Fathom starts at $15/month for 100,000 pageviews with a 7-day trial and no free plan. Events count toward pageviews on Fathom.",
+    "PostHog Cloud includes 1 million analytics events and 5,000 session recordings per month free. That is a different job than lightweight marketing traffic.",
+    "If your weekly KPI is unique users across devices, cookieless-only tools are usually too shallow. If the KPI is which pages and channels brought traffic, cookieless web analytics is often enough."
+  ],
   "faq": [
     {
       "question": "What is cookieless analytics?",
-      "answer": "Cookieless analytics measures site usage without placing a long-lived first-party analytics cookie on the visitor’s browser. Vendors still collect pageviews and referrers, but they avoid (or weaken) persistent identifiers used to stitch visits over days and devices."
+      "answer": "Cookieless analytics measures site usage without placing a long-lived first-party analytics cookie on the visitor's browser. Vendors still collect pageviews and referrers, but they avoid or weaken persistent identifiers used to stitch visits over days and devices."
     },
     {
       "question": "What is cookieless web analytics?",
-      "answer": "Cookieless web analytics is the same idea applied to marketing sites and blogs: traffic, referrers, campaigns, and simple goals without a classic analytics cookie. It is a good fit for privacy-first web reporting; it is usually the wrong primary tool for ads attribution or in-app product funnels."
+      "answer": "Cookieless web analytics applies the same idea to marketing sites and blogs: traffic, referrers, campaigns, and simple goals without a classic analytics cookie. It fits privacy-first web reporting. It is usually the wrong primary tool for ads attribution or in-app product funnels."
     }
   ],
   "relatedComparisons": [
@@ -37,16 +44,10 @@
     "best-privacy-first-analytics-tools",
     "ga4-alternatives-gdpr"
   ],
-  "keyTakeaways": [
-    "Cookieless analytics and cookieless web analytics mean skipping a long-lived analytics cookie — not skipping GDPR, a privacy policy, or legal review.",
-    "You usually get lighter consent UX and simpler scripts, with softer returning-visitor and cross-device counts than cookie-based GA4.",
-    "Fathom, Plausible, Umami, and Ahrefs Web Analytics sit in this lane; DataFast offers an optional cookieless mode.",
-    "If the weekly KPI is unique users across devices, cookieless-only tools are usually too shallow."
-  ],
   "heroCta": {
     "toolId": "fathom",
     "headline": "Start with cookieless web analytics",
-    "note": "Fathom is a hosted, cookieless web analytics tool on our directory. Referred customers get $10 off their first invoice. Need Stripe revenue on top of cookieless traffic stats? Look at DataFast next.",
+    "note": "Fathom is hosted, cookieless web analytics on our directory. Referred customers get $10 off their first invoice. Need Stripe revenue on top of cookieless traffic? Compare DataFast next.",
     "label": "Try Fathom"
   },
   "toolShortlistHeading": "Best cookieless analytics tools",
@@ -91,11 +92,11 @@
   "toolShortlist": [
     {
       "toolId": "fathom",
-      "bestFor": "Teams that want polished hosted privacy analytics with simple dashboards — referred customers get $10 off their first invoice."
+      "bestFor": "Teams that want polished hosted privacy analytics with simple dashboards. Referred customers get $10 off their first invoice."
     },
     {
       "toolId": "datafast",
-      "bestFor": "Indie SaaS that needs cookieless traffic analytics plus optional Stripe / payment revenue attribution."
+      "bestFor": "Indie SaaS that needs traffic analytics plus optional Stripe revenue attribution, with a cookieless script option when you accept weaker returning-visitor accuracy."
     },
     {
       "toolId": "plausible",
@@ -112,29 +113,76 @@
   ],
   "sections": [
     {
-      "id": "definition",
-      "title": "Cookieless is a method, not a magic shield",
-      "content": "Cookieless web analytics usually means the vendor avoids **first-party analytics cookies** used to stitch visits over time. Measurement may instead use short-lived identifiers, aggregate modes, or other designs that intentionally weaken cross-day identity.\n\nIt does **not** automatically mean GDPR-free, zero privacy risk, or identical numbers to cookie-based GA4. It means a different data model with different strengths — and you still need a privacy policy and legal review for your jurisdiction."
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "content": "Match the job before you pick a vendor.\n\nIf you need hosted cookieless dashboards with minimal setup, use [Fathom](https://usefathom.com/ref/U4V5UE) or [Plausible Cloud](https://plausible.io/). Compare them on [Plausible vs Fathom](/compare/plausible-vs-fathom/).\n\nIf you need open-source code you can self-host, use [Umami](/tools/umami/) or [Plausible Community Edition](/tools/plausible/). Read [self-hosted web analytics](/learn/self-hosted-web-analytics/) for ops cost.\n\nIf you are already on Ahrefs and only need traffic on verified domains, use [Ahrefs Web Analytics](/tools/ahrefs/). The free tier includes up to 1 million events per project per month; paid dollar amounts were not confirmed on the vendor page on **30 November 2026**.\n\nIf you need payment-linked revenue attribution and may accept weaker multi-day identity, use [DataFast](https://datafa.st/?via=analyticsvs) with its cookieless script option. Default DataFast mode uses cookies.\n\nIf you need ads attribution, product funnels, or warehouse-grade identity, cookieless-only tools are usually too shallow. Pair a light web tag with [PostHog](/tools/posthog/) or accept [GA4](/tools/google-analytics-4/) compliance work. GA4 is **$0** for standard use.\n\nIf script weight matters, start with tools that have [recorded AnalyticsVS benchmarks](/learn/analytics-script-performance/). Then read the [privacy-first tools guide](/learn/best-privacy-first-analytics-tools/).",
+      "inToc": true
+    },
+    {
+      "id": "what-cookieless-means",
+      "title": "What cookieless means",
+      "content": "Cookieless web analytics usually means the vendor avoids **first-party analytics cookies** used to stitch visits over time. Measurement may use short-lived identifiers, hashed fingerprints, or other designs that weaken cross-day identity on purpose.\n\nIt does **not** automatically remove GDPR, ePrivacy, or privacy-policy obligations. Many EU teams still run consent review for any tracker that processes personal data. Fathom states its hosted product often needs no cookie banner for its own tag; confirm with counsel for your site stack.\n\nCookieless is a **data model choice**, not a magic shield. You still need legal review, retention rules, and honest dashboards about returning visitors.",
+      "inToc": true
     },
     {
       "id": "cookieless-vs-cookie-based",
-      "title": "Cookieless vs cookie-based analytics",
-      "content": "| Topic | Cookieless web analytics | Cookie-based analytics (typical GA4 / product tools) |\n|---|---|---|\n| Storage | No long-lived analytics cookie (by design or mode) | First-party cookies or similar storage for identity |\n| Consent UX | Often lighter banners for simple traffic stats (confirm with counsel) | Usually needs consent in GDPR regions |\n| Returning visitors | Softer / less precise | Stronger cross-day stitching |\n| Cross-device | Weak or unavailable | Better when users are identified |\n| Best job | Marketing traffic trends, privacy-first sites | Ads attribution, product funnels, warehouse identity |\n| Examples on AnalyticsVS | Fathom, Plausible, Umami, Ahrefs Web Analytics, DataFast cookieless mode | GA4, PostHog, DataFast default mode |\n\nIf your weekly KPI is \"unique users who completed onboarding across devices,\" cookieless-only tools are usually too shallow. If your weekly KPI is \"which pages and channels brought traffic,\" cookieless web analytics is often enough."
-    },
-    {
-      "id": "why-teams-want-it",
-      "title": "Why teams want cookieless web analytics",
-      "content": "Common reasons:\n\n- **Fewer consent banners** for simple pageview analytics in many EU setups (still get legal advice for your case)\n- **Simpler scripts** and lighter performance cost — see our [script performance matrix](/learn/analytics-script-performance/)\n- **Less ad-ecosystem coupling** than GA4\n\nIf you need ads attribution, user-level product funnels, or warehouse export, cookieless-only tools may be too shallow — pair them with a product tool or accept GA4’s compliance work. For GDPR-focused switching paths, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/)."
+      "title": "Cookieless vs cookie-based",
+      "content": "| Topic | Cookieless web analytics | Cookie-based analytics (typical GA4 / product tools) |\n|---|---|---|\n| Storage | No long-lived analytics cookie by design or mode | First-party cookies or similar storage for identity |\n| Consent UX | Often lighter banners for simple traffic stats (confirm with counsel) | Usually needs consent in GDPR regions for full tracking |\n| Returning visitors | Softer and less precise | Stronger cross-day stitching |\n| Cross-device | Weak or unavailable | Better when users log in or are identified |\n| Best job | Marketing traffic trends, privacy-first sites | Ads attribution, product funnels, warehouse identity |\n| Examples on AnalyticsVS | Fathom, Plausible, Umami, Ahrefs Web Analytics, DataFast cookieless mode | GA4, PostHog, DataFast default mode |\n\nIf your weekly KPI is unique users who completed onboarding across devices, cookieless-only tools are usually too shallow. If your weekly KPI is which pages and channels brought traffic, cookieless web analytics is often enough.",
+      "inToc": true
     },
     {
       "id": "accuracy-tradeoffs",
-      "title": "Accuracy trade-offs to expect",
-      "content": "When identity is weaker, expect:\n\n- Softer **returning visitor** counts\n- Different **session** definitions vs GA4\n- Harder **cross-device** journeys\n\nThat is often fine for marketing traffic trends. It is a problem if your KPI is \"unique users who completed onboarding across devices.\"\n\nDataFast’s optional cookieless mode is a useful case study: compare the [cookieless script benchmark](/benchmarks/datafast-cookieless-script-2026-09/) with the [default script](/benchmarks/datafast-script-2026-09/) before you choose a mode."
+      "title": "Accuracy trade-offs",
+      "content": "When identity is weaker, expect softer **returning visitor** counts, different **session** definitions versus GA4, and harder **cross-device** journeys.\n\nThat is often fine for marketing traffic trends. It is a problem when finance or growth teams need stable user counts across weeks.\n\n**DataFast cookieless mode** is a useful case study. The vendor FAQ checked **30 November 2026** says cookieless identifiers rotate about **every 24 hours**, which weakens returning-visitor accuracy compared with the default cookie script. Compare the [cookieless script benchmark](/benchmarks/datafast-cookieless-script-2026-09/) with the [default script](/benchmarks/datafast-script-2026-09/) before you pick a mode.\n\nFor GDPR-focused switching paths, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/). For script cost, see [analytics script performance](/learn/analytics-script-performance/).",
+      "inToc": true
     },
     {
-      "id": "how-to-choose",
-      "title": "How to choose among cookieless tools",
-      "content": "1. **Hosted vs self-hosted** — Fathom and Plausible Cloud minimize ops; Umami and Matomo shine when you want the database on your servers (Matomo is not always cookieless by default — configure carefully).\n2. **Traffic vs revenue** — Plausible/Fathom/Umami/Ahrefs answer traffic questions; DataFast adds payment-linked revenue attribution. Primer: [Stripe attribution](/learn/stripe-revenue-attribution/).\n3. **Script weight** — Prefer tools with **recorded** AnalyticsVS benchmarks when page speed matters.\n4. **Compare pairs, not vibes** — start with [Plausible vs Fathom](/compare/plausible-vs-fathom/), [Plausible vs Matomo](/compare/matomo-vs-plausible/), or [Google Analytics vs Plausible](/compare/google-analytics-vs-plausible/).\n\nThen read the [privacy-first tools guide](/learn/best-privacy-first-analytics-tools/) for the evaluation framework."
+      "id": "price-snapshot",
+      "title": "Price snapshot",
+      "content": "Prices below are from vendor pages checked **30 November 2026**: Confirm checkout for tax and volume before you buy.\n\n| Tool | Cookieless by default? | Starting price |\n|---|---|---|\n| [Fathom](/tools/fathom/) | Yes | **$15/month** at **100k** pageviews; **7-day trial**; no free plan; events count as pageviews |\n| [Plausible](/tools/plausible/) | Yes | Cloud **Starter $9/month** at **10k** pageviews; **Growth $14**; **Business $19** at same 10k tier |\n| [Umami](/tools/umami/) | Yes | Cloud **Hobby $0** / **100k** events; self-hosted free |\n| [Ahrefs](/tools/ahrefs/) Web Analytics | Yes | Free up to **1M events/project/month**; paid dollars unconfirmed today |\n| [DataFast](/tools/datafast/) | Optional cookieless script | Directory snapshot: **Starter $9/month** at **10k** events (homepage widget not in static HTML) |\n| [GA4](/tools/google-analytics-4/) | No (cookies for identity) | **$0** standard |\n| [PostHog](/tools/posthog/) | No for full identity | **1M events** + **5k recordings**/month free |\n\n[Matomo](/tools/matomo/) Cloud starts at **€22/month excl. tax** (USD **$26**) at **50k hits**: Matomo is not cookieless by default. Configure carefully if cookies are the constraint.",
+      "inToc": true
+    },
+    {
+      "id": "fathom",
+      "title": "Fathom",
+      "content": "Fathom is best if you want hosted, cookieless web analytics with a simple dashboard and many sites on one plan.\n\n[Fathom pricing](https://usefathom.com/pricing) (checked **30 November 2026**) lists **$15/month** up to **100,000** monthly pageviews, then published steps through **10M** pageviews. Every hosted plan includes the **same features** and **at least 50 sites**: Custom events **count toward** the pageview allowance. There is **no free plan** and a **7-day free trial** (card required).\n\nThe main limitation is depth. Fathom is traffic and goals, not product funnels, feature flags, or session replay. Pair it with [Hotjar alternatives](/learn/hotjar-alternatives/) or [PostHog](/tools/posthog/) when behavior inside the app is the question.",
+      "inToc": true
+    },
+    {
+      "id": "plausible",
+      "title": "Plausible",
+      "content": "Plausible is best if you want EU-friendly, cookieless SaaS with published Cloud pageview tiers.\n\nThe [Plausible homepage](https://plausible.io/) widget (checked **30 November 2026**) prices **Starter $9/month**, **Growth $14/month**, and **Business $19/month** at the **10k monthly pageviews** stop. Volume tiers are shared across plans per [subscription-plan docs](https://plausible.io/docs/subscription-plans).\n\nThe main limitation is product analytics depth. Plausible supports custom events and light goals, but not full in-app funnels and retention at PostHog scale. Compare [Google Analytics vs Plausible](/compare/google-analytics-vs-plausible/).",
+      "inToc": false
+    },
+    {
+      "id": "umami",
+      "title": "Umami",
+      "content": "Umami is best if you want MIT-licensed cookieless analytics you can self-host or start free on Cloud.\n\n[Umami Cloud pricing](https://umami.is/pricing) (checked **30 November 2026**) lists **Hobby $0** for **100,000 events** per month, one website, and six-month retention. Self-hosted Umami has no license fee. **Pro $20/month** and **Business $200/month** figures in our directory are a **directory snapshot only**; the vendor pricing HTML we opened did not show those dollar amounts today. Confirm live pricing before you buy.\n\nHeatmaps on Umami Cloud require **Business+** per vendor docs. Self-hosted heatmaps ship from **v3.2+**.\n\nThe main limitation is that email reports and some Cloud packaging stay vendor-hosted only. You still own ops on self-host.",
+      "inToc": false
+    },
+    {
+      "id": "ahrefs",
+      "title": "Ahrefs Web Analytics",
+      "content": "Ahrefs Web Analytics is best if you already pay for Ahrefs SEO and want cookie-free traffic on verified projects.\n\nAhrefs documents a free tier up to **1 million events per project per month** (checked **30 November 2026**). Paid dollar amounts were **not confirmed** on the vendor page today.\n\nThe main limitation is scope. It is a companion to Ahrefs SEO workflows, not a full GA4 replacement for ads or product teams.",
+      "inToc": false
+    },
+    {
+      "id": "datafast",
+      "title": "DataFast",
+      "content": "DataFast is best if indie SaaS needs traffic plus Stripe-linked revenue and you may use cookieless mode with eyes open.\n\n[DataFast](https://datafa.st/?via=analyticsvs) default tracking uses cookies. The optional **cookieless script** trades stronger multi-day identity for lighter storage. Vendor FAQ checked **30 November 2026**: cookieless identifiers rotate about **every 24 hours**, so returning-visitor accuracy is weaker.\n\nThe [homepage pricing widget](https://datafa.st/#pricing) still describes **Starter vs Growth** and event bands. Dollar amounts are not a static HTML table. Our [directory snapshot](/tools/datafast/) lists Starter **$9/month at 10k events**: Confirm the widget before you buy.\n\nThe main limitation is that cookieless mode is not a free pass on privacy law, and revenue attribution still needs payment webhooks configured correctly. Primer: [Stripe revenue attribution](/learn/stripe-revenue-attribution/).",
+      "inToc": true
+    },
+    {
+      "id": "why-teams-want-it",
+      "title": "Why teams want it",
+      "content": "Common reasons teams pick cookieless web analytics:\n\n- **Simpler consent UX** for pageview-only stats in many EU setups, still with legal advice\n- **Lighter scripts** on marketing pages. See our [script performance matrix](/learn/analytics-script-performance/)\n- **Less ad-ecosystem coupling** than GA4 for simple traffic reporting\n\nIf you need ads attribution, user-level product funnels, or warehouse export, accept a heavier tool or run a second product stack.",
+      "inToc": false
+    },
+    {
+      "id": "sources-checked",
+      "title": "Sources checked",
+      "content": "Feature flags for directory tools come from AnalyticsVS JSON. Prices and packaging below were checked on **30 November 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing) ($15/month at 100k pageviews, events count as pageviews, 7-day trial, no free plan)\n- [Plausible homepage](https://plausible.io/) and [subscription plans](https://plausible.io/docs/subscription-plans) (Starter $9 / Growth $14 / Business $19 at 10k pageviews)\n- [Umami pricing](https://umami.is/pricing) (Hobby $0 / 100k events; Pro and Business dollars from directory snapshot only today)\n- [Ahrefs Web Analytics](https://ahrefs.com/) (free up to 1M events/project/month; paid dollars unconfirmed)\n- [DataFast homepage](https://datafa.st/#pricing) and cookieless FAQ (24-hour identifier rotation in cookieless mode)\n- [PostHog pricing](https://posthog.com/pricing) (1M events + 5k recordings/month free)\n- [Matomo pricing](https://matomo.org/pricing/) JSON-LD (€22 / $26 at 50k hits)\n- Directory: [Fathom](/tools/fathom/), [Plausible](/tools/plausible/), [Umami](/tools/umami/), [DataFast](/tools/datafast/), [Ahrefs](/tools/ahrefs/)\n- Related: [self-hosted web analytics](/learn/self-hosted-web-analytics/), [best privacy-first analytics tools](/learn/best-privacy-first-analytics-tools/), [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/)",
+      "inToc": false
     }
   ]
 }

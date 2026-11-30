@@ -2,10 +2,18 @@
   "title": "How to set up events in Plausible and Fathom",
   "slug": "setup-events-plausible-fathom",
   "description": "How custom events / goals work in Plausible and Fathom — when they are enough, how to keep naming simple, and when to graduate to GA4 or PostHog.",
+  "answerUnderTitle": "Add a handful of custom goals on Plausible or Fathom, keep names stable, and know when you have outgrown them for PostHog or GA4.",
   "publishedOn": "2026-10-20",
   "category": "how-to",
   "status": "published",
-  "quickAnswer": "**Plausible** and **Fathom** are pageview-first. Add a handful of **custom events or goals** for key CTAs (signup, contact, download). They will not replace product funnels — and that is intentional for privacy-first marketing sites.",
+  "quickAnswer": "Plausible and Fathom are pageview-first analytics tools. Add a handful of custom events or goals for key CTAs such as signup, contact, and download. They will not replace product funnels across accounts, and that limitation is intentional for privacy-first marketing sites.",
+  "keyTakeaways": [
+    "Plausible Starter is $9/month at 10k pageviews with a 30-day trial and no card (checked 30 November 2026). Billing is primarily pageviews.",
+    "Fathom hosted plans start at $15/month at 100k pageviews. Custom events count toward the monthly pageview allowance on every plan.",
+    "Fathom attributes conversions to session first-touch referrers and UTMs so Stripe checkout pages do not overwrite campaign data when you send valued events.",
+    "Aim for five or fewer named goals on a marketing site. Noisy GA4-style taxonomies do not fit these tools.",
+    "Graduate to PostHog (about 1M events/month free) or GA4 ($0) when retention, nested funnels, or ads-heavy attribution need event depth."
+  ],
   "relatedComparisons": [
     "plausible-vs-fathom",
     "google-analytics-vs-plausible",
@@ -20,26 +28,74 @@
   "relatedGuides": [
     "best-privacy-first-analytics-tools"
   ],
+  "relatedLinks": [
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
+    },
+    {
+      "href": "/learn/switch-google-analytics-to-fathom/",
+      "label": "Migrate Google Analytics to Fathom"
+    },
+    {
+      "href": "/compare/plausible-vs-fathom/",
+      "label": "Plausible vs Fathom"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do Plausible custom events cost extra?",
+      "answer": "Plausible bills primarily on monthly pageviews, not a separate event meter like event-based product analytics. Starter is $9/month at 10k pageviews on the homepage widget checked 30 November 2026. Events are about clarity in reports, not a second invoice line in the same way PostHog charges events."
+    },
+    {
+      "question": "Do Fathom events count against my pageview plan?",
+      "answer": "Yes. Fathom’s pricing FAQ states custom events count toward the monthly pageview allowance. That is why this guide recommends a short goal list, not a copy of every GA4 event name."
+    },
+    {
+      "question": "Can Plausible or Fathom replace PostHog for product funnels?",
+      "answer": "No. When weekly questions need multi-step onboarding, feature adoption, or experiment assignment, use PostHog or GA4. Plausible and Fathom are marketing-site tools for traffic plus a few conversions."
+    }
+  ],
   "sections": [
+    {
+      "id": "how-to-choose",
+      "title": "When Plausible or Fathom is enough",
+      "content": "These tools fit marketing sites where the weekly ritual is traffic plus a few conversions, not account-level product analytics.\n\nChoose [Plausible](/tools/plausible/) when you want cookieless web analytics with codeless goals. [Plausible pricing](https://plausible.io/) (homepage widget, checked **30 November 2026**) shows **Starter $9/month** at **10k** monthly pageviews and a **30-day trial** with no card.\n\nChoose [Fathom](/tools/fathom/) when you want the same lane with a documented **GA4 history importer** on every plan. [Fathom pricing](https://usefathom.com/pricing) starts at **$15/month** for **100,000** pageviews. Custom events **count toward** that allowance.\n\nChoose [DataFast](/tools/datafast/) when Stripe revenue by channel matters more than cookieless pageviews. DataFast documents Plausible import, not GA import.\n\nChoose [PostHog](/tools/posthog/) for in-app funnels (**1M events/month** free on Cloud, checked **30 November 2026**). Choose [GA4](/tools/google-analytics-4/) when Google Ads or BigQuery is non-negotiable (**$0** standard).\n\nCompare: [Plausible vs Fathom](/compare/plausible-vs-fathom/), [PostHog vs Plausible](/compare/posthog-vs-plausible/).",
+      "inToc": true
+    },
     {
       "id": "goals-not-taxonomies",
       "title": "Goals, not giant taxonomies",
-      "content": "These tools shine when you track **a few conversions** on top of traffic reports. Aim for five or fewer named goals on a marketing site.\n\nIf you need nested funnels, account-level retention, or experiment assignment, look at PostHog or GA4 instead."
+      "content": "Plausible and Fathom shine when you track **a few conversions** on top of traffic reports.\n\nAim for five or fewer named goals on a marketing site. If you need nested funnels, account-level retention, or experiment assignment, look at PostHog or GA4 instead.\n\nTreat events as weekly decision support, not a warehouse of every click. A light script and a short goal list beat an unused event taxonomy.",
+      "inToc": true
     },
     {
       "id": "plausible",
       "title": "Plausible custom events",
-      "content": "Plausible supports custom events via a small JS API or attribute-based triggers (depending on your setup). Name events clearly (`Signup`, `Demo Request`) and verify them in the realtime dashboard.\n\nBilling is primarily **pageviews**, so events are about clarity — not a separate meter in the same way event-based products charge."
+      "content": "Plausible is best for privacy-first marketing sites that bill on pageviews and need simple conversion goals.\n\nPlausible supports custom events via a small JS API (`plausible('Event name')`), CSS class triggers, or the Events API depending on your setup. Name events clearly, such as `Signup` or `Demo Request`, and verify them in the realtime dashboard after deploy.\n\n[Ecommerce revenue tracking](https://plausible.io/docs/ecommerce-revenue-tracking) lets you attach `revenue: { currency, amount }` to a goal. Plausible documents that payment-provider webhooks **cannot** be linked to the visit that led to the payment. That is event-value attribution, not a Stripe API pull.\n\nBilling is primarily **pageviews**, so events are about report clarity, not a separate meter like PostHog’s event pricing.",
+      "inToc": true
     },
     {
       "id": "fathom",
-      "title": "Fathom events / goals",
-      "content": "Fathom’s model likewise centers on simple site analytics plus goals for conversions. Keep the same discipline: stable names, one purpose per goal, test after deploy.\n\nCompare pricing and UX with [Plausible vs Fathom](/compare/plausible-vs-fathom/)."
+      "title": "Fathom events",
+      "content": "Fathom is best for cookieless traffic plus goals when you may also send purchase values in cents.\n\nFathom’s model centers on simple site analytics plus goals for conversions. Use `fathom.trackEvent('newsletter signup')` after the embed loads. For revenue, send `_value` in **cents**: `fathom.trackEvent('Purchase', { _value: 1999 })`.\n\nYou do not pre-create events in the dashboard. Names cannot be renamed after collection starts, so pick stable labels before launch.\n\n[Fathom measurement docs](https://usefathom.com/docs/start/measurement) use session-level first-touch for referrers and UTMs. Event completions inherit the **first** campaign seen in the session so Stripe checkout pages do not overwrite ad data.\n\nCustom events **count toward** the monthly pageview allowance ([Fathom pricing FAQ](https://usefathom.com/pricing), checked **30 November 2026**). Compare UX and price with [Plausible vs Fathom](/compare/plausible-vs-fathom/).",
+      "inToc": true
     },
     {
       "id": "when-to-graduate",
       "title": "When to graduate",
-      "content": "Graduate when weekly questions outgrow \"traffic + one CTA\": multi-step onboarding, feature adoption, or ads-heavy attribution. Until then, a light script and a short goal list beat an unused event warehouse.\n\nScript weight context: both sit in our light [performance matrix](/learn/analytics-script-performance/)."
+      "content": "Graduate when weekly questions outgrow traffic plus one CTA.\n\nSignals include multi-step onboarding funnels, feature adoption curves, ads-heavy attribution you cannot rebuild in Google Ads without GA4, or Stripe revenue joins that need processor metadata (see [DataFast](/tools/datafast/) and [Stripe revenue attribution](/learn/stripe-revenue-attribution/)).\n\nUntil then, a light script and a short goal list beat an unused event warehouse.\n\nBoth tools sit in our light [performance matrix](/learn/analytics-script-performance/). Leaving GA4 for Fathom with history import: [migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/).",
+      "inToc": true
+    },
+    {
+      "id": "sources-checked",
+      "title": "Sources checked",
+      "content": "Event setup follows vendor docs checked **30 November 2026**:\n\n- [Plausible homepage pricing widget](https://plausible.io/). Starter **$9/month** at **10k** pageviews; **30-day trial**, no card\n- [Plausible ecommerce revenue tracking](https://plausible.io/docs/ecommerce-revenue-tracking)\n- [Fathom pricing](https://usefathom.com/pricing). from **$15/month** at **100k** pageviews; events count toward allowance\n- [Fathom events overview](https://usefathom.com/docs/events/overview)\n- [Fathom ecommerce conversions](https://usefathom.com/docs/events/ecommerce-conversions)\n- Directory: [Plausible](/tools/plausible/), [Fathom](/tools/fathom/)",
+      "inToc": false
     }
   ],
   "featuredImage": "/learn/setup-events-plausible-fathom.jpg"

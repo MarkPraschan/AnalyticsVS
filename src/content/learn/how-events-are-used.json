@@ -2,10 +2,19 @@
   "title": "How analytics events are used in practice",
   "slug": "how-events-are-used",
   "description": "Practical uses for analytics events — funnels, retention, revenue, debugging — and which tool categories support each job.",
+  "answerUnderTitle": "Once events exist, teams use them for funnels, retention, revenue, and debugging. Here is which jobs need a product-analytics tool versus a pageview-first traffic tag.",
   "publishedOn": "2026-10-17",
   "category": "concepts",
   "status": "published",
-  "quickAnswer": "Teams use events to measure **funnels** (step completion), **retention** (return behavior), **revenue** (purchases tied to journeys), and **debugging** (what failed before support tickets). Pageview-only tools cover light goals; product analytics tools cover the rest.",
+  "featuredImage": "/learn/how-events-are-used.jpg",
+  "quickAnswer": "Teams use events to measure **funnels** (step completion), **retention** (return behavior), **revenue** (purchases tied to journeys), and **debugging** (what failed before support tickets). Pageview-only tools cover light goals. Product analytics tools cover multi-step funnels and cohort retention.",
+  "keyTakeaways": [
+    "A funnel is an ordered set of events. You care about drop-off between steps, not only landing-page traffic.",
+    "Retention needs stable identity and a clear active event. Web analytics returning-visitor stats answer a different question.",
+    "Indie SaaS often wants channel to paid customer via DataFast and Stripe. Marketplaces often want item-level purchase events in GA4 or PostHog.",
+    "Instrument the failure event before you add session replay. Replay is expensive in privacy and script weight.",
+    "PostHog includes 5,000 session recordings per month on the free Cloud allowance checked 30 November 2026."
+  ],
   "relatedComparisons": [
     "google-analytics-vs-posthog",
     "posthog-vs-plausible",
@@ -19,32 +28,70 @@
     "hotjar"
   ],
   "relatedGuides": [],
+  "relatedLinks": [
+    {
+      "href": "/learn/what-are-analytics-events/",
+      "label": "What are analytics events"
+    },
+    {
+      "href": "/learn/pageviews-vs-events/",
+      "label": "Pageviews vs events"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web vs product analytics"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
+    }
+  ],
   "sections": [
+    {
+      "id": "if-you-are",
+      "title": "If you are…",
+      "content": "**If you are** optimizing a multi-step signup or onboarding flow, **build a funnel** from named events in PostHog or GA4.\n\n**If you are** asking whether users come back each week, **define an active event** and use retention reports in a product tool.\n\n**If you are** attributing Stripe revenue to marketing channels, **use payment-linked events** in DataFast rather than only pageviews.\n\n**If you are** explaining UX failures to support, **log a failure event first**, then add replay or heatmaps only where tickets prove you need video.\n\nNew to event names? Start with [what are analytics events](/learn/what-are-analytics-events/).",
+      "inToc": true
+    },
     {
       "id": "funnels",
       "title": "Funnels",
-      "content": "A funnel is an ordered set of events: `signup_started` → `email_verified` → `project_created`. You care about drop-off between steps, not just landing-page traffic.\n\n**Best fit:** PostHog, mature GA4 explorations. **Light goals only:** Plausible/Fathom custom events — useful for one conversion, weak for multi-step product funnels."
+      "content": "A funnel is an ordered set of events: `signup_started` → `email_verified` → `project_created`. You care about drop-off between steps, not just landing-page traffic.\n\n**Best fit:** PostHog, mature GA4 explorations.\n\n**Light goals only:** Plausible or Fathom custom events. Useful for one conversion, weak for multi-step product funnels.",
+      "inToc": true
     },
     {
       "id": "retention",
-      "title": "Retention and engagement",
-      "content": "Retention asks whether users come back and do the core action again. That requires **stable identity** and a clear \"active\" event.\n\nProduct analytics tools are built for this. Web analytics tools usually stop at returning visitors by cookie or cookieless approximation — a different question."
+      "title": "Retention",
+      "content": "Retention asks whether users come back and do the core action again. That requires **stable identity** and a clear active event.\n\nProduct analytics tools are built for this. Web analytics tools usually stop at returning visitors by cookie or cookieless approximation. That is a different question. See [cookieless analytics](/learn/cookieless-analytics/) for accuracy limits.",
+      "inToc": true
     },
     {
       "id": "revenue",
-      "title": "Revenue and attribution",
-      "content": "Two common patterns:\n\n- **Ecommerce / purchase events** inside GA4 or PostHog\n- **Payment-provider attribution** (e.g. DataFast + Stripe) that ties revenue to the visit that led to checkout\n\nPick the pattern that matches how you sell. Indie SaaS often wants channel → paid customer; marketplaces want item-level purchase events."
+      "title": "Revenue",
+      "content": "Two common patterns:\n\n- **Ecommerce or purchase events** inside GA4 or PostHog when you control checkout instrumentation.\n- **Payment-provider attribution** such as DataFast plus Stripe that ties revenue to the visit that led to checkout.\n\nPick the pattern that matches how you sell. Indie SaaS often wants channel to paid customer. Marketplaces want item-level purchase events.\n\nPrimer: [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Compare [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
+      "inToc": true
     },
     {
       "id": "debugging",
-      "title": "Debugging UX with events (and replay)",
-      "content": "Events tell you *that* something failed (`checkout_error`). Session replay and heatmaps help you see *why*. Hotjar and PostHog sit in that adjacent lane — heavier privacy and performance review required.\n\nInstrument the failure event first; add replay only where tickets prove you need video."
+      "title": "Debugging",
+      "content": "Events tell you *that* something failed, for example `checkout_error`. Session replay and heatmaps help you see *why*. [Hotjar](/tools/hotjar/) and PostHog sit in that adjacent lane. They need heavier privacy and performance review.\n\nInstrument the failure event first. Add replay only where tickets prove you need video. PostHog bundles replay on the same project; Hotjar packages surveys next to heatmaps.",
+      "inToc": true
     },
     {
       "id": "governance",
-      "title": "Keep the event list small",
-      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nNew to the idea of events? Start with [Analytics Events: What They Are and Why They Matter](/learn/what-are-analytics-events/)."
+      "title": "Governance",
+      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nOn Fathom hosted, custom events count toward the pageview allowance. On PostHog, chatty autocapture can burn the free **1M events** monthly allowance.\n\nDefinitions primer: [what are analytics events](/learn/what-are-analytics-events/). Billing units: [pageviews vs events](/learn/pageviews-vs-events/).",
+      "inToc": true
+    },
+    {
+      "id": "sources-checked",
+      "title": "Sources checked",
+      "content": "Pricing checked **30 November 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory: [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
+      "inToc": false
     }
-  ],
-  "featuredImage": "/learn/how-events-are-used.jpg"
+  ]
 }

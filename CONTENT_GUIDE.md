@@ -72,7 +72,7 @@ You usually **do not** edit nav or the sitemap plugin.
 5. Sitemap: `@astrojs/sitemap` in `astro.config.ts` plus lastmod from `src/lib/sitemapLastmod.ts` (walks `src/content/learn`). New published slugs appear after `npm run build`.
 6. Cross-link from 1–3 existing related pages (`relatedLinks` or a sentence in a section) so the article is not an orphan.
 
-Guides use the same URL space. Prefer a **Learn post** for primers/how-tos with FAQ + a single quick-answer box; prefer a **guide** only when you are extending that older evaluation-framework format.
+Guides use the same URL space and the same writing rules as Learn posts (`answerUnderTitle`, `quickAnswer`, `keyTakeaways`, `faq`, `heroCta`, `sections[].inToc`). Prefer a **Learn post** for new primers and how-tos; prefer a **guide** only when you are extending that older evaluation-framework format.
 
 ## `/compare/` pages
 

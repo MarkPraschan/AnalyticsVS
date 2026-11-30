@@ -9,19 +9,42 @@ Site: [https://www.analyticsvs.com](https://www.analyticsvs.com). Stack: Astro 7
 Mirror Jake Ward’s “Anatomy of the Perfect Blog Post”:
 
 1. **Keyword-focused H1 and metadata.** `title` is the H1. `seoTitle` (max 70 chars) is the document `<title>` when set. `description` is the meta description (aim ~140–160 chars). Put the target query in the H1 and in the first sentence of the description.
-2. **Published and updated dates.** Set `publishedOn` (`YYYY-MM-DD`). The Learn template shows published + updated (file mtime via `getEntryUpdatedDate`). Do not hide dates.
+2. **Published and updated dates.** Set `publishedOn` (`YYYY-MM-DD` in frontmatter only). Rendered bylines use `formatDate` in `src/lib/site.ts`: **November 30th, 2026** (US month, ordinal day, comma, year). Do not put ISO `2026-11-30` or British `30 November 2026` in user-visible copy. Keep ISO in data fields and JSON-LD. Do not hide dates.
 3. **Author byline.** Keep it generic: `Written by AnalyticsVS` (`SITE.author` in `src/lib/site.ts`). Do **not** add a human author, reviewer, co-founder, or “Personally tested” badge — Learn posts are often agent-written and no named person should be credited unless a human actually wrote the article.
-4. **Solution + CTA above the fold.** Use optional `heroCta` (`toolId`, `headline`, `note`, `label`). `LearnPostArticle` renders `ArticleSolutionCta` immediately after key takeaways, and a compact copy in the desktop sidebar. The TOC and compact CTA share one `lg:sticky lg:top-28` column (`max-h-[calc(100vh-8rem)]` from the `lg` breakpoint up); the TOC scrolls if needed so the CTA stays fully visible. Below `lg` (1024px) article sidebars stay in normal flow (`position: static`). The Learn sidebar remains `hidden lg:block`.
-5. **Key takeaways box.** Fill `keyTakeaways` (string array). Rendered by `src/components/KeyTakeaways.astro` (`#key-takeaways`).
-6. **H1–H3 structure.** One H1 (`title`). Each `sections[]` item is an H2. Use `###` inside `content` markdown for H3s (`renderReviewMarkdown` supports that).
-7. **Short paragraphs.** Split on blank lines. Avoid walls of text.
-8. **Contextual internal links.** Link to existing `/compare/`, `/learn/`, `/tools/`, `/calculators/pricing/`, and `/benchmarks/` pages in the body — not only in a related-links dump.
-9. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
-10. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
-11. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
-12. **Evidence.** Every pricing or feature claim must link to a directory profile, comparison, benchmark, or a vendor URL **checked the day you write**. If you cannot verify it, leave it out.
+4. **One summary, then the article.** Do **not** stack four boxes (hook + quick answer + key takeaways + solution card). Pattern:
+   - **Hook** under the H1 (`answerUnderTitle`: one or two plain sentences that tell the reader what the page helps them do). Not a second verdict. `description` stays keyword-tight for the meta description.
+   - **One `#quick-answer` box** (`quickAnswer`): write 2–3 full sentences at final length. Do **not** teaser-cut it. Add `keyTakeaways` as 3–5 short bullets of facts **not** already in those sentences. Speakable schema still uses `#quick-answer`.
+   - **Pick card** (`heroCta`: `toolId`, `headline` as the one-line reason, `label`). Dense row (logo, name, reason, button) with `AffiliateDisclosure` under it. Optional `afterSection` places the card after that section id (used when the pick is conditional, e.g. Hotjar below the snapshot table). A compact copy stays in the desktop sidebar.
+   - Comparison snapshots belong **right after** the summary and a short How to choose — not buried mid-article.
+5. **On this page.** Desktop rail is ~17rem. List only real sections (about 6–8): skip Quick answer, Key takeaways, Solution, Related*, Sources. Use short H2s (tool names; put qualifiers in the first sentence). Set `sections[].inToc` to `false` to hide extra H2s. Below `lg`, a non-sticky collapsed “On this page” disclosure sits under the hook. The TOC and compact CTA share one `lg:sticky lg:top-28` column (`max-h-[calc(100vh-8rem)]`); the TOC scrolls if needed. Below `lg` (1024px) sidebars stay in normal flow. The Learn sidebar remains `hidden lg:block`.
+6. **H1–H3 structure.** One H1 (`title`). Each `sections[]` item is an H2 — keep titles short (a name, not a slogan). Use `###` inside `content` markdown for H3s (`renderReviewMarkdown` supports that).
+7. **Plain English.** Write as if an expert friend is making a recommendation. Full sentences a non-expert understands. No fragment bullets, no em-dash chains, no unexplained jargon (if you write “overlay,” say “heatmap and recording script” first). Distill: each tool section leads with **who it is best for**, then **price**, then the **main limitation**. Decision guides (“If you only need…, use…”) beat slogan H2s. Cut redundancy. Keep every sourced fact.
+8. **Short paragraphs.** Split on blank lines. Avoid walls of text.
+9. **Contextual internal links.** Link to existing `/compare/`, `/learn/`, `/tools/`, `/calculators/pricing/`, and `/benchmarks/` pages in the body — not only in a related-links dump.
+10. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
+11. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
+12. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
+13. **Evidence.** Every pricing or feature claim must be sourced. If you cannot verify it, leave it out. Body text states the price in a full sentence (“The Starter plan is $9/month for up to 10,000 events, with a 14-day free trial and no card required.”). Put the source in a `{{cite:…}}` tooltip. Do not hedge published prices with “last we checked”, “about”, “around”, or “roughly” — the tooltip carries the source and date. Exception: unpublished rumors (GA 360 ~$50k) keep the plain body phrase with “about”.
 
-Quick-answer box: `quickAnswer` (also used as speakable schema). Optional `answerUnderTitle` sits under the H1 so the meta description can stay keyword-tight.
+Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to final length; `QuickAnswerCallout` does not trim it. Optional `answerUnderTitle` is the hook under the H1 (one or two plain sentences) so the meta description can stay keyword-tight. Do not bring back a Key takeaways box or an in-body Solution card above the fold.
+
+### Writing rules (Learn copy)
+
+- Expert-friend voice. Recommend; do not paste research notes.
+- Full sentences. A non-expert should understand the first sentence of every section without the rest of the article.
+- Decision-oriented summaries: “If you only need free heatmaps and recordings, use Microsoft Clarity.”
+- Say why each tool is on the page. “If GA4 feels like overkill, these are the two paid alternatives we’d look at first.” Then: “X is best when you want A and B. Use Y instead if you need Z.”
+- No em-dash chains. No fragment bullets in How to choose.
+- Do not trail a sentence with `Profile:`, `Compare:`, `Detail:`, or similar plus a link. Fold the link into the sentence (“see our GA4 vs Fathom comparison”).
+- Do not use jargon like “overlay,” “SKU,” or “VoC” unless you immediately define it in plain words.
+- Tool sections: best-for, then price, then the main limitation. Source dates belong in `{{cite:…}}` tooltips, not the sentence.
+- Citation tooltips are one short line: `Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.` Optionally link the vendor name. Google docs: `Based on [Google](url)'s documentation as of November 30th, 2026.` If the figure came from our directory snapshot, still use that sentence with the snapshot date. Never mention widgets, static HTML, JSON-LD, directory snapshots, or “confirm before you buy” in the tooltip.
+- Do not hedge published prices with “last we checked”, “about”, “around”, or “roughly”. State the number; the tooltip carries the source and date. Rumors: keep “about” in the body (GA 360 “about $50,000 a year”) and tooltip `Based on partner blog estimates; Google does not publish a price.`
+- Visible dates always use `formatDate` / the same written form: November 30th, 2026. Do not show ISO or day-month-year in the UI.
+- Bold sparingly: at most one or two key facts per section (the decision-relevant number or verdict). Do not bold in bullet lists unless the lead term. Never bold “not”.
+- Keep every fact, price, date, and source link. Do not invent.
+
+Markdown source chips: `{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}` renders `SourceCite` (button, `aria-describedby`, `title`, hover and tap). Use `<SourceCite note="…" />` on non-markdown pages.
 
 ## `/learn/` articles
 
@@ -36,11 +59,11 @@ Schema: `src/content.config.ts` (`learn` and `guides`).
 
 ### Learn post fields that matter
 
-- `title`, `slug`, `description`, `seoTitle?`, `answerUnderTitle?`
+- `title`, `slug`, `description`, `seoTitle?`, `answerUnderTitle?` (one or two plain sentences under the H1)
 - `publishedOn`, `category` (`primers` / `how-to` / `concepts` / `performance` — labels in `src/lib/site.ts`)
 - `status`: `published` or `draft` (drafts are omitted from `getPublishedLearnPosts` and the sitemap)
-- `featuredImage?`, `quickAnswer?`, `faq[]`, `keyTakeaways[]`, `heroCta?`
-- `sections[]`: `{ id, title, content }` — `id` is the heading slug
+- `featuredImage?`, `quickAnswer?` (2–3 full sentences in `#quick-answer`), `faq[]`, `keyTakeaways[]` (3–5 bullets inside that same box), `heroCta?` (`afterSection?` to move the pick card)
+- `sections[]`: `{ id, title, content, inToc? }` — `id` is the heading slug; `inToc: false` omits it from On this page
 - `relatedComparisons` (comparison **ids** / filenames), `relatedGuides` (guide slugs), `relatedTools` (tool ids)
 - `relatedLinks[]` `{ href, label }`, `relatedBenchmarks[]` (optional recorded matrix)
 - `toolShortlist[]` `{ toolId, bestFor }`, `toolShortlistHeading?`
@@ -58,7 +81,7 @@ You usually **do not** edit nav or the sitemap plugin.
 5. Sitemap: `@astrojs/sitemap` in `astro.config.ts` plus lastmod from `src/lib/sitemapLastmod.ts` (walks `src/content/learn`). New published slugs appear after `npm run build`.
 6. Cross-link from 1–3 existing related pages (`relatedLinks` or a sentence in a section) so the article is not an orphan.
 
-Guides use the same URL space. Prefer a **Learn post** for primers/how-tos with FAQ + takeaways; prefer a **guide** only when you are extending that older evaluation-framework format.
+Guides use the same URL space and the same writing rules as Learn posts (`answerUnderTitle`, `quickAnswer`, `keyTakeaways`, `faq`, `heroCta`, `sections[].inToc`). Prefer a **Learn post** for new primers and how-tos; prefer a **guide** only when you are extending that older evaluation-framework format.
 
 ## `/compare/` pages
 
@@ -122,7 +145,7 @@ Internal links, `mailto:`, and non-tool externals (social, GitHub, Better Launch
 ## Source-checking (prices and features)
 
 - Feature presence (`heatmaps`, `cookieless`, …) must match `src/content/tools/<id>.json` **or** a vendor page you opened **today**. If they disagree, say so, follow the vendor page for the article, and flag the JSON snapshot as stale — do not silently pick the more convenient number.
-- Prices: quote the directory snapshot **and** the vendor pricing URL with a `checkedOn` date (ISO day), or quote only the vendor page checked today. Never invent a tier.
+- Prices: keep `checkedOn` as an ISO day in data. In Learn prose, the sentence states the dollar amount with no “last we checked” / “about” hedge, and the tooltip uses “Based on Vendor's website as of Month Dayth, Year.” Never invent a tier.
 - Tool reviews already have `sources[]` `{ label, url, checkedOn }`. When you change a price/feature, update `checkedOn` to today.
 - Benchmarks: only published recorded metrics from `src/content/benchmarks/`.
 

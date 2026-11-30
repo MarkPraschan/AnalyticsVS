@@ -12,6 +12,9 @@ interface Props {
   /** Drop the inner card chrome when a parent already provides the container. */
   flush?: boolean;
   placement?: string;
+  /** One-line reason shown in the dense article pick row. */
+  reason?: string;
+  layout?: 'stack' | 'row';
 }
 
 const {
@@ -22,22 +25,35 @@ const {
   tool,
   flush = false,
   placement = 'affiliate_cta',
+  reason,
+  layout = 'stack',
 } = Astro.props;
+const isRow = layout === 'row';
 ---
 
 {
   url ? (
-    <div class:list={[!flush && 'card', 'flex h-full flex-col gap-4']}>
-      <div class="flex min-w-0 items-center gap-3">
+    <div
+      class:list={[
+        !flush && 'card',
+        isRow
+          ? 'article-pick-row'
+          : 'flex h-full flex-col gap-4',
+      ]}
+    >
+      <div class:list={[isRow ? 'flex min-w-0 flex-1 items-center gap-3' : 'flex min-w-0 items-center gap-3']}>
         {tool && <ToolMark tool={tool} size="sm" href={false} />}
-        <p class="font-heading font-semibold text-fg">{name}</p>
+        <div class="min-w-0">
+          <p class="font-heading font-semibold text-fg">{name}</p>
+          {reason && <p class="article-pick-row__reason">{reason}</p>}
+        </div>
       </div>
       <VisitCTA
         url={url}
         affiliate={affiliate}
         label={label}
         variant="card"
-        class="mt-auto"
+        class={isRow ? 'shrink-0' : 'mt-auto'}
         tool={tool?.slug ?? tool?.id}
         placement={placement}
       />

@@ -279,6 +279,8 @@ const guideSectionSchema = z.object({
   id: z.string(),
   title: z.string(),
   content: z.string(),
+  /** When false, the section is omitted from On this page. Default true. */
+  inToc: z.boolean().optional(),
 });
 
 const toolShortlistItemSchema = z.object({
@@ -300,10 +302,25 @@ const guides = defineCollection({
     featuredImageAlt: z.string().optional(),
     /** Optional social-card image (JPG/PNG). Falls back to featuredImage for og:image. */
     ogImage: z.string().optional(),
+    /** One or two plain sentences under the H1. */
+    answerUnderTitle: z.string().optional(),
+    quickAnswer: z.string().optional(),
+    faq: z.array(faqSchema).default([]),
+    keyTakeaways: z.array(z.string()).default([]),
+    heroCta: z
+      .object({
+        toolId: z.string(),
+        headline: z.string().optional(),
+        note: z.string().optional(),
+        label: z.string().optional(),
+        afterSection: z.string().optional(),
+      })
+      .optional(),
     relatedComparisons: z.array(z.string()).default([]),
     relatedTools: z.array(z.string()).default([]),
     relatedLinks: z.array(relatedLinkSchema).default([]),
     toolShortlist: z.array(toolShortlistItemSchema).default([]),
+    toolShortlistHeading: z.string().optional(),
     sections: z.array(guideSectionSchema).min(1),
   }),
 });
@@ -312,6 +329,8 @@ const learnSectionSchema = z.object({
   id: z.string(),
   title: z.string(),
   content: z.string(),
+  /** When false, the section is omitted from On this page. Default true. */
+  inToc: z.boolean().optional(),
 });
 
 const learn = defineCollection({
@@ -346,15 +365,17 @@ const learn = defineCollection({
     /** Heading for the tool shortlist block. Defaults to "Tools to consider". */
     toolShortlistHeading: z.string().optional(),
     alsoConsider: z.array(alsoConsiderSchema).default([]),
-    /** Concise bullets rendered in the reusable KeyTakeaways box near the top. */
+    /** 3–5 short facts rendered as bullets inside `#quick-answer` (not a second box). */
     keyTakeaways: z.array(z.string()).default([]),
-    /** Optional above-the-fold solution CTA pointing at a directory tool. */
+    /** Optional pick card pointing at a directory tool. */
     heroCta: z
       .object({
         toolId: z.string(),
         headline: z.string().optional(),
         note: z.string().optional(),
         label: z.string().optional(),
+        /** Place the pick card after this section id instead of after the summary. */
+        afterSection: z.string().optional(),
       })
       .optional(),
     sections: z.array(learnSectionSchema).min(1),

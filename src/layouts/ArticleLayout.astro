@@ -6,12 +6,15 @@ interface Props {
   title: string;
   fullTitle?: string;
   description: string;
+  /** One-sentence hook under the H1. Falls back to description. */
+  intro?: string;
   lastUpdated?: Date | string;
   ogImage?: string;
   schema?: Record<string, unknown> | Record<string, unknown>[] | null;
 }
 
-const { title, fullTitle, description, lastUpdated, ogImage, schema } = Astro.props;
+const { title, fullTitle, description, intro, lastUpdated, ogImage, schema } = Astro.props;
+const lede = intro ?? description;
 const hasCustomHeader = Astro.slots.has('header');
 const hasLead = Astro.slots.has('lead');
 const hasLeadMeta = Astro.slots.has('lead-meta');
@@ -61,7 +64,7 @@ const hasHeaderMedia = Astro.slots.has('header-media');
                   )
                 }
                 <h1 class="heading-lg text-gradient-primary">{title}</h1>
-                <p class="page-intro mt-4">{description}</p>
+                <p class="page-intro mt-3">{lede}</p>
                 {
                   lastUpdated && (
                     <div class="mt-4">

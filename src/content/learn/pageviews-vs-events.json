@@ -3,12 +3,19 @@
   "slug": "pageviews-vs-events",
   "description": "When pageview analytics is enough, when you need custom events, and how that choice maps to privacy tools vs GA4 vs product analytics.",
   "seoTitle": "Event-Based vs Pageview Analytics: Which Is Better for a SaaS App?",
-  "answerUnderTitle": "For a SaaS app, event-based analytics is usually the better fit. Pageviews tell you which marketing or docs pages got traffic; events tell you whether users signed up, activated, retained, or upgraded. Keep a lightweight pageview tool on the marketing site if you want, but instrument the product with events in GA4 or PostHog.",
+  "answerUnderTitle": "Pageviews tell you which public pages got traffic. Events tell you whether users signed up, activated, or paid. For most apps you need events in the product, and you can keep pageviews on the marketing site.",
   "publishedOn": "2026-10-14",
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/pageviews-vs-events.jpg",
-  "quickAnswer": "**Pageviews** answer traffic questions: how many visits, from where, to which URLs. **Custom events** answer action questions: signups, upgrades, feature use. Most marketing sites start with pageviews; SaaS products usually need events.",
+  "quickAnswer": "Pageviews answer traffic questions: how many visits, from where, to which URLs. Custom events answer action questions: signups, upgrades, and feature use. Most marketing sites start with pageviews. SaaS products usually need events in [PostHog](/tools/posthog/) or [GA4](/tools/google-analytics-4/), and you can still run a lightweight pageview tool on the marketing site.",
+  "keyTakeaways": [
+    "For a SaaS app, event-based analytics is usually the better fit inside the product. Pageviews tell you which marketing or docs pages got traffic.",
+    "Plausible Cloud Starter is $9/month at 10,000 pageviews, with a 30-day trial and no card. Hosted Fathom starts at $15/month for 100,000 pageviews.",
+    "PostHog Cloud includes 1 million events per month free. Fathom counts custom events toward pageviews on hosted plans.",
+    "If your weekly meeting stares at referrers and top pages, start web-first. If it stares at funnels and retention, start product-first.",
+    "Standard GA4 is $0 but needs more setup and consent work than cookieless web tools."
+  ],
   "relatedComparisons": [
     "google-analytics-vs-plausible",
     "posthog-vs-plausible",
@@ -21,33 +28,76 @@
     "posthog"
   ],
   "relatedGuides": [
-    "best-privacy-first-analytics-tools"
+    "best-privacy-first-analytics-tools",
+    "analytics-for-a-saas-startup"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/learn/what-are-analytics-events/",
+      "label": "What are analytics events"
+    },
+    {
+      "href": "/learn/how-events-are-used/",
+      "label": "How events are used"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web vs product analytics"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics"
+    },
+    {
+      "href": "/calculators/pricing/",
+      "label": "Pricing calculator"
+    }
+  ],
+  "toolShortlistHeading": "Start with the billing unit you actually need",
+  "toolShortlist": [
+    {
+      "toolId": "plausible",
+      "bestFor": "Blogs and marketing sites that want pageviews and simple goals. Starter is $9/month at 10,000 pageviews."
+    },
+    {
+      "toolId": "fathom",
+      "bestFor": "Cookieless hosted traffic when you run several sites. $15/month at 100,000 pageviews; events share that meter."
+    },
+    {
+      "toolId": "posthog",
+      "bestFor": "Logged-in products that need named events. Cloud includes 1 million events free every month."
+    }
   ],
   "sections": [
     {
       "id": "two-questions",
-      "title": "Two different questions",
-      "content": "**Pageview analytics** asks: *What content did people see, and how did they arrive?*\n\n**Event analytics** asks: *What did people do that matters to the business or product?*\n\nBoth can live in one tool (GA4, PostHog). Many privacy-first tools intentionally stay closer to pageviews and simple goals so the product stays light and compliant."
+      "title": "Two questions",
+      "content": "Pageview analytics asks what content people saw, and how they arrived. Event analytics asks what people did that matters to the business or product.\n\nBoth can live in one tool, including GA4 and PostHog. Many privacy-first tools stay closer to pageviews and simple goals so the product stays light. That split is normal: pageviews on public pages, events in the app.\n\nIf the vocabulary is new, read [what are analytics events](/learn/what-are-analytics-events/) first.",
+      "inToc": true
     },
     {
       "id": "when-pageviews-win",
-      "title": "When pageviews are enough",
-      "content": "Stay pageview-first when:\n\n- You run a **blog, docs site, or marketing site**\n- Success metrics are traffic, referrers, and a few conversion goals (signup click, contact form)\n- You want **privacy-first, lightweight** analytics without a big event taxonomy\n\nPlausible and Fathom are built for this lane. You can still fire custom events for key buttons — just do not expect full product analytics depth."
+      "title": "When pageviews win",
+      "content": "Stay pageview-first when you run a blog, docs site, or marketing site, success metrics are traffic, referrers, and a few conversion goals, and you want privacy-first, lightweight analytics without a large event taxonomy.\n\n[Plausible](/tools/plausible/) and [Fathom](/tools/fathom/) are built for this lane. You can still fire custom events for key buttons. Do not expect full product analytics depth. See [web vs product analytics](/learn/web-vs-product-analytics/).",
+      "inToc": true
     },
     {
       "id": "when-events-win",
-      "title": "When you need custom events",
-      "content": "Invest in events when:\n\n- Users have **accounts** and multi-step journeys inside an app\n- You care about **activation, retention, feature adoption**, or experiments\n- Revenue happens through **instrumented purchases** you need to attribute precisely\n\nThat is the PostHog / mature GA4 lane. Expect engineering time for naming, identity, and QA — not just a script paste."
+      "title": "When events win",
+      "content": "Invest in events when users have accounts and multi-step journeys inside an app, you care about activation, retention, feature adoption, or experiments, or revenue happens through instrumented purchases you need to attribute precisely.\n\nThat is the [PostHog](/tools/posthog/) or mature [GA4](/tools/google-analytics-4/) lane. Expect engineering time for naming, identity, and QA, not only a script paste. See [how events are used](/learn/how-events-are-used/).",
+      "inToc": true
     },
     {
       "id": "billing-gotchas",
-      "title": "Billing and volume gotchas",
-      "content": "How you are charged changes the incentives:\n\n- **Pageview tiers** (Plausible, Fathom hosted) — more pages ≈ more cost; custom events are usually secondary\n- **Event volume** (PostHog Cloud, GA4 collection limits) — autocapture and chatty SDKs can burn quota\n- **Session caps** (Hotjar) — recordings are not the same unit as pageviews\n\nUse our [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on."
+      "title": "Billing",
+      "content": "How you are charged changes the incentives.\n\nPageview tiers on Plausible and hosted Fathom mean more pages mean more cost. On Fathom, custom events count toward pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} Event volume on PostHog Cloud and GA4 collection means autocapture and chatty SDKs can burn quota. Session caps on Hotjar are a different unit from pageviews.\n\nPlausible Cloud Starter is **$9/month**, Growth is **$14/month**, and Business is **$19/month** at 10,000 monthly pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} PostHog Cloud includes **1 million analytics events** free every month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}} Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nUse our [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on.",
+      "inToc": true
     },
     {
-      "id": "practical-rule",
-      "title": "A practical rule of thumb",
-      "content": "If your weekly meeting stares at **referrers and top pages**, start with a privacy-first web analytics tool.\n\nIf your weekly meeting stares at **funnels and retention charts**, start with product analytics (and optionally keep a lightweight tool on the marketing site).\n\nNew to the vocabulary? Read [Analytics Events: What They Are and Why They Matter](/learn/what-are-analytics-events/) next, then pick a comparison that matches your shortlist."
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "content": "If you mainly run a blog, docs site, or brochure marketing site, track pageviews and a few goals. Plausible or Fathom is the simpler choice. See [Google Analytics vs Plausible](/compare/google-analytics-vs-plausible/).\n\nIf you mainly run a logged-in SaaS app, track events for activation, retention, and upgrades. PostHog or mature GA4 is the better fit. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/).\n\nIf you do both, use pageviews on public pages and events in the app. That is normal, not a failure to pick one tool. See [PostHog vs Plausible](/compare/posthog-vs-plausible/).\n\nIf you are billing-sensitive, check the billing unit before you enable autocapture or high-volume custom events.\n\nIf your weekly meeting stares at referrers and top pages, start with a privacy-first web analytics tool. If it stares at funnels and retention charts, start with product analytics and optionally keep a lightweight tool on the marketing site. Read [cookieless analytics](/learn/cookieless-analytics/) if banners are why you are shopping.",
+      "inToc": true
     }
   ]
 }

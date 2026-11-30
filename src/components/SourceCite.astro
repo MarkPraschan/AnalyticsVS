@@ -1,0 +1,17 @@
+---
+import { renderReviewMarkdown } from '../lib/markdown';
+import { plainTextFromCiteNote, renderSourceCiteHtml } from '../lib/sourceCite';
+
+interface Props {
+  /** Source note. Supports the same inline markdown as Learn body copy (links, bold, code). */
+  note: string;
+}
+
+const { note } = Astro.props;
+const inner = renderReviewMarkdown(note)
+  .replace(/^<p>/, '')
+  .replace(/<\/p>$/, '');
+const html = renderSourceCiteHtml(inner, plainTextFromCiteNote(note));
+---
+
+<Fragment set:html={html} />

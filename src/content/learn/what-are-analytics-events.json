@@ -2,11 +2,19 @@
   "title": "Analytics Events: What They Are and Why They Matter",
   "slug": "what-are-analytics-events",
   "description": "What an analytics event is, how it differs from a pageview, and why GA4 and PostHog treat named actions as the unit of product insight.",
+  "answerUnderTitle": "An analytics event is a named action you choose to record, such as a signup or purchase. Use this primer when a pageview count is no longer enough.",
   "publishedOn": "2026-10-14",
   "category": "concepts",
   "status": "published",
   "featuredImage": "/learn/what-are-analytics-events.jpg",
-  "quickAnswer": "An **analytics event** is a named action you choose to record — signup, purchase, button click, or pageview. Pageviews are one kind of event; product analytics tools treat almost everything as events so you can build funnels, retention, and revenue reports.",
+  "quickAnswer": "An analytics event is a named action you choose to record, such as signup completed, purchase, or a button click. In modern tools a pageview is one kind of event, which is why [GA4](/tools/google-analytics-4/) and [PostHog](/tools/posthog/) can turn the same pipeline into funnels, retention, and revenue reports. Ten well-named events beat a pile of autocaptured clicks nobody trusts.",
+  "keyTakeaways": [
+    "A durable event needs a stable name, useful properties, clear identity rules, and a dashboard someone actually reads.",
+    "Plausible and Fathom stay marketing-site focused: pageviews and simple goals, with optional custom events.",
+    "PostHog Cloud includes 1 million analytics events free every month, with no card for the free tier.",
+    "On hosted Fathom, custom events count toward the pageview allowance.",
+    "If you only need traffic and a few conversions, you do not need a product-event taxonomy."
+  ],
   "relatedComparisons": [
     "google-analytics-vs-posthog",
     "posthog-vs-plausible",
@@ -18,32 +26,83 @@
     "plausible",
     "datafast"
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "analytics-for-a-saas-startup",
+    "best-analytics-for-a-blog"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/learn/pageviews-vs-events/",
+      "label": "Pageviews vs events"
+    },
+    {
+      "href": "/learn/how-events-are-used/",
+      "label": "How events are used"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web vs product analytics"
+    },
+    {
+      "href": "/calculators/pricing/",
+      "label": "Pricing calculator"
+    }
+  ],
+  "toolShortlistHeading": "Tools that treat events differently",
+  "toolShortlist": [
+    {
+      "toolId": "posthog",
+      "bestFor": "Logged-in products that need named events, funnels, and replay. Cloud includes 1 million analytics events free every month."
+    },
+    {
+      "toolId": "google-analytics-4",
+      "bestFor": "Event-based measurement at $0 on a standard property, with Google Ads and Search Console nearby."
+    },
+    {
+      "toolId": "fathom",
+      "bestFor": "Marketing sites that want pageviews and a few goals. Custom events exist and share the pageview allowance."
+    },
+    {
+      "toolId": "datafast",
+      "bestFor": "Indie SaaS that cares about payment events tied to a channel, not a full product taxonomy."
+    }
+  ],
   "sections": [
     {
-      "id": "definition",
-      "title": "A simple definition",
-      "content": "An **event** is a discrete thing that happened that you want to measure. Clicking \"Start trial,\" completing checkout, watching a video, or loading a page can all be events.\n\nVendors disagree about defaults — some auto-capture many clicks, others only count pageviews unless you define goals — but the idea is the same: **name the action, attach useful context, analyze the counts**."
+      "id": "what-an-analytics-event-is",
+      "title": "What an event is",
+      "content": "An analytics event is a discrete thing that happened that you want to measure. Completing checkout, starting a trial, watching a video, or loading a page can all be events.\n\nVendors disagree about defaults. Some autocapture many clicks. Others only count pageviews unless you define a goal. The idea is the same: name the action, attach useful context, and analyze the counts.\n\nIf you are still choosing between counting pages and counting actions, read [pageviews vs events](/learn/pageviews-vs-events/) next.",
+      "inToc": true
     },
     {
       "id": "pageviews-are-events",
-      "title": "Pageviews are events too",
-      "content": "Classic web analytics centers on **pageviews** and sessions. Modern tools (including GA4) model a pageview as an event with properties like URL, title, and referrer.\n\nThat shift matters because the same pipeline can then track:\n\n- Marketing goals (newsletter signup)\n- Product actions (created project, invited teammate)\n- Revenue (purchase completed)\n\nIf you only need \"how many people visited /blog,\" a pageview-first tool like Plausible is enough. If you need \"how many invited a teammate within 7 days of signup,\" you need custom events — and usually a product analytics tool."
+      "title": "Pageviews are events",
+      "content": "Classic web analytics centers on pageviews and sessions. Modern tools including GA4 model a pageview as an event with properties such as URL, title, and referrer.\n\nThat shift matters because the same pipeline can then track a newsletter signup, a product action such as created project, and a purchase.\n\nIf you only need how many people visited `/blog`, a pageview-first tool such as [Plausible](/tools/plausible/) is enough. If you need how many invited a teammate within seven days of signup, you need custom events and usually a product analytics tool.",
+      "inToc": true
     },
     {
       "id": "anatomy",
       "title": "Anatomy of a useful event",
-      "content": "A durable event usually has:\n\n1. **A stable name** — e.g. `signup_completed`, not `click_button_3`\n2. **Properties** — plan tier, source, error code, value\n3. **Identity rules** — anonymous visitor vs logged-in user\n4. **A reason to exist** — a decision or dashboard that depends on it\n\nNaming discipline beats volume. Ten well-named events outperform a hundred noisy autocaptured clicks you never trust."
+      "content": "A durable event usually has four parts.\n\n1. **A stable name** such as `signup_completed`, not `click_button_3`.\n2. **Properties** such as plan tier, source, error code, or value.\n3. **Identity rules** that say whether the row is an anonymous visitor or a logged-in user.\n4. **A reason to exist** in a decision or dashboard someone actually reads.\n\nNaming discipline beats volume. See [how events are used](/learn/how-events-are-used/) for funnels, retention, and governance.",
+      "inToc": true
     },
     {
       "id": "where-tools-differ",
       "title": "Where tools differ",
-      "content": "**GA4** is event-based by design and free at high volume, with deep Google Ads ties. Setup and reporting take learning.\n\n**PostHog** is built for product events, funnels, replay, and flags — stronger inside SaaS apps, heavier script and instrumentation tax.\n\n**Plausible / Fathom** emphasize pageviews and simple goals; custom events exist but the product stays marketing-site focused.\n\n**DataFast** tracks traffic and optional payment-linked revenue events for indie SaaS — different primary question than product funnels.\n\nRead the head-to-heads when you are choosing a stack; this primer is only the vocabulary."
+      "content": "These are the four places we would look first once you know whether you need traffic goals or product events.\n\n### Google Analytics 4\n\n[GA4](/tools/google-analytics-4/) is best when you want event-based measurement with Google Ads, Search Console, and Looker Studio nearby. Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} Setup and reporting take learning. Use PostHog instead if the weekly question is in-app funnels and flags.\n\n### PostHog\n\n[PostHog](/tools/posthog/) is best when you want product events, funnels, replay, and flags inside a logged-in app. PostHog Cloud includes **1 million analytics events** free every month, with no card for the free tier.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}} Use Plausible or Fathom instead if you only need marketing-site traffic. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/).\n\n### Plausible and Fathom\n\n[Plausible](/tools/plausible/) and [Fathom](/tools/fathom/) are best when you want pageviews and a few conversion goals on a blog or marketing site. Custom events exist, but the product stays marketing-site focused. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial, and custom events count toward that pageview allowance.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nUse PostHog instead if you need multi-step product funnels. See [PostHog vs Plausible](/compare/posthog-vs-plausible/).\n\n### DataFast\n\n[DataFast](/tools/datafast/) is best when the primary unit is a payment-linked revenue event, not a generic click. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Use PostHog instead if you need a full product funnel taxonomy. See [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
+      "inToc": true
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "content": "If you mainly want traffic and a few conversion goals on a blog or marketing site, Plausible or Fathom is the simpler choice.\n\nIf you mainly want multi-step journeys inside a logged-in app, PostHog or a mature GA4 property is the better fit.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice.\n\nIf you are unsure which side you are on, read [pageviews vs events](/learn/pageviews-vs-events/) and [web vs product analytics](/learn/web-vs-product-analytics/) before you pick a vendor.",
+      "inToc": true
     },
     {
       "id": "next-steps",
       "title": "What to do next",
-      "content": "1. List the 5–10 actions that change a business decision (not every click).\n2. Decide whether you need **web** analytics, **product** analytics, or both.\n3. Compare tools that match that job — then check [pricing](/calculators/pricing/) and [recorded script benchmarks](/benchmarks/).\n\nFor the vocabulary gap between counting pages and counting actions, see [Pageviews vs Events: Which Should You Track?](/learn/pageviews-vs-events/)."
+      "content": "List the five to ten actions that change a business decision, not every click. Decide whether you need web analytics, product analytics, or both. Then check [pricing](/calculators/pricing/) and [recorded script benchmarks](/learn/analytics-script-performance/).\n\nFor how those events show up in funnels, retention, and revenue, continue to [how events are used](/learn/how-events-are-used/).",
+      "inToc": false
     }
   ]
 }

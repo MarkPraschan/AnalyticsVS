@@ -2,10 +2,41 @@
   "title": "How to set up events and revenue tracking in DataFast",
   "slug": "setup-events-datafast",
   "description": "Practical DataFast setup for web analytics goals and payment-linked revenue attribution — including cookieless mode trade-offs for indie SaaS.",
+  "answerUnderTitle": "Install DataFast, define a few goals, connect Stripe or a similar processor, and pass visitor IDs into checkout so sales keep a channel.",
   "publishedOn": "2026-10-21",
   "category": "how-to",
   "status": "published",
-  "quickAnswer": "**DataFast** covers lightweight web analytics plus optional **payment attribution** (e.g. Stripe). Set up the site script first, define goals/funnels you need, then connect payments and pass visitor/session ids into checkout metadata so revenue ties back to channels.",
+  "featuredImage": "/learn/setup-events-datafast.jpg",
+  "quickAnswer": "DataFast covers lightweight web analytics plus optional payment attribution for Stripe and similar processors. Install the site script first and confirm pageviews and referrers, then define the goals you actually review weekly. Connect payments and pass DataFast visitor and session identifiers into checkout metadata so revenue ties back to channels.",
+  "keyTakeaways": [
+    "The Starter plan is $9/month for up to 10,000 events (pageviews, payments, and goals), with a 14-day free trial and no card required.",
+    "Default DataFast tracking uses cookies for returning-visitor and revenue joins. Cookieless mode rotates visitor IDs about every 24 hours and weakens multi-day matching.",
+    "Missing checkout metadata is the usual failure mode: you may see revenue without a clean referrer or campaign.",
+    "DataFast documents import from Plausible, not from Google Analytics. Fathom’s GA4 importer is the path when you need historical GA charts.",
+    "Deep in-app funnels, feature flags, and replay belong in PostHog. DataFast is closer to marketing plus revenue questions."
+  ],
+  "heroCta": {
+    "toolId": "datafast",
+    "headline": "See which channel actually paid",
+    "note": "Install the script, connect Stripe, and pass datafast_visitor_id and datafast_session_id into checkout metadata. The Starter plan is $9/month for up to 10,000 events, with a 14-day trial and no card required.",
+    "label": "Try DataFast",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "Related tools",
+  "faq": [
+    {
+      "question": "What do I set up first in DataFast?",
+      "answer": "Install the script via snippet, npm, or the CMS path that matches your stack. Confirm pageviews and referrers in the dashboard before you connect Stripe or define revenue goals."
+    },
+    {
+      "question": "How does DataFast attach Stripe payments to traffic?",
+      "answer": "Connect Stripe under Site Settings → Revenue with a restricted API key, then pass datafast_visitor_id and datafast_session_id into Stripe Checkout or PaymentIntent metadata. DataFast’s Checkout API guide states no webhook setup is required on that path."
+    },
+    {
+      "question": "Should I use DataFast cookieless mode for revenue?",
+      "answer": "Usually no. DataFast’s homepage FAQ says the default cookie script is the most accurate choice for revenue attribution. Cookieless mode is designed to reduce banner friction but rotates identifiers about every 24 hours, which hurts multi-week channel joins."
+    }
+  ],
   "relatedComparisons": [
     "plausible-vs-datafast",
     "datafast-vs-posthog",
@@ -16,36 +47,82 @@
     "datafast",
     "plausible",
     "posthog",
-    "google-analytics-4"
+    "google-analytics-4",
+    "fathom"
   ],
   "relatedGuides": [],
   "relatedLinks": [
     {
       "href": "/learn/stripe-revenue-attribution/",
       "label": "Stripe revenue attribution primer"
+    },
+    {
+      "href": "/tools/datafast/",
+      "label": "DataFast profile"
+    },
+    {
+      "href": "/compare/datafast-vs-posthog/",
+      "label": "DataFast vs PostHog"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/compare/plausible-vs-datafast/",
+      "label": "Plausible vs DataFast"
+    },
+    {
+      "href": "/calculators/pricing/",
+      "label": "Pricing calculator"
+    },
+    {
+      "href": "/benchmarks/datafast-script-2026-09/",
+      "label": "DataFast default script benchmark"
+    },
+    {
+      "href": "/benchmarks/datafast-cookieless-script-2026-09/",
+      "label": "DataFast cookieless script benchmark"
+    }
+  ],
+  "toolShortlist": [
+    {
+      "toolId": "datafast",
+      "bestFor": "Indie SaaS and short online checkouts that need processor-native revenue attribution without a warehouse join."
+    },
+    {
+      "toolId": "fathom",
+      "bestFor": "Cookieless traffic plus purchase values you send as events, when you do not want to connect a payment API key."
+    },
+    {
+      "toolId": "posthog",
+      "bestFor": "Product teams that need flags, replay, and in-app funnels next to Stripe warehouse sync."
     }
   ],
   "sections": [
     {
       "id": "script-first",
-      "title": "Install the script first",
-      "content": "Add DataFast via snippet, npm, or the CMS path that matches your stack. Confirm pageviews and referrers before you chase revenue joins.\n\nChoose **default vs cookieless** deliberately — cookieless can ease consent friction but changes identity. We recorded both installs: [default](/benchmarks/datafast-script-2026-09/) and [cookieless](/benchmarks/datafast-cookieless-script-2026-09/)."
+      "title": "Install first",
+      "inToc": true,
+      "content": "To set up events and revenue tracking in DataFast, install the site script, confirm pageviews and referrers, define a few goals, then connect a payment processor and pass visitor IDs into checkout.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of November 30th, 2026.}} The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Starter includes 1 website, 1 team member, and 3 years of retention.\n\nAdd DataFast via snippet, npm, or the CMS path that matches your stack. Confirm pageviews and referrers in the dashboard before you chase revenue joins. If numbers stay flat, fix install before you connect Stripe.\n\nChoose default versus cookieless deliberately. The default script uses cookies for returning visitors and the most accurate revenue attribution per DataFast’s homepage FAQ. Cookieless mode can ease consent friction but changes identity: visitor IDs rotate about every 24 hours, which is less accurate for revenue over weeks or months.\n\nWe recorded both installs in our benchmarks: [default](/benchmarks/datafast-script-2026-09/) and [cookieless](/benchmarks/datafast-cookieless-script-2026-09/)."
     },
     {
       "id": "goals",
-      "title": "Goals and funnels",
-      "content": "Define goals for the marketing actions that matter (pricing click, signup). Keep the list short. DataFast is closer to web analytics than full product analytics — see [DataFast vs PostHog](/compare/datafast-vs-posthog/) if you need deep in-app events."
+      "title": "Goals",
+      "inToc": true,
+      "content": "Define goals for the marketing actions that matter, such as pricing clicks and signup starts. Keep the list short. DataFast is closer to web analytics plus revenue than full product analytics.\n\nIf engineers need deep in-app event taxonomies, instrument [PostHog](/tools/posthog/) in the app and keep DataFast for marketing and payment questions, or pick one stack consciously.\n\nSee [DataFast vs PostHog](/compare/datafast-vs-posthog/) for the split and [Plausible vs DataFast](/compare/plausible-vs-datafast/) for privacy-first traffic contrast."
     },
     {
       "id": "revenue",
-      "title": "Connect revenue attribution",
-      "content": "For Stripe-style flows: connect the provider, then pass DataFast visitor/session identifiers into checkout or payment metadata so paid conversions inherit channel and referrer context.\n\nQA with a test payment and confirm the sale appears with traffic source attached. Missing metadata is the usual failure mode.\n\nFor the vocabulary and how DataFast compares with Fathom, Plausible, PostHog, and GA4 on this job, see [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/)."
+      "title": "Connect revenue",
+      "inToc": true,
+      "content": "For Stripe-style flows, connect the provider under Site Settings → Revenue with a restricted API key, then pass DataFast visitor and session identifiers into checkout or payment metadata so paid conversions inherit channel and referrer context.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of November 30th, 2026.}}\n\nOn Stripe Checkout, DataFast’s [Checkout API guide](https://datafa.st/docs/stripe-checkout-api) says to pass `datafast_visitor_id` and `datafast_session_id` in session metadata after you connect Stripe. No webhook setup is required on that path.{{cite:Based on [DataFast](https://datafa.st/docs/stripe-checkout-api)'s documentation as of November 30th, 2026.}} Missing metadata is the usual failure mode: revenue appears with direct or unknown sources.\n\nQA with a test payment in Stripe test mode and confirm the sale appears with traffic source attached before you ship pricing changes.\n\nFor how DataFast compares with Fathom, Plausible, PostHog, and GA4 on this job, read [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/)."
     },
     {
-      "id": "when-not",
-      "title": "When DataFast is the wrong event tool",
-      "content": "If your primary need is feature flags, session replay, or complex product funnels, instrument PostHog (or similar) in the app and keep DataFast for marketing + revenue questions — or pick one stack consciously.\n\nCompare cost and fit with [Plausible vs DataFast](/compare/plausible-vs-datafast/) and the [pricing calculator](/calculators/pricing/)."
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. Choose it when you bill through Stripe, Lemon Squeezy, Polar, Shopify, or similar and do not want to build a warehouse join.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of November 30th, 2026.}}\n\nIf you only need cookieless traffic plus purchase values you send as events, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} Use [Plausible](/tools/plausible/) instead if you already prefer that dashboard. The Starter plan is **$9/month** for up to 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} Neither documents a Stripe restricted-key pull the way DataFast does.\n\nIf feature flags, session replay, and complex product funnels are the job, use [PostHog](/tools/posthog/). PostHog Cloud includes **1 million analytics events** and **5,000 session recordings** free every month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nIf Google Ads or BigQuery is weekly ritual, stay on [GA4](/tools/google-analytics-4/). Standard properties are $0.\n\nSkip DataFast as your only analytics layer when the product team needs flags, replay, or multi-step in-app funnels that marketing goals cannot represent. Skip dedicated revenue attribution entirely when there is no online checkout or nobody reviews channel revenue weekly. DataFast documents [import from Plausible](https://datafa.st/docs/import-from-plausible), not from Google Analytics.{{cite:Based on [DataFast](https://datafa.st/docs/import-from-plausible)'s documentation as of November 30th, 2026.}} Compare cost and fit with [Plausible vs DataFast](/compare/plausible-vs-datafast/) and the [pricing calculator](/calculators/pricing/). The vocabulary is in [Stripe revenue attribution](/learn/stripe-revenue-attribution/)."
     }
-  ],
-  "featuredImage": "/learn/setup-events-datafast.jpg"
+  ]
 }

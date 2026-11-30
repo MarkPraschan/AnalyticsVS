@@ -1,18 +1,22 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ArticleSolutionCta from '../ArticleSolutionCta.astro';
 import ComparisonCard from '../ComparisonCard.astro';
 import LastUpdated from '../LastUpdated.astro';
+import QuickAnswerCallout from '../QuickAnswerCallout.astro';
 import ToolMark from '../ToolMark.astro';
 import ToolShortlist from '../ToolShortlist.astro';
 import RelatedLinks from '../RelatedLinks.astro';
 import TableOfContents from '../TableOfContents.astro';
+import AffiliateDisclosure from '../AffiliateDisclosure.astro';
 import { getCollection } from 'astro:content';
 import { getEntryUpdatedDate } from '../../lib/contentDates';
-import { renderReviewMarkdown } from '../../lib/markdown';
-import { getToolsByIds } from '../../lib/tools';
+import { markdownHasAffiliateLinks, renderReviewMarkdown } from '../../lib/markdown';
+import { getToolById, getToolsByIds, isAffiliateTool } from '../../lib/tools';
 import { SITE, formatDate } from '../../lib/site';
-import { buildArticleSchema, buildBreadcrumbSchema } from '../../lib/schema';
+import { buildArticleSchema, buildBreadcrumbSchema, buildFaqSchema } from '../../lib/schema';
+import { oneSentenceHook, pickQuickAnswerFacts } from '../../lib/aeo';
 
 interface Props {
   guide: CollectionEntry<'guides'>;
@@ -25,6 +29,9 @@ const featuredImageUrl = guide.data.featuredImage
   ? new URL(guide.data.featuredImage, SITE.url).href
   : undefined;
 const ogImage = guide.data.ogImage ?? guide.data.featuredImage;
+const titleHook = guide.data.answerUnderTitle?.trim()
+  ? guide.data.answerUnderTitle.trim()
+  : oneSentenceHook(guide.data.description);
 
 const comparisons = await getCollection('comparisons');
 const relatedComparisons = guide.data.relatedComparisons.flatMap((id) => {
@@ -45,23 +52,32 @@ const toolShortlistItems = (guide.data.toolShortlist ?? []).flatMap((item) => {
   const tool = shortlistTools.find((entry) => entry.data.id === item.toolId);
   return tool ? [{ tool, bestFor: item.bestFor }] : [];
 });
+const shortlistHeading = guide.data.toolShortlistHeading ?? '2026 shortlist';
+const heroCtaTool = guide.data.heroCta
+  ? await getToolById(guide.data.heroCta.toolId)
+  : undefined;
+const heroCtaAfterId = guide.data.heroCta?.afterSection;
+const afterSectionExists = Boolean(
+  heroCtaAfterId && guide.data.sections.some((section) => section.id === heroCtaAfterId),
+);
+const showHeroAfterSummary = Boolean(heroCtaTool && !afterSectionExists);
+const quickAnswerFacts = pickQuickAnswerFacts(
+  guide.data.quickAnswer ?? '',
+  guide.data.keyTakeaways,
+  5,
+);
 
 const tocHeadings = [
-  ...guide.data.sections.map((section) => ({
-    depth: 2 as const,
-    slug: section.id,
-    text: section.title,
-  })),
-  ...(toolShortlistItems.length > 0
-    ? [{ depth: 2 as const, slug: 'privacy-first-shortlist', text: '2026 shortlist' }]
+  ...guide.data.sections
+    .filter((section) => section.inToc !== false)
+    .map((section) => ({
+      depth: 2 as const,
+      slug: section.id,
+      text: section.title,
+    })),
+  ...((guide.data.faq?.length ?? 0) > 0
+    ? [{ depth: 2 as const, slug: 'faq', text: 'FAQ' }]
     : []),
-  ...(relatedComparisons.length > 0
-    ? [{ depth: 2 as const, slug: 'related-comparisons', text: 'Related comparisons' }]
-    : []),
-  ...((guide.data.relatedLinks?.length ?? 0) > 0
-    ? [{ depth: 2 as const, slug: 'related-reading', text: 'Related reading' }]
-    : []),
-  { depth: 2, slug: 'sources', text: 'Sources & review status' },
 ];
 
 const schema = [
@@ -72,27 +88,45 @@ const schema = [
     dateModified: updatedDate,
     image: featuredImageUrl,
     breadcrumbs: [],
-    speakableCssSelector: `#${guide.data.sections[0]?.id ?? 'sources'}`,
+    speakableCssSelector: guide.data.quickAnswer
+      ? '#quick-answer'
+      : `#${guide.data.sections[0]?.id ?? 'sources'}`,
   }),
   buildBreadcrumbSchema([
     { name: 'Home', url: SITE.url },
     { name: 'Learn', url: new URL('/learn/', SITE.url).href },
     { name: guide.data.title, url: pageUrl },
   ]),
-];
+  buildFaqSchema(guide.data.faq ?? [], {
+    pageUrl,
+    sectionLabel: 'full article',
+  }),
+].filter((item): item is Record<string, unknown> => item != null);
+
+const markdownAffiliate = [
+  guide.data.quickAnswer,
+  ...guide.data.sections.map((section) => section.content),
+  ...(guide.data.faq ?? []).map((item) => `${item.question} ${item.answer}`),
+].some((block) => markdownHasAffiliateLinks(block ?? ''));
+
+const hasAffiliateCtas =
+  markdownAffiliate ||
+  Boolean(heroCtaTool && isAffiliateTool(heroCtaTool.data)) ||
+  toolShortlistItems.some(({ tool }) => isAffiliateTool(tool.data));
 ---
 
 <ArticleLayout
   title={guide.data.title}
   fullTitle={guide.data.seoTitle}
   description={guide.data.description}
+  intro={titleHook}
   lastUpdated={guide.data.featuredImage ? undefined : updatedDate}
   ogImage={ogImage}
   schema={schema}
 >
   {
     guide.data.featuredImage ? (
-      <header slot="header" class="learn-hero relative mb-10 overflow-hidden rounded-2xl border-4 border-white shadow-sm">
+      <header slot="header" class="learn-hero relative mb-6 overflow-hidden rounded-2xl border-4 border-white shadow-sm">
         <img
           src={guide.data.featuredImage}
           alt={guide.data.featuredImageAlt ?? ''}
@@ -103,11 +137,11 @@ const schema = [
           fetchpriority="high"
         />
         <div class="learn-hero__scrim rounded-none absolute inset-0" aria-hidden="true" />
-        <div class="relative max-w-xl px-5 py-8 sm:px-10 sm:py-12">
+        <div class="relative max-w-xl px-5 py-6 sm:px-10 sm:py-8">
           <div class="rounded-xl bg-base/95 p-5 shadow-sm sm:bg-transparent sm:p-0 sm:shadow-none">
             <p class="label-mono text-gradient-secondary">Guides · Written by {SITE.author}</p>
             <h1 class="heading-lg mt-3 text-gradient-primary">{guide.data.title}</h1>
-            <p class="page-intro mt-4">{guide.data.description}</p>
+            <p class="page-intro mt-3">{titleHook}</p>
             <div class="mt-4">
               <LastUpdated date={updatedDate} />
             </div>
@@ -121,22 +155,69 @@ const schema = [
     )
   }
 
-  <div class="mt-10 grid gap-10 lg:grid-cols-[1fr_240px]">
+  <TableOfContents headings={tocHeadings} variant="disclosure" skipMeta />
+
+  <div class="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
     <div class="min-w-0">
+      <QuickAnswerCallout content={guide.data.quickAnswer} facts={quickAnswerFacts} />
+
+      {
+        showHeroAfterSummary && heroCtaTool && (
+          <ArticleSolutionCta
+            tool={heroCtaTool}
+            headline={guide.data.heroCta?.headline}
+            note={guide.data.heroCta?.note}
+            label={guide.data.heroCta?.label}
+          />
+        )
+      }
+
+      {
+        hasAffiliateCtas && !heroCtaTool && (
+          <AffiliateDisclosure class="mt-4" />
+        )
+      }
+
       {
         guide.data.sections.map((section) => (
-          <section id={section.id} class="mt-10 first:mt-0">
-            <h2 class="article-heading">{section.title}</h2>
-            <div class="prose-content review-prose mt-4" set:html={renderReviewMarkdown(section.content)} />
-          </section>
+          <>
+            <section id={section.id} class="mt-10">
+              <h2 class="article-heading">{section.title}</h2>
+              <div class="prose-content review-prose mt-4" set:html={renderReviewMarkdown(section.content)} />
+            </section>
+            {heroCtaTool && heroCtaAfterId === section.id && (
+              <ArticleSolutionCta
+                tool={heroCtaTool}
+                headline={guide.data.heroCta?.headline}
+                note={guide.data.heroCta?.note}
+                label={guide.data.heroCta?.label}
+              />
+            )}
+          </>
         ))
       }
 
       <ToolShortlist
         items={toolShortlistItems}
-        heading="2026 shortlist"
+        heading={shortlistHeading}
         id="privacy-first-shortlist"
       />
+
+      {
+        (guide.data.faq?.length ?? 0) > 0 && (
+          <section id="faq" class="mt-10">
+            <h2 class="article-heading">Frequently asked questions</h2>
+            <div class="faq-list">
+              {guide.data.faq.map((item) => (
+                <details class="faq-item">
+                  <summary class="faq-item__summary">{item.question}</summary>
+                  <p class="faq-item__answer">{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )
+      }
 
       {
         relatedComparisonCards.length > 0 && (
@@ -185,12 +266,35 @@ const schema = [
           <p class="text-sm text-muted">
             Guide updated {formatDate(updatedDate)} · <a href="/methodology/">How we write comparisons</a> ·{' '}
             <a href="/compare/">Browse all comparisons</a>
+            {hasAffiliateCtas && (
+              <>
+                {' · '}
+                <a href="/disclosure/">Affiliate disclosure</a>
+              </>
+            )}
           </p>
         </div>
       </section>
     </div>
     <aside class="hidden lg:block">
-      <TableOfContents headings={tocHeadings} />
+      <div class="learn-sidebar lg:sticky lg:top-28 flex flex-col gap-4 self-start">
+        <div class="min-h-0 flex-1 overflow-y-auto overscroll-contain">
+          <TableOfContents headings={tocHeadings} sticky={false} skipMeta />
+        </div>
+        {
+          heroCtaTool && (
+            <div class="shrink-0">
+              <ArticleSolutionCta
+                tool={heroCtaTool}
+                headline={guide.data.heroCta?.headline}
+                note={guide.data.heroCta?.note}
+                label={guide.data.heroCta?.label}
+                compact
+              />
+            </div>
+          )
+        }
+      </div>
     </aside>
   </div>
 </ArticleLayout>

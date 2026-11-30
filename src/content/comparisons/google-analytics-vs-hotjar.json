@@ -1,12 +1,15 @@
 {
   "title": "Google Analytics vs Hotjar",
   "description": "Google Analytics 4 vs Hotjar — traffic and campaign measurement versus heatmaps, recordings, and on-site feedback.",
-  "tools": ["google-analytics-4", "hotjar"],
+  "tools": [
+    "google-analytics-4",
+    "hotjar"
+  ],
   "category": "behavior-analytics",
   "winner": null,
   "verdict": "GA4 measures how people arrived and what they did in aggregate. Hotjar shows how they moved on a page. They answer different questions, and many teams run both.",
   "quickAnswer": "**Google Analytics 4** is the traffic and conversion system: channels, events, and ads. **Hotjar** is the behavior system: heatmaps, session recordings, and surveys. Neither replaces the other.",
-  "bottomLine": "Keep **GA4** (or a privacy-first analytics tool) as the source for traffic and goals. Add **Hotjar** when a page is underperforming and you need to see clicks, scroll depth, and recordings. Hotjar's paid plans start around $39/month and bill by recorded sessions, not pageviews. GA4 standard stays free.",
+  "bottomLine": "Keep **GA4** (or a privacy-first analytics tool) as the source for traffic and goals. Add **Hotjar** when a page is underperforming and you need to see clicks, scroll depth, and recordings. Hotjar's paid plans start at $39/month and bill by recorded sessions, not pageviews. GA4 standard stays free.",
   "faq": [
     {
       "question": "Can Hotjar replace Google Analytics?",

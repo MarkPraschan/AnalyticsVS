@@ -33,7 +33,7 @@
     },
     {
       "question": "Which is cheaper to start?",
-      "answer": "PostHog Cloud includes a large free event tier that works for many early startups. Hotjar’s free tier is limited by daily recorded sessions; paid plans start around $39/month for more session capacity. Compare your expected events vs recorded sessions in our pricing calculator."
+      "answer": "PostHog Cloud includes a large free event tier that works for many early startups. Hotjar’s free tier is limited by daily recorded sessions; paid plans start at $39/month for more session capacity. Compare your expected events vs recorded sessions in our pricing calculator."
     }
   ],
   "editorialNotes": [

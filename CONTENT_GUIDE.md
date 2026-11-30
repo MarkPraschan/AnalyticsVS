@@ -24,7 +24,7 @@ Mirror Jake Ward’s “Anatomy of the Perfect Blog Post”:
 10. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
 11. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
 12. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
-13. **Evidence.** Every pricing or feature claim must be sourced. If you cannot verify it, leave it out. Body text states the price in a full sentence (“Starter is $9/month for up to 10k events, with a 14-day free trial and no card required.”). Put the source in a `{{cite:…}}` tooltip. If a figure is unverified, a short phrase like “about” or “last we checked” is enough in the body.
+13. **Evidence.** Every pricing or feature claim must be sourced. If you cannot verify it, leave it out. Body text states the price in a full sentence (“The Starter plan is $9/month for up to 10,000 events, with a 14-day free trial and no card required.”). Put the source in a `{{cite:…}}` tooltip. Do not hedge published prices with “last we checked”, “about”, “around”, or “roughly” — the tooltip carries the source and date. Exception: unpublished rumors (GA 360 ~$50k) keep the plain body phrase with “about”.
 
 Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to final length; `QuickAnswerCallout` does not trim it. Optional `answerUnderTitle` is the hook under the H1 (one or two plain sentences) so the meta description can stay keyword-tight. Do not bring back a Key takeaways box or an in-body Solution card above the fold.
 
@@ -38,7 +38,8 @@ Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to fin
 - Do not trail a sentence with `Profile:`, `Compare:`, `Detail:`, or similar plus a link. Fold the link into the sentence (“see our GA4 vs Fathom comparison”).
 - Do not use jargon like “overlay,” “SKU,” or “VoC” unless you immediately define it in plain words.
 - Tool sections: best-for, then price, then the main limitation. Source dates belong in `{{cite:…}}` tooltips, not the sentence.
-- Citation tooltips are one short line: `Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.` Optionally link the vendor name. Google docs: `Based on [Google](url)'s documentation as of November 30th, 2026.` If the figure came from our directory snapshot, still use that sentence with the snapshot date. Never mention widgets, static HTML, JSON-LD, directory snapshots, or “confirm before you buy” in the tooltip. Rumors: keep “about” in the body and tooltip `Based on partner blog estimates; Google does not publish a price.`
+- Citation tooltips are one short line: `Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.` Optionally link the vendor name. Google docs: `Based on [Google](url)'s documentation as of November 30th, 2026.` If the figure came from our directory snapshot, still use that sentence with the snapshot date. Never mention widgets, static HTML, JSON-LD, directory snapshots, or “confirm before you buy” in the tooltip.
+- Do not hedge published prices with “last we checked”, “about”, “around”, or “roughly”. State the number; the tooltip carries the source and date. Rumors: keep “about” in the body (GA 360 “about $50,000 a year”) and tooltip `Based on partner blog estimates; Google does not publish a price.`
 - Visible dates always use `formatDate` / the same written form: November 30th, 2026. Do not show ISO or day-month-year in the UI.
 - Bold sparingly: at most one or two key facts per section (the decision-relevant number or verdict). Do not bold in bullet lists unless the lead term. Never bold “not”.
 - Keep every fact, price, date, and source link. Do not invent.
@@ -144,7 +145,7 @@ Internal links, `mailto:`, and non-tool externals (social, GitHub, Better Launch
 ## Source-checking (prices and features)
 
 - Feature presence (`heatmaps`, `cookieless`, …) must match `src/content/tools/<id>.json` **or** a vendor page you opened **today**. If they disagree, say so, follow the vendor page for the article, and flag the JSON snapshot as stale — do not silently pick the more convenient number.
-- Prices: keep `checkedOn` as an ISO day in data. In Learn prose, the sentence states the dollar amount and the tooltip uses “Based on Vendor's website as of Month Dayth, Year.” Never invent a tier.
+- Prices: keep `checkedOn` as an ISO day in data. In Learn prose, the sentence states the dollar amount with no “last we checked” / “about” hedge, and the tooltip uses “Based on Vendor's website as of Month Dayth, Year.” Never invent a tier.
 - Tool reviews already have `sources[]` `{ label, url, checkedOn }`. When you change a price/feature, update `checkedOn` to today.
 - Benchmarks: only published recorded metrics from `src/content/benchmarks/`.
 

@@ -15,7 +15,7 @@
     "Hotjar Free already includes up to 200,000 monthly sessions, but replay is sampled at 5% with a 10,000 replay ceiling. Growth often buys retention and replay share, not more raw sessions.",
     "Clarity’s homepage says free forever. The same product’s FAQ still lists 100,000 recorded sessions per project per day and 30-day replay retention.",
     "PostHog bills recordings after 5,000 free web replays per month. Heatmap ingest is free, but the free plan only captures heatmaps on up to three pages.",
-    "At about 20,000 watchable replays per month, Growth’s 20k Hotjar pack lists $119/month on the last verified table, while PostHog’s published bands arithmetic to about $67.50.",
+    "At about 20,000 watchable replays per month, Growth’s 20k Hotjar pack lists $119/month on the last verified table, while PostHog’s published bands arithmetic to $67.50.",
     "On November 30th, 2026, hotjar.com/pricing returned HTTP 403. Hotjar figures here match the last verified Experience Analytics table on Hotjar alternatives."
   ],
   "heroCta": {

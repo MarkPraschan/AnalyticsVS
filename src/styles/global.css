@@ -904,7 +904,12 @@
   }
 
   .quick-answer-facts {
-    @apply mt-3 list-disc space-y-1 pl-5 text-sm leading-snug text-fg;
+    @apply mt-3 list-disc pl-5 text-sm text-fg;
+    line-height: 1.5;
+  }
+
+  .quick-answer-facts li + li {
+    margin-top: 0.625rem;
   }
 
   .article-solution-cta {
@@ -1337,11 +1342,11 @@
   }
 
   .toc-list {
-    @apply space-y-1 text-sm;
+    @apply space-y-1 text-left text-sm;
   }
 
   .toc-link {
-    @apply relative block py-0.5 pl-3 text-muted no-underline transition hover:text-indigo-dark;
+    @apply relative block py-0.5 text-left text-muted no-underline transition hover:text-indigo-dark;
   }
 
   .toc-link__text {
@@ -1379,7 +1384,7 @@
   .toc-link::before {
     content: '';
     position: absolute;
-    left: 0;
+    left: -0.75rem;
     top: 0.2em;
     bottom: 0.2em;
     width: 4px;

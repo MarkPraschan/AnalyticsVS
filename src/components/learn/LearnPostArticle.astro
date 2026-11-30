@@ -29,7 +29,9 @@ const pageUrl = new URL(`/learn/${post.data.slug}/`, SITE.url).href;
 const featuredImageUrl = post.data.featuredImage
   ? new URL(post.data.featuredImage, SITE.url).href
   : undefined;
-const titleHook = oneSentenceHook(post.data.answerUnderTitle ?? post.data.description);
+const titleHook = post.data.answerUnderTitle?.trim()
+  ? post.data.answerUnderTitle.trim()
+  : oneSentenceHook(post.data.description);
 
 const comparisons = await getCollection('comparisons');
 const guides = await getCollection('guides');

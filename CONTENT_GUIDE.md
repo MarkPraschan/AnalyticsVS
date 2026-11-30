@@ -12,20 +12,30 @@ Mirror Jake Ward’s “Anatomy of the Perfect Blog Post”:
 2. **Published and updated dates.** Set `publishedOn` (`YYYY-MM-DD`). The Learn template shows published + updated (file mtime via `getEntryUpdatedDate`). Do not hide dates.
 3. **Author byline.** Keep it generic: `Written by AnalyticsVS` (`SITE.author` in `src/lib/site.ts`). Do **not** add a human author, reviewer, co-founder, or “Personally tested” badge — Learn posts are often agent-written and no named person should be credited unless a human actually wrote the article.
 4. **One summary, then the article.** Do **not** stack four boxes (hook + quick answer + key takeaways + solution card). Pattern:
-   - **One-sentence hook** under the H1 (`answerUnderTitle`, kept to a single sentence — not a second verdict). `description` stays keyword-tight for the meta description.
-   - **One `#quick-answer` box** (`quickAnswer`): write 2–3 sentences at final length. Do **not** teaser-cut it. Add `keyTakeaways` as 3–5 short bullets of facts **not** already in those sentences. Speakable schema still uses `#quick-answer`.
+   - **Hook** under the H1 (`answerUnderTitle`: one or two plain sentences that tell the reader what the page helps them do). Not a second verdict. `description` stays keyword-tight for the meta description.
+   - **One `#quick-answer` box** (`quickAnswer`): write 2–3 full sentences at final length. Do **not** teaser-cut it. Add `keyTakeaways` as 3–5 short bullets of facts **not** already in those sentences. Speakable schema still uses `#quick-answer`.
    - **Pick card** (`heroCta`: `toolId`, `headline` as the one-line reason, `label`). Dense row (logo, name, reason, button) with `AffiliateDisclosure` under it. Optional `afterSection` places the card after that section id (used when the pick is conditional, e.g. Hotjar below the snapshot table). A compact copy stays in the desktop sidebar.
    - Comparison snapshots belong **right after** the summary and a short How to choose — not buried mid-article.
 5. **On this page.** Desktop rail is ~17rem. List only real sections (about 6–8): skip Quick answer, Key takeaways, Solution, Related*, Sources. Use short H2s (tool names; put qualifiers in the first sentence). Set `sections[].inToc` to `false` to hide extra H2s. Below `lg`, a non-sticky collapsed “On this page” disclosure sits under the hook. The TOC and compact CTA share one `lg:sticky lg:top-28` column (`max-h-[calc(100vh-8rem)]`); the TOC scrolls if needed. Below `lg` (1024px) sidebars stay in normal flow. The Learn sidebar remains `hidden lg:block`.
 6. **H1–H3 structure.** One H1 (`title`). Each `sections[]` item is an H2 — keep titles short (a name, not a slogan). Use `###` inside `content` markdown for H3s (`renderReviewMarkdown` supports that).
-7. **Short paragraphs.** Split on blank lines. Avoid walls of text.
-8. **Contextual internal links.** Link to existing `/compare/`, `/learn/`, `/tools/`, `/calculators/pricing/`, and `/benchmarks/` pages in the body — not only in a related-links dump.
-9. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
-10. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
-11. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
-12. **Evidence.** Every pricing or feature claim must link to a directory profile, comparison, benchmark, or a vendor URL **checked the day you write**. If you cannot verify it, leave it out.
+7. **Plain English.** Full sentences a non-expert understands. No fragment bullets, no em-dash chains, no unexplained jargon (if you write “overlay,” say “heatmap and recording script” first). Distill: each tool section leads with **who it is best for**, then **price**, then the **main limitation**. Decision guides (“If you only need…, use…”) beat slogan H2s. Cut redundancy. Keep every sourced fact.
+8. **Short paragraphs.** Split on blank lines. Avoid walls of text.
+9. **Contextual internal links.** Link to existing `/compare/`, `/learn/`, `/tools/`, `/calculators/pricing/`, and `/benchmarks/` pages in the body — not only in a related-links dump.
+10. **FAQ + schema.** If the page answers distinct questions, add `faq[]`. `LearnPostArticle` outputs FAQPage JSON-LD via `buildFaqSchema`.
+11. **Closing CTA.** `toolShortlist` + `toolShortlistHeading` (defaults to “Tools to consider”). Affiliate visit buttons already use `rel="sponsored"` and `AffiliateDisclosure`.
+12. **Original visual.** Add `featuredImage` under `public/learn/` (prefer ~1600px-wide 16:9 WebP or JPG under ~300KB) and set `featuredImageAlt` to a real description — never a blank alt on a unique illustration. Tables in markdown are supported.
+13. **Evidence.** Every pricing or feature claim must link to a directory profile, comparison, benchmark, or a vendor URL **checked the day you write**. If you cannot verify it, leave it out.
 
-Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to final length; `QuickAnswerCallout` does not trim it. Optional `answerUnderTitle` is the one-sentence hook under the H1 so the meta description can stay keyword-tight. Do not bring back a Key takeaways box or an in-body Solution card above the fold.
+Quick-answer box: `quickAnswer` (also used as speakable schema). Write it to final length; `QuickAnswerCallout` does not trim it. Optional `answerUnderTitle` is the hook under the H1 (one or two plain sentences) so the meta description can stay keyword-tight. Do not bring back a Key takeaways box or an in-body Solution card above the fold.
+
+### Writing rules (Learn copy)
+
+- Full sentences. A non-expert should understand the first sentence of every section without the rest of the article.
+- Decision-oriented summaries: “If you only need free heatmaps and recordings, use Microsoft Clarity.”
+- No em-dash chains. No fragment bullets in How to choose.
+- Do not use jargon like “overlay,” “SKU,” or “VoC” unless you immediately define it in plain words.
+- Tool sections: best-for, then price, then the main limitation, then sourced detail.
+- Keep every fact, price, date, and source link. Do not invent.
 
 ## `/learn/` articles
 
@@ -40,7 +50,7 @@ Schema: `src/content.config.ts` (`learn` and `guides`).
 
 ### Learn post fields that matter
 
-- `title`, `slug`, `description`, `seoTitle?`, `answerUnderTitle?` (one sentence under the H1)
+- `title`, `slug`, `description`, `seoTitle?`, `answerUnderTitle?` (one or two plain sentences under the H1)
 - `publishedOn`, `category` (`primers` / `how-to` / `concepts` / `performance` — labels in `src/lib/site.ts`)
 - `status`: `published` or `draft` (drafts are omitted from `getPublishedLearnPosts` and the sitemap)
 - `featuredImage?`, `quickAnswer?` (2–3 full sentences in `#quick-answer`), `faq[]`, `keyTakeaways[]` (3–5 bullets inside that same box), `heroCta?` (`afterSection?` to move the pick card)

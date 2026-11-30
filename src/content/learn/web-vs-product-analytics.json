@@ -7,13 +7,35 @@
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/web-vs-product-analytics.jpg",
-  "quickAnswer": "**Web analytics** answers how people find and browse your site: pages, referrers, campaigns, and light conversion goals. **Product analytics** answers what signed-in users do inside the product: activation, funnels, retention, and experiments. [Plausible](/tools/plausible/) and [Fathom](/tools/fathom/) are web-first. [PostHog](/tools/posthog/) is product-first. [GA4](/tools/google-analytics-4/) can span both with more setup and a heavier script.",
+  "quickAnswer": "Web analytics answers how people find and browse your site: pages, referrers, campaigns, and light conversion goals. Product analytics answers what signed-in users do inside the product: activation, funnels, retention, and experiments. Plausible and Fathom are web-first. PostHog is product-first. GA4 can span both with more setup and a heavier script.",
   "keyTakeaways": [
     "If your team asks which blog posts drive signup clicks, you need web analytics. If they ask what percent of workspaces invite a teammate in seven days, you need product analytics.",
-    "Lightweight web tags sit in our light script cluster on analytics script performance. PostHog's default web SDK is much heavier because it ships product capabilities.",
-    "PostHog Cloud includes 1 million events and 5,000 session recordings per month free. Fathom hosted starts at $15/month for 100k pageviews with a 7-day trial.",
+    "Lightweight web tags sit in our light script cluster on analytics script performance. PostHog’s default web SDK is much heavier because it ships product capabilities.",
+    "PostHog Cloud includes 1 million analytics events and 5,000 web recordings per month free. Fathom hosted starts at $15/month for 100k pageviews with a 7-day trial.",
     "Many teams run a light web tool on the marketing site and a product tool in the app instead of forcing one tag to do both jobs.",
-    "GA4 is $0 for standard use but needs more consent and configuration work than cookieless web tools."
+    "Standard GA4 is $0 but needs more consent and configuration work than cookieless web tools."
+  ],
+  "heroCta": {
+    "toolId": "fathom",
+    "headline": "Need web analytics, not an in-app SDK?",
+    "note": "If this week’s decisions are pages, referrers, and goals, Fathom is a cookieless hosted dashboard from $15/month at 100k pageviews. Use PostHog instead if the job is funnels, flags, and replay inside the app.",
+    "label": "Try Fathom",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "Pick a lane, then a tool",
+  "faq": [
+    {
+      "question": "What is the difference between web analytics and product analytics?",
+      "answer": "Web analytics answers how people find and browse public URLs: pages, referrers, campaigns, and light goals. Product analytics answers what signed-in users do in the app: activation, funnels, retention, feature flags, and experiments. The dashboards, data models, and script weights differ."
+    },
+    {
+      "question": "Can one tool do both web and product analytics?",
+      "answer": "Yes, with more setup. GA4 can span marketing and product with events, explorations, and Google’s ads stack. PostHog can sit on a marketing site, but the default web SDK is much heavier than a pageview-only tag. Many teams still run a light web tool on the brochure site and a product tool in the app."
+    },
+    {
+      "question": "Is PostHog a web analytics tool?",
+      "answer": "PostHog is product-first. It can capture pageviews, but the default web SDK ships funnels, flags, and replay capability, which shows up as ~144 KiB transfer and ~+1.29 s Slow 4G overhead on our recorded fixture. For marketing traffic only, Fathom, Plausible, Umami, or DataFast is usually the simpler tag."
+    }
   ],
   "relatedComparisons": [
     "posthog-vs-plausible",
@@ -54,35 +76,47 @@
       "label": "Pricing calculator"
     }
   ],
-  "sections": [
+  "toolShortlist": [
     {
-      "id": "how-to-choose",
-      "title": "How to choose",
-      "content": "List the three analytics decisions you make every week. Match those decisions to a lane before you buy software.\n\nIf the decisions are about traffic, referrers, campaigns, or top pages, use a **web-first** tool such as [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), or [DataFast](/tools/datafast/) for revenue by channel.\n\nIf the decisions are about activation, retention, funnels, feature flags, or experiments inside a logged-in app, use a **product-first** tool such as [PostHog](/tools/posthog/) or mature [GA4](/tools/google-analytics-4/) explorations.\n\nIf you need both, use two tools on purpose: a light tag on the marketing site and a heavier SDK in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you paste PostHog on a brochure homepage.\n\nIf you only need session replay and heatmaps on a few URLs, that is a third lane. Start with [Hotjar alternatives](/learn/hotjar-alternatives/). Heatmaps are not web analytics.",
-      "inToc": true
+      "toolId": "fathom",
+      "bestFor": "Marketing sites that want cookieless traffic stats. $15/month at 100k pageviews. Referred customers get $10 off their first invoice."
     },
+    {
+      "toolId": "datafast",
+      "bestFor": "Web analytics plus Stripe revenue by channel, without building that join in GA4 or PostHog."
+    },
+    {
+      "toolId": "posthog",
+      "bestFor": "In-app product analytics: funnels, retention, flags, and replay. 1M analytics events and 5,000 web recordings free every month."
+    },
+    {
+      "toolId": "google-analytics-4",
+      "bestFor": "Teams that need Google Ads, Search Console, or BigQuery and can live with a heavier script and consent work."
+    }
+  ],
+  "sections": [
     {
       "id": "two-jobs",
       "title": "Two jobs",
-      "content": "Web analytics and product analytics answer different questions with different dashboards.\n\n**Web analytics** shines on public URLs: how visitors arrived, which pages they read, and whether they hit a signup or pricing goal.\n\n**Product analytics** shines after login: whether users complete onboarding, return weekly, upgrade, or hit errors inside the app.\n\nUsing one tool for both is possible, but instrumentation, privacy review, and script weight all go up. Splitting lanes is often cheaper than pretending one tag is enough.",
+      "content": "Web analytics and product analytics answer different questions with different dashboards. Match the job before you paste a tag.\n\n**Web analytics** shines on public URLs: how visitors arrived, which pages they read, and whether they hit a signup or pricing goal. [Plausible](/tools/plausible/) and [Fathom](/tools/fathom/) are built for that lane.\n\n**Product analytics** shines after login: whether users complete onboarding, return weekly, upgrade, or hit errors inside the app. [PostHog](/tools/posthog/) is built for that lane. [GA4](/tools/google-analytics-4/) can span both with more setup and a heavier script.\n\nUsing one tool for both is possible, but instrumentation, privacy review, and script weight all go up. Splitting lanes is often cheaper than pretending one tag is enough. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you paste PostHog on a brochure homepage.",
       "inToc": true
     },
     {
       "id": "data-model",
       "title": "Data model",
-      "content": "Web tools optimize for **URLs, referrers, UTM campaigns, and goals** tied to pages.\n\nProduct tools optimize for **named events, user or account identity, funnels, retention, session replay, and feature flags**.\n\nSee [Pageviews vs Events](/learn/pageviews-vs-events/) for the vocabulary bridge and [What are analytics events](/learn/what-are-analytics-events/) for definitions.",
+      "content": "Web tools optimize for URLs, referrers, UTM campaigns, and goals tied to pages.\n\nProduct tools optimize for named events, user or account identity, funnels, retention, session replay, and feature flags.\n\nSee [Pageviews vs Events](/learn/pageviews-vs-events/) for the vocabulary bridge and [What are analytics events](/learn/what-are-analytics-events/) for definitions.",
       "inToc": true
     },
     {
       "id": "tool-fit",
       "title": "Tool fit",
-      "content": "| Lane | Typical questions | Tools on AnalyticsVS |\n|---|---|---|\n| Web / marketing | Top pages, referrers, campaign ROI on traffic | Plausible, Fathom, Umami, Ahrefs Web Analytics, DataFast (revenue) |\n| Product / app | Funnels, retention, flags, replay | PostHog, GA4 |\n| UX capture | Heatmaps, recordings, surveys | Hotjar, Microsoft Clarity, PostHog replay |\n\n[Matomo](/tools/matomo/) can stretch across web reporting and plugins, but it is not a PostHog replacement for product teams without extra setup.",
+      "content": "If you mainly want marketing traffic, these are the web-first tools we would look at first. If you mainly want in-app behavior, look at PostHog or mature GA4 instead.\n\n| Lane | Typical questions | Tools on AnalyticsVS |\n|---|---|---|\n| Web / marketing | Top pages, referrers, campaign ROI on traffic | Plausible, Fathom, Umami, Ahrefs Web Analytics, DataFast (revenue) |\n| Product / app | Funnels, retention, flags, replay | PostHog, GA4 |\n| UX capture | Heatmaps, recordings, surveys | Hotjar, Microsoft Clarity, PostHog replay |\n\n[Matomo](/tools/matomo/) can stretch across web reporting and plugins, but it is not a PostHog replacement for product teams without extra setup. Heatmaps are a third lane, not web analytics. Start with [Hotjar alternatives](/learn/hotjar-alternatives/) if you only need session replay and heatmaps on a few URLs.",
       "inToc": true
     },
     {
       "id": "cost-and-weight",
       "title": "Cost and script weight",
-      "content": "Lightweight web tags (Plausible, Fathom, DataFast default) sit in our light [script performance](/learn/analytics-script-performance/) cluster: roughly **+230–260 ms** added Slow 4G overhead on an empty fixture. PostHog's default web SDK lands around **+1.29 s** on the same test because it ships product capabilities.\n\nPrice units differ too. Web tools often bill **pageviews** or **events** on traffic. Product tools bill **event volume** and replay minutes. Fathom hosted starts at **$15/month** for **100k pageviews**: PostHog includes **1M events** and **5k recordings** per month free. GA4 is **$0** standard.\n\nCheck the [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on.",
+      "content": "Lightweight web tags (Plausible, Fathom, DataFast default) sit in our light [script performance](/learn/analytics-script-performance/) cluster: roughly **+230–260 ms** added Slow 4G overhead on an empty fixture. PostHog’s default web SDK lands around **+1.29 s** on the same test because it ships product capabilities.\n\nPrice units differ too. Web tools often bill pageviews or events on traffic. Product tools bill event volume and replay minutes.\n\nHosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} PostHog Cloud includes **1 million analytics events** and **5,000** web recordings free every month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}} The DataFast Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nCheck the [pricing calculator](/calculators/pricing/) with the unit your shortlist actually bills on.",
       "inToc": true
     },
     {
@@ -92,10 +126,10 @@
       "inToc": true
     },
     {
-      "id": "sources-checked",
-      "title": "Sources checked",
-      "content": "Script numbers come from AnalyticsVS benchmark reports linked on [analytics script performance](/learn/analytics-script-performance/). Pricing checked **November 30th, 2026**:\n\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/)",
-      "inToc": false
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "content": "List the three analytics decisions you make every week. Match those decisions to a lane before you buy software.\n\nIf the decisions are about traffic, referrers, campaigns, or top pages, a web-first tool such as Plausible, Fathom, or DataFast (for revenue by channel) is the simpler choice.\n\nIf the decisions are about activation, retention, funnels, feature flags, or experiments inside a logged-in app, PostHog or mature GA4 explorations is the better fit. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/).\n\nIf you need both, use two tools on purpose: a light tag on the marketing site and a heavier SDK in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you paste PostHog on a brochure homepage.\n\nIf you only need session replay and heatmaps on a few URLs, that is a third lane. Start with [Hotjar alternatives](/learn/hotjar-alternatives/).",
+      "inToc": true
     }
   ]
 }

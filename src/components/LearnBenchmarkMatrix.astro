@@ -26,12 +26,12 @@ const { rows } = Astro.props;
 ---
 
 <div class="table-scroll rounded-xl border border-border">
-  <table class="w-full min-w-[40rem] border-collapse text-left text-sm">
+  <table class="w-full min-w-[40rem] border-collapse bg-page text-left text-base">
     <caption class="sr-only">
       Recorded analytics script benchmarks sorted by transfer size
     </caption>
     <thead>
-      <tr class="border-b border-border bg-surface-raised text-xs uppercase tracking-wide text-muted">
+      <tr class="border-b border-border bg-surface-raised text-sm text-muted">
         <th scope="col" class="px-3 py-3 font-medium">Tool / install</th>
         <th scope="col" class="px-3 py-3 font-medium">Transfer</th>
         <th scope="col" class="px-3 py-3 font-medium">Decoded</th>

@@ -155,7 +155,7 @@ const hasAffiliateCtas =
 >
   {
     guide.data.featuredImage ? (
-      <header slot="header" class="learn-hero relative mb-6 overflow-hidden rounded-2xl border-4 border-white shadow-sm">
+      <header slot="header" class="learn-hero relative mb-6 overflow-hidden rounded-2xl border border-border">
         <img
           src={guide.data.featuredImage}
           alt={guide.data.featuredImageAlt ?? ''}
@@ -167,7 +167,7 @@ const hasAffiliateCtas =
         />
         <div class="learn-hero__scrim rounded-none absolute inset-0" aria-hidden="true" />
         <div class="relative max-w-xl px-5 py-6 sm:px-10 sm:py-8">
-          <div class="rounded-xl bg-base/95 p-5 shadow-sm sm:bg-transparent sm:p-0 sm:shadow-none">
+          <div class="rounded-xl bg-page/95 p-5 shadow-sm sm:bg-transparent sm:p-0 sm:shadow-none">
             <p class="label-mono text-gradient-secondary">Guides · Written by {SITE.author}</p>
             <h1 class="heading-lg mt-3 text-gradient-primary">{guide.data.title}</h1>
             <p class="page-intro mt-3">{titleHook}</p>

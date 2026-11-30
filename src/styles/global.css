@@ -1,37 +1,41 @@
 @import "tailwindcss";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
 
 @theme {
-  --color-void: #f7f8fc;
-  --color-base: #ffffff;
+  --color-void: #ffffff;
+  --color-page: #ffffff;
   --color-surface: #ffffff;
-  --color-surface-raised: #f1f4f9;
-  --color-border: #e2e8f0;
-  --color-border-bright: #cbd5e1;
-  --color-fg: #0f172a;
-  --color-muted: #475569;
+  --color-surface-raised: #f7f8fa;
+  --color-border: #e6e8eb;
+  --color-border-bright: #d4d7dc;
+  --color-fg: #111111;
+  --color-muted: #4b5563;
 
   --color-indigo: #5b21ff;
-  --color-indigo-dark: #4a18d9;
+  --color-indigo-dark: #3f14cc;
   --color-cyan: #00b8d4;
-  --color-mint: #059669;
+  --color-mint: #047857;
   --color-chartreuse: #65a30d;
   --color-bench-good: #047857;
   --color-bench-mid: #b45309;
   --color-bench-bad: #b91c1c;
 
-  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-heading: Inter, system-ui, -apple-system, sans-serif;
   --font-body: Inter, system-ui, -apple-system, sans-serif;
-  --font-mono: "Fira Code", ui-monospace, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 3rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.25rem;
 
   /* Squircle corners read tighter — bump each step one size up */
   --radius-xs: 0.25rem;
@@ -81,12 +85,19 @@
   }
 
   body {
-    @apply bg-void text-fg font-body text-base antialiased;
-    line-height: 1.6;
+    @apply bg-page text-fg font-body antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.68;
+  }
+
+  @media (min-width: 640px) {
+    body {
+      font-size: 1.1875rem;
+    }
   }
 
   tbody {
-    background-color: var(--color-base);
+    background-color: var(--color-page);
   }
 
   p {
@@ -97,8 +108,11 @@
   h2,
   h3,
   h4 {
-    @apply font-heading text-fg leading-tight;
+    @apply font-heading text-fg;
     font-variant-ligatures: none;
+    letter-spacing: -0.02em;
+    line-height: 1.18;
+    text-wrap: balance;
   }
 
   [id] {
@@ -106,7 +120,7 @@
   }
 
   a {
-    @apply text-indigo-dark underline decoration-indigo-dark/30 underline-offset-[0.2em] transition-colors hover:decoration-indigo-dark;
+    @apply text-indigo-dark underline decoration-indigo-dark/25 underline-offset-[0.18em] transition-colors hover:decoration-indigo-dark;
   }
 
   :focus {
@@ -132,12 +146,12 @@
 
 @layer components {
   .page-shell {
-    @apply mx-auto max-w-5xl px-4 py-10 sm:py-12;
+    @apply mx-auto max-w-5xl px-4 py-12 sm:py-16;
   }
 
   .skip-link {
     @apply sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:px-4 focus:py-3 focus:font-semibold focus:shadow-lg;
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
+    background: var(--color-indigo);
     color: white;
     text-decoration: none;
   }
@@ -151,47 +165,21 @@
   }
 
   .text-gradient-primary {
-    color: var(--color-indigo-dark);
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-
-  @supports not (background-clip: text) {
-    .text-gradient-primary {
-      -webkit-text-fill-color: unset;
-      color: var(--color-indigo-dark);
-    }
+    color: var(--color-fg);
+    background: none;
+    -webkit-text-fill-color: unset;
   }
 
   .text-gradient-secondary {
-    color: var(--color-mint);
-    background: linear-gradient(to bottom right in oklab, var(--color-mint), var(--color-chartreuse));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--color-muted);
+    background: none;
+    -webkit-text-fill-color: unset;
   }
 
-  @supports not (background-clip: text) {
-    .text-gradient-secondary {
-      -webkit-text-fill-color: unset;
-      color: var(--color-mint);
-    }
-  }
-
-  .border-gradient-primary {
-    border: 1px solid transparent;
-    background:
-      linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan)) border-box;
-  }
-
+  .border-gradient-primary,
   .border-gradient-secondary {
-    border: 1px solid transparent;
-    background:
-      linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-mint), var(--color-chartreuse)) border-box;
+    border: 1px solid var(--color-border);
+    background: var(--color-page);
   }
 
   .benchmark-badge {
@@ -366,7 +354,7 @@
   }
 
   .benchmark-load-chart__bar--with {
-    background: linear-gradient(to right in oklab, var(--color-indigo), var(--color-cyan));
+    background: var(--color-indigo);
   }
 
   .benchmark-load-chart__value {
@@ -451,7 +439,7 @@
   }
 
   .benchmark-scatter__halo {
-    fill: var(--color-base);
+    fill: var(--color-page);
     stroke: var(--color-border-bright);
     stroke-width: 1.5;
   }
@@ -481,7 +469,7 @@
   }
 
   .benchmark-scatter__tooltip {
-    @apply pointer-events-none absolute left-0 top-0 z-10 max-w-[16rem] rounded-lg border border-border bg-base px-3 py-2 text-xs shadow-md;
+    @apply pointer-events-none absolute left-0 top-0 z-10 max-w-[16rem] rounded-lg border border-border bg-page px-3 py-2 text-xs shadow-md;
   }
 
   .benchmark-scatter__tooltip strong {
@@ -501,18 +489,13 @@
   }
 
   .heading-xl {
-    @apply font-heading text-3xl font-extrabold tracking-tight leading-[1.05] sm:text-4xl lg:text-5xl;
+    @apply font-heading text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl;
+    line-height: 1.12;
   }
 
   .heading-lg {
-    @apply font-heading text-2xl font-bold tracking-tight leading-[1.3] sm:text-3xl sm:leading-[1.3];
-  }
-
-  .heading-lg.text-gradient-primary,
-  .heading-lg .text-gradient-primary {
-    display: inline-block;
-    overflow: visible;
-    padding-bottom: 0.1em;
+    @apply font-heading text-3xl font-bold tracking-tight sm:text-4xl;
+    line-height: 1.16;
   }
 
   .comparison-title__vs {
@@ -524,28 +507,30 @@
   }
 
   .prose-width {
-    max-width: 65ch;
+    max-width: 70ch;
   }
 
   .prose-content {
-    @apply max-w-none text-fg/90 leading-[1.7];
-    max-width: 65ch;
+    @apply max-w-none text-fg leading-[1.68];
+    max-width: 70ch;
 
     & h2 {
-      @apply mt-10 mb-4 text-2xl font-semibold leading-tight;
+      @apply mt-12 mb-4 text-2xl font-semibold;
+      line-height: 1.2;
     }
 
     & h3 {
-      @apply mt-8 mb-3 text-xl font-semibold leading-tight;
+      @apply mt-8 mb-3 text-xl font-semibold;
+      line-height: 1.25;
     }
 
     & p {
-      @apply mb-4;
+      @apply mb-5;
     }
 
     & ul,
     & ol {
-      @apply mb-4 ml-6 space-y-2;
+      @apply mb-5 ml-6 space-y-2.5;
     }
 
     & ul {
@@ -565,15 +550,15 @@
     }
 
     & table {
-      @apply mb-6 w-full border-collapse text-sm;
+      @apply mb-6 w-full border-collapse text-base;
     }
 
     & th {
-      @apply border border-border bg-surface-raised px-3 py-2 text-left font-semibold;
+      @apply border border-border bg-surface-raised px-3.5 py-2.5 text-left font-semibold text-fg;
     }
 
     & td {
-      @apply border border-border bg-base px-3 py-2;
+      @apply border border-border bg-page px-3.5 py-2.5;
     }
 
     & p:has(+ .article-table-wrap) {
@@ -610,22 +595,22 @@
   }
 
   .article-table-wrap td:first-child {
-    background: var(--color-base);
+    background: var(--color-page);
   }
 
   .data-table {
-    @apply w-full border-collapse text-sm;
+    @apply w-full border-collapse bg-page text-base;
 
     & caption {
       @apply mb-3 text-left font-mono text-xs text-muted;
     }
 
     & th {
-      @apply border border-border bg-surface-raised px-3 py-3 text-left font-mono text-xs font-medium uppercase tracking-wider text-muted;
+      @apply border border-border bg-surface-raised px-3.5 py-3 text-left font-medium text-fg;
     }
 
     & td {
-      @apply border border-border bg-base px-3 py-3;
+      @apply border border-border bg-page px-3.5 py-3;
     }
   }
 
@@ -667,9 +652,9 @@
   .pricing-calculator__slider {
     @apply mt-4 h-2.5 w-full cursor-pointer appearance-none rounded-full;
     background: linear-gradient(
-      to right in oklab,
+      to right,
       var(--color-indigo) 0%,
-      var(--color-cyan) var(--slider-progress, 0%),
+      var(--color-indigo) var(--slider-progress, 0%),
       var(--color-border) var(--slider-progress, 0%),
       var(--color-border) 100%
     );
@@ -681,7 +666,7 @@
 
   .pricing-calculator__slider::-webkit-slider-thumb {
     @apply -mt-1.5 h-5 w-5 appearance-none rounded-full border-2 border-white shadow-md;
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
+    background: var(--color-indigo);
   }
 
   .pricing-calculator__slider::-moz-range-track {
@@ -690,7 +675,7 @@
 
   .pricing-calculator__slider::-moz-range-thumb {
     @apply h-5 w-5 rounded-full border-2 border-white shadow-md;
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
+    background: var(--color-indigo);
   }
 
   .pricing-calculator__hint {
@@ -702,10 +687,10 @@
   }
 
   .pricing-table {
-    @apply w-full text-sm;
+    @apply w-full bg-page text-base;
 
     & thead th {
-      @apply border-0 border-b border-border bg-surface-raised/60 px-4 py-2.5 text-left text-sm font-medium text-muted;
+      @apply border-0 border-b border-border bg-surface-raised px-4 py-2.5 text-left text-sm font-medium text-muted;
     }
 
     & thead th:first-child,
@@ -757,7 +742,7 @@
   }
 
   .comparison-table th {
-    @apply !text-sm;
+    @apply !text-base;
   }
 
   .comparison-table td {
@@ -814,29 +799,28 @@
   }
 
   .btn-primary {
-    @apply inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold text-white no-underline shadow-md transition hover:brightness-105 active:scale-[0.98];
-    background: linear-gradient(to bottom right in oklab, var(--color-indigo), var(--color-cyan));
+    @apply inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold text-white no-underline transition hover:bg-indigo-dark active:scale-[0.98];
+    background: var(--color-indigo);
+    box-shadow: none;
   }
 
   .btn-secondary {
-    @apply inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-border-bright bg-base px-5 py-2.5 text-sm font-semibold text-fg no-underline transition hover:border-indigo/40 hover:bg-surface-raised;
+    @apply inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-border-bright bg-page px-5 py-2.5 text-sm font-semibold text-fg no-underline transition hover:border-indigo/40 hover:bg-surface-raised;
   }
 
   .card {
-    @apply rounded-xl border border-border bg-surface p-6 shadow-sm;
+    @apply rounded-xl border border-border bg-page p-6 shadow-none;
   }
 
   .card-interactive {
-    @apply block rounded-xl border border-border bg-surface p-6 no-underline shadow-sm transition hover:shadow-md;
+    @apply block rounded-xl border border-border bg-page p-6 no-underline shadow-none transition hover:border-indigo/35 hover:bg-surface-raised;
   }
 
   .card-interactive:hover,
   .card-interactive:focus-visible {
-    background:
-      linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-indigo) 60%, var(--color-cyan)) border-box;
-    border: 1px solid transparent;
-    box-shadow: 0 4px 14px color-mix(in oklab, var(--color-indigo) 12%, transparent);
+    background: var(--color-surface-raised);
+    border: 1px solid color-mix(in oklab, var(--color-indigo) 28%, var(--color-border));
+    box-shadow: none;
   }
 
   .nav-link {
@@ -848,11 +832,7 @@
   }
 
   .tag {
-    @apply inline-block rounded-md px-2.5 py-1 font-mono text-xs font-medium uppercase tracking-wider text-mint;
-    border: 1px solid transparent;
-    background:
-      linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-mint), var(--color-chartreuse)) border-box;
+    @apply inline-block rounded-md border border-border bg-surface-raised px-2.5 py-1 font-mono text-xs font-medium uppercase tracking-wider text-muted;
   }
 
   .label-mono {
@@ -860,7 +840,7 @@
   }
 
   .input-field {
-    @apply min-h-11 w-full rounded-lg border border-border bg-base px-3 py-2 font-mono text-sm text-fg transition sm:w-auto;
+    @apply min-h-11 w-full rounded-lg border border-border bg-page px-3 py-2 font-mono text-sm text-fg transition sm:w-auto;
   }
 
   .input-field:focus-visible {
@@ -869,24 +849,17 @@
   }
 
   .section-heading {
-    @apply font-heading text-2xl font-bold tracking-tight leading-tight sm:text-3xl;
+    @apply font-heading text-3xl font-bold tracking-tight sm:text-4xl;
+    line-height: 1.16;
   }
 
   .article-heading {
-    @apply mb-4 text-2xl font-semibold leading-tight;
+    @apply mb-4 text-2xl font-semibold;
+    line-height: 1.2;
   }
 
   .quick-answer-callout {
-    @apply rounded-xl p-4 shadow-sm sm:p-5;
-    border: 1px solid transparent;
-    background:
-      linear-gradient(
-        135deg in oklab,
-        color-mix(in oklab, var(--color-mint) 8%, var(--color-surface)) 0%,
-        color-mix(in oklab, var(--color-chartreuse) 12%, var(--color-surface)) 100%
-      )
-      padding-box,
-      linear-gradient(to bottom right in oklab, var(--color-mint) 70%, var(--color-chartreuse)) border-box;
+    @apply rounded-xl border border-border bg-surface-raised p-5 shadow-none sm:p-6;
   }
 
   .quick-answer-callout__header {
@@ -894,12 +867,11 @@
   }
 
   .quick-answer-callout__icon {
-    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-white shadow-sm;
-    background: linear-gradient(to bottom right in oklab, var(--color-mint), var(--color-chartreuse));
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-page text-indigo;
   }
 
   .quick-answer-callout__body {
-    @apply mt-2 max-w-none text-base leading-relaxed text-fg/90;
+    @apply mt-2 max-w-none text-base leading-[1.68] text-fg;
 
     & p {
       @apply mb-2 last:mb-0;
@@ -911,8 +883,8 @@
   }
 
   .quick-answer-facts {
-    @apply mt-3 list-disc pl-5 text-sm text-fg;
-    line-height: 1.5;
+    @apply mt-3 list-disc pl-5 text-base text-fg;
+    line-height: 1.6;
   }
 
   .quick-answer-facts li + li {
@@ -920,7 +892,7 @@
   }
 
   .article-solution-cta {
-    @apply mt-4 rounded-xl border border-border bg-base p-4 shadow-sm;
+    @apply mt-4 rounded-xl border border-border bg-page p-4 shadow-none;
   }
 
   .article-solution-cta--compact {
@@ -1015,7 +987,7 @@
   }
 
   .comparison-filter__chip {
-    @apply min-h-11 rounded-lg border border-border bg-base px-3.5 py-2 text-sm font-medium text-fg transition hover:border-indigo/40 hover:bg-surface-raised;
+    @apply min-h-11 rounded-lg border border-border bg-page px-3.5 py-2 text-sm font-medium text-fg transition hover:border-indigo/40 hover:bg-surface-raised;
   }
 
   .comparison-filter__chip.is-active {
@@ -1166,7 +1138,7 @@
     transform: translateX(-50%);
     border: 1px solid var(--color-border);
     border-radius: 0.5rem;
-    background: var(--color-base);
+    background: var(--color-page);
     padding: 0.625rem 0.75rem;
     text-align: left;
     font-size: 0.8125rem;
@@ -1206,7 +1178,7 @@
   }
 
   .review-figure {
-    @apply overflow-hidden rounded-xl border border-border bg-surface-raised;
+    @apply overflow-hidden rounded-xl border border-border bg-page;
   }
 
   .review-figure__image {
@@ -1278,28 +1250,20 @@
   }
 
   .page-section {
-    @apply mt-16 sm:mt-20;
+    @apply mt-20 sm:mt-24;
   }
 
   .page-intro {
-    @apply text-lg leading-relaxed text-muted;
-    max-width: 65ch;
+    @apply text-lg leading-[1.68] text-muted;
+    max-width: 70ch;
   }
 
   .gradient-rule {
-    @apply h-px w-full border-0;
-    background: linear-gradient(
-      to bottom right in oklab,
-      transparent,
-      var(--color-indigo) 20%,
-      var(--color-cyan) 50%,
-      var(--color-mint) 80%,
-      transparent
-    );
+    @apply h-px w-full border-0 bg-border;
   }
 
   .directory-card {
-    @apply flex h-full flex-col divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface shadow-sm transition hover:shadow-md;
+    @apply flex h-full flex-col divide-y divide-border overflow-hidden rounded-xl border border-border bg-page shadow-none transition hover:border-indigo/35;
   }
 
   .directory-card:hover {
@@ -1443,7 +1407,7 @@
   }
 
   .toc-list {
-    @apply space-y-1 text-left text-sm;
+    @apply space-y-1 text-left text-[0.9375rem];
   }
 
   .toc-link {
@@ -1455,7 +1419,7 @@
   }
 
   .toc-disclosure {
-    @apply mb-2 rounded-xl border border-border bg-base p-0 shadow-sm;
+    @apply mb-2 rounded-xl border border-border bg-page p-0 shadow-none;
   }
 
   .toc-disclosure__summary {
@@ -1467,7 +1431,7 @@
   }
 
   .faq-list {
-    @apply mt-4 divide-y divide-border rounded-xl border border-border bg-base;
+    @apply mt-4 divide-y divide-border rounded-xl border border-border bg-page;
   }
 
   .faq-item {
@@ -1475,11 +1439,11 @@
   }
 
   .faq-item__summary {
-    @apply flex min-h-11 cursor-pointer list-none items-center px-4 py-3 font-heading text-sm font-semibold text-fg [&::-webkit-details-marker]:hidden;
+    @apply flex min-h-11 cursor-pointer list-none items-center px-4 py-3 font-heading text-base font-semibold text-fg [&::-webkit-details-marker]:hidden;
   }
 
   .faq-item__answer {
-    @apply m-0 px-4 pb-3 text-sm leading-relaxed text-muted;
+    @apply m-0 px-4 pb-3 text-base leading-[1.65] text-muted;
   }
 
   .toc-link::before {
@@ -1499,11 +1463,11 @@
   }
 
   .toc-link-active::before {
-    background: linear-gradient(to bottom right in oklab, var(--color-mint), var(--color-chartreuse));
+    background: var(--color-indigo);
   }
 
   .profile-header {
-    @apply mb-10 rounded-xl border border-border bg-white p-6 shadow-sm sm:p-8;
+    @apply mb-10 rounded-xl border border-border bg-page p-6 shadow-none sm:p-8;
   }
 
   .profile-header__meta {

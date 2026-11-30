@@ -14,14 +14,14 @@ function isActive(match: string) {
 }
 ---
 
-<header class="sticky top-0 z-50 border-b border-border bg-base/90 backdrop-blur-xl">
+<header class="sticky top-0 z-50 border-b border-border bg-page">
   <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:py-4">
     <a href="/" class="group flex min-h-11 items-center gap-2 no-underline" aria-label="AnalyticsVS home">
       <span
-        class="gradient-primary flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-xs font-bold text-white"
+        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo text-xs font-bold text-white"
         aria-hidden="true">VS</span
       >
-      <span class="font-heading text-lg font-bold tracking-tight text-fg group-hover:text-gradient-primary"
+      <span class="font-heading text-lg font-bold tracking-tight text-fg group-hover:text-indigo-dark"
         >AnalyticsVS</span
       >
     </a>
@@ -46,7 +46,7 @@ function isActive(match: string) {
         Menu
       </summary>
       <nav
-        class="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-border bg-base p-2 shadow-lg"
+        class="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-border bg-page p-2 shadow-lg"
         aria-label="Mobile navigation"
       >
         {

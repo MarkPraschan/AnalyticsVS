@@ -7,13 +7,13 @@
   "category": "concepts",
   "status": "published",
   "featuredImage": "/learn/how-events-are-used.jpg",
-  "quickAnswer": "Teams use events to measure **funnels** (step completion), **retention** (return behavior), **revenue** (purchases tied to journeys), and **debugging** (what failed before support tickets). Pageview-only tools cover light goals. Product analytics tools cover multi-step funnels and cohort retention.",
+  "quickAnswer": "Teams use events to measure funnels, retention, revenue, and debugging. Pageview-only tools cover light goals such as a newsletter signup. Product analytics tools cover multi-step funnels and cohort retention once people sign in.",
   "keyTakeaways": [
     "A funnel is an ordered set of events. You care about drop-off between steps, not only landing-page traffic.",
-    "Retention needs stable identity and a clear active event. Web analytics returning-visitor stats answer a different question.",
+    "Retention needs stable identity and a clear active event. Returning-visitor stats in web analytics answer a different question.",
     "Indie SaaS often wants channel to paid customer via DataFast and Stripe. Marketplaces often want item-level purchase events in GA4 or PostHog.",
-    "Instrument the failure event before you add session replay. Replay is expensive in privacy and script weight.",
-    "PostHog includes 5,000 session recordings per month on the free Cloud allowance checked November 30th, 2026."
+    "Instrument the failure event before you add session replay. Replay costs privacy review and script weight.",
+    "PostHog Cloud includes 5,000 web recordings free every month on the same free allowance as 1 million analytics events."
   ],
   "relatedComparisons": [
     "google-analytics-vs-posthog",
@@ -27,7 +27,9 @@
     "datafast",
     "hotjar"
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "analytics-for-a-saas-startup"
+  ],
   "relatedLinks": [
     {
       "href": "/learn/what-are-analytics-events/",
@@ -50,47 +52,62 @@
       "label": "Stripe revenue attribution"
     }
   ],
+  "toolShortlistHeading": "Tools matched to the job",
+  "toolShortlist": [
+    {
+      "toolId": "posthog",
+      "bestFor": "Funnels, retention, and replay once users sign in. Cloud includes 1 million events and 5,000 recordings free every month."
+    },
+    {
+      "toolId": "datafast",
+      "bestFor": "Payment-linked events that answer which channel produced a paying customer."
+    },
+    {
+      "toolId": "hotjar",
+      "bestFor": "Heatmaps and recordings after a failure event or ticket proves you need to see the page, not only count it."
+    }
+  ],
   "sections": [
     {
-      "id": "if-you-are",
-      "title": "If you are…",
-      "content": "**If you are** optimizing a multi-step signup or onboarding flow, **build a funnel** from named events in PostHog or GA4.\n\n**If you are** asking whether users come back each week, **define an active event** and use retention reports in a product tool.\n\n**If you are** attributing Stripe revenue to marketing channels, **use payment-linked events** in DataFast rather than only pageviews.\n\n**If you are** explaining UX failures to support, **log a failure event first**, then add replay or heatmaps only where tickets prove you need video.\n\nNew to event names? Start with [what are analytics events](/learn/what-are-analytics-events/).",
+      "id": "how-teams-use-events",
+      "title": "How teams use events",
+      "content": "Once you have named events, the work is using them. Most teams ask four questions: where do people drop off, do they come back, did the visit become revenue, and what failed before a support ticket.\n\nNew to the vocabulary? Start with [what are analytics events](/learn/what-are-analytics-events/). Billing units and when pageviews are enough live in [pageviews vs events](/learn/pageviews-vs-events/).",
       "inToc": true
     },
     {
       "id": "funnels",
       "title": "Funnels",
-      "content": "A funnel is an ordered set of events: `signup_started` → `email_verified` → `project_created`. You care about drop-off between steps, not just landing-page traffic.\n\n**Best fit:** PostHog, mature GA4 explorations.\n\n**Light goals only:** Plausible or Fathom custom events. Useful for one conversion, weak for multi-step product funnels.",
+      "content": "A funnel is an ordered set of events: `signup_started` → `email_verified` → `project_created`. You care about drop-off between steps, not just landing-page traffic.\n\n[PostHog](/tools/posthog/) and mature GA4 explorations are the two we would look at first for multi-step signup or onboarding. Plausible and Fathom custom events are useful for one conversion and weak for a product funnel.\n\nSee [PostHog vs Plausible](/compare/posthog-vs-plausible/) if you are choosing that split.",
       "inToc": true
     },
     {
       "id": "retention",
       "title": "Retention",
-      "content": "Retention asks whether users come back and do the core action again. That requires **stable identity** and a clear active event.\n\nProduct analytics tools are built for this. Web analytics tools usually stop at returning visitors by cookie or cookieless approximation. That is a different question. See [cookieless analytics](/learn/cookieless-analytics/) for accuracy limits.",
+      "content": "Retention asks whether users come back and do the core action again. That requires stable identity and a clear active event.\n\nProduct analytics tools are built for this. Web analytics tools usually stop at returning visitors by cookie or a cookieless approximation. That is a different question. See [cookieless analytics](/learn/cookieless-analytics/) for accuracy limits.",
       "inToc": true
     },
     {
       "id": "revenue",
       "title": "Revenue",
-      "content": "Two common patterns:\n\n- **Ecommerce or purchase events** inside GA4 or PostHog when you control checkout instrumentation.\n- **Payment-provider attribution** such as DataFast plus Stripe that ties revenue to the visit that led to checkout.\n\nPick the pattern that matches how you sell. Indie SaaS often wants channel to paid customer. Marketplaces want item-level purchase events.\n\nSee [Stripe revenue attribution](/learn/stripe-revenue-attribution/) for the payment join. Compare [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
+      "content": "Two common patterns show up.\n\nEcommerce or purchase events inside GA4 or PostHog fit when you control checkout instrumentation. Payment-provider attribution such as [DataFast](/tools/datafast/) plus Stripe ties revenue to the visit that led to checkout.\n\nIndie SaaS often wants channel to paid customer. Marketplaces often want item-level purchase events. Pick the pattern that matches how you sell.\n\nThe DataFast Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} See [Stripe revenue attribution](/learn/stripe-revenue-attribution/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/).",
       "inToc": true
     },
     {
       "id": "debugging",
       "title": "Debugging",
-      "content": "Events tell you *that* something failed, for example `checkout_error`. Session replay and heatmaps help you see *why*. [Hotjar](/tools/hotjar/) and PostHog sit in that adjacent lane. They need heavier privacy and performance review.\n\nInstrument the failure event first. Add replay only where tickets prove you need video. PostHog bundles replay on the same project; Hotjar packages surveys next to heatmaps.",
+      "content": "Events tell you that something failed, for example `checkout_error`. Session replay and heatmaps help you see why. [Hotjar](/tools/hotjar/) and PostHog sit in that adjacent lane. They need heavier privacy and performance review.\n\nInstrument the failure event first. Add replay only where tickets prove you need video. PostHog Cloud includes **5,000 web recordings** free every month, with no card for the free tier.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}} Hotjar packages surveys next to heatmaps. See [Hotjar alternatives](/learn/hotjar-alternatives/).",
+      "inToc": true
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "content": "If you mainly want to optimize a multi-step signup or onboarding flow, build a funnel from named events in PostHog or GA4.\n\nIf you mainly want to know whether users come back each week, define an active event and use retention in a product tool.\n\nIf you mainly want to attribute Stripe revenue to marketing channels, use payment-linked events in DataFast rather than only pageviews.\n\nIf you mainly want to explain UX failures to support, log a failure event first, then add replay or heatmaps only where tickets prove you need video.",
       "inToc": true
     },
     {
       "id": "governance",
       "title": "Governance",
-      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nOn Fathom hosted, custom events count toward the pageview allowance. On PostHog, chatty autocapture can burn the free **1M events** monthly allowance.\n\nStart with [what are analytics events](/learn/what-are-analytics-events/). Billing units are explained in [pageviews vs events](/learn/pageviews-vs-events/).",
-      "inToc": true
-    },
-    {
-      "id": "sources-checked",
-      "title": "Sources checked",
-      "content": "Pricing checked **November 30th, 2026**:\n\n- [PostHog pricing](https://posthog.com/pricing) (1M events, 5k recordings/month free)\n- [Fathom pricing](https://usefathom.com/pricing) (events count as pageviews)\n- Directory profiles for [PostHog](/tools/posthog/), [GA4](/tools/google-analytics-4/), [DataFast](/tools/datafast/), [Hotjar](/tools/hotjar/)",
+      "content": "Every event has a cost: engineering time, quota, and dashboard trust. Prefer a short list of decision-grade events over autocapture of every click.\n\nOn hosted Fathom, custom events count toward the pageview allowance.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} On PostHog, chatty autocapture can burn the free **1 million analytics events** monthly allowance.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nStart with [what are analytics events](/learn/what-are-analytics-events/). Billing units are explained in [pageviews vs events](/learn/pageviews-vs-events/).",
       "inToc": false
     }
   ]

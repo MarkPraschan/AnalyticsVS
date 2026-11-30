@@ -3,17 +3,17 @@
   "slug": "analytics-for-a-saas-startup",
   "description": "A practical way for a SaaS startup to choose analytics: marketing site, product app, and revenue — without installing three tools on day one.",
   "answerUnderTitle": "Split analytics into three jobs: marketing site, product app, and revenue. Pick one tool per job instead of overloading a single install on day one.",
-  "quickAnswer": "Start with **[Plausible](/tools/plausible/)** or **[Fathom](/tools/fathom/)** on the marketing site for referrers and signup goals. Add **[PostHog](/tools/posthog/)** once logged-in users exist and you need named product events. Connect **[DataFast](/tools/datafast/)** or GA4 ecommerce when Stripe answers which channel produced paid customers. Keep **[GA4](/tools/google-analytics-4/)** only if Google Ads or Search attribution is weekly work.",
+  "quickAnswer": "Start with [Plausible](/tools/plausible/) or [Fathom](/tools/fathom/) on the marketing site for referrers and signup goals. Add [PostHog](/tools/posthog/) once logged-in users exist and you need named product events. Connect [DataFast](/tools/datafast/) or GA4 ecommerce when Stripe answers which channel produced paid customers. Keep [GA4](/tools/google-analytics-4/) only if Google Ads or Search attribution is weekly work.",
   "keyTakeaways": [
     "One tag cannot answer marketing, product, and revenue questions with equal depth. Most early teams overload GA4 and then trust none of the charts.",
-    "Plausible Starter is $9/month at 10k pageviews with a 30-day trial and no card. Fathom is $15/month at 100k pageviews with a 7-day trial, no free plan, and events count as pageviews.",
-    "PostHog Cloud includes 1 million events and 5,000 session recordings per month free (checked November 30th, 2026). Keep the product event list under ten until a chart changes a decision.",
-    "DataFast directory snapshot lists Starter at $9/month for 10k events with optional cookieless mode. It joins traffic to payments; it is not an in-app funnel tool.",
+    "Plausible Starter is $9/month at 10,000 pageviews with a 30-day trial and no card. Hosted Fathom is $15/month at 100,000 pageviews with a 7-day trial, no free plan, and events that count as pageviews.",
+    "PostHog Cloud includes 1 million analytics events and 5,000 session recordings free every month, with no card for the free tier. Keep the product event list under ten until a chart changes a decision.",
+    "The DataFast Starter plan is $9/month for 10,000 events with optional cookieless mode. It joins traffic to payments; it is not an in-app funnel tool.",
     "Heatmaps and recordings belong after a specific page fails, not on launch day. Pair Hotjar or PostHog replay with a traffic tag."
   ],
   "heroCta": {
     "toolId": "datafast",
-    "headline": "Best when revenue is the scoreboard",
+    "headline": "Want to see which channel made money?",
     "note": "DataFast is the fit when the weekly question is which blog post, ad, or campaign produced a paying customer. Pair it with Plausible or Fathom on the marketing site and PostHog in the app.",
     "label": "Try DataFast",
     "afterSection": "revenue"
@@ -68,7 +68,7 @@
     },
     {
       "toolId": "datafast",
-      "bestFor": "Channel-to-Stripe revenue attribution on the marketing site. Directory snapshot: Starter $9/month at 10k events."
+      "bestFor": "Channel-to-Stripe revenue attribution on the marketing site. Starter is $9/month at 10k events."
     },
     {
       "toolId": "google-analytics-4",
@@ -79,44 +79,38 @@
     {
       "id": "three-jobs",
       "title": "Three jobs, not one tool",
-      "content": "A SaaS startup usually has three different questions:\n\n1. **Marketing site**: Which page or channel brought the visit?\n2. **Product app**: Did the new account do the thing that predicts they stay?\n3. **Revenue**: Which channel produced paid customers?\n\nOne tool can cover more than one question. Most early teams still overload a single install and then trust none of the charts. This guide names a default pick for each job so you can add tools only when the previous layer leaves a gap.",
+      "content": "A SaaS startup usually has three different questions.\n\n1. **Marketing site**: Which page or channel brought the visit?\n2. **Product app**: Did the new account do the thing that predicts they stay?\n3. **Revenue**: Which channel produced paid customers?\n\nOne tool can cover more than one question. Most early teams still overload a single install and then trust none of the charts. This guide names a default pick for each job so you can add tools only when the previous layer leaves a gap.",
       "inToc": true
     },
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "Use the three-job frame before you buy.\n\nIf you only need marketing-site referrers and a signup goal on a homepage, docs, and pricing page, use **Plausible** or **Fathom**: Plausible wins the **$9 / 10k** entry. Fathom wins **many sites** on one bill at **$15 / 100k**.\n\nIf you need Google Ads or Search attribution every week, keep **GA4** on the marketing property. Still add a light tag if GA4's noise blocks decisions.\n\nIf people already sign in and you need fewer than ten named events such as signup completed, project created, or invite sent, add **PostHog** in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you put the product SDK on the marketing homepage.\n\nIf Stripe is the scoreboard and the question is which channel produced revenue, use **DataFast** payment attribution or a deliberate GA4 ecommerce setup. DataFast is not a replacement for in-app funnels. See [Stripe attribution](/learn/stripe-revenue-attribution/).\n\nSkip heatmaps until a specific URL has traffic and a layout problem. Then add Hotjar or PostHog replay beside the traffic tag, not instead of it.",
+      "content": "If you mainly need marketing-site referrers and a signup goal on a homepage, docs, and pricing page, Plausible or Fathom is the simpler choice. If the $9 entry at 10,000 pageviews matters, Plausible is the cheaper start. If you run several domains on one bill, Fathom is the simpler choice at $15 for 100,000 pageviews.\n\nIf you need Google Ads or Search attribution every week, keep GA4 on the marketing property. Still add a light tag if GA4's noise blocks decisions.\n\nIf people already sign in and you need fewer than ten named events such as signup completed, project created, or invite sent, add PostHog in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you put the product SDK on the marketing homepage.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice. DataFast is not a replacement for in-app funnels. See [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a specific URL has traffic and a layout problem, add Hotjar or PostHog replay beside the traffic tag, not instead of it.",
       "inToc": true
     },
     {
       "id": "marketing-site",
       "title": "Marketing site",
-      "content": "The marketing site job is pageviews, referrers, UTMs, and one or two goals such as signup clicked or demo booked.\n\n**Plausible** is best when script weight and the **$9/month at 10k pageviews** floor matter. [Plausible.io](https://plausible.io/) (checked **November 30th, 2026**) lists Starter **$9**, Growth **$14**, and Business **$19** on shared tiers. Trial is **30 days**, no card.\n\n**Fathom** is best when you run several marketing domains. [Fathom pricing](https://usefathom.com/pricing) (checked **November 30th, 2026**) starts at **$15/month for 100k pageviews** with **50 sites** included. There is **no free plan**. **Events count as pageviews.** Trial is **7 days**, card required.\n\n**GA4** is **$0** on the standard property and fits when Google Ads or Search Console is weekly work. Our recorded gtag weight is much heavier than Plausible or Fathom in [analytics script performance](/learn/analytics-script-performance/).\n\nThe main mistake is installing PostHog on the marketing homepage before you need product events. Keep the marketing tag light until accounts exist.",
+      "content": "The marketing site job is pageviews, referrers, UTMs, and one or two goals such as signup clicked or demo booked. These are the two hosted tags we would look at first.\n\n[Plausible](/tools/plausible/) is best when script weight and the $9 floor matter. Starter is **$9/month**, Growth is **$14/month**, and Business is **$19/month** at 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\n[Fathom Analytics](https://usefathom.com/ref/U4V5UE) is best when you run several marketing domains. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with 50 sites included and a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} There is no free hosted plan. Custom events count as pageviews. A card is required for the trial.\n\n[GA4](/tools/google-analytics-4/) is **$0** on the standard property and fits when Google Ads or Search Console is weekly work.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} Our recorded gtag weight is much heavier than Plausible or Fathom in [analytics script performance](/learn/analytics-script-performance/).\n\nUse PostHog later, in the app. The main mistake is installing PostHog on the marketing homepage before you need product events.",
       "inToc": true
     },
     {
       "id": "product",
       "title": "Product app",
-      "content": "Product analytics starts when logged-in users exist and you will act on funnels, not just pageviews.\n\n**PostHog** is built for named events, funnels, feature flags, and experiments. [PostHog pricing](https://posthog.com/pricing) (checked **November 30th, 2026**) includes **1 million analytics events** and **5,000 web session recordings** per month on the Cloud free allowance.\n\n**GA4** can log events too, with more reporting overhead and a heavier consent story.\n\nKeep the event list under ten until a chart changes a decision. See [what are analytics events](/learn/what-are-analytics-events/) and [pageviews vs events](/learn/pageviews-vs-events/).\n\nThe main limitation of skipping PostHog is that marketing tags will not tell you whether a new account invited a teammate or hit an activation milestone. Add product analytics only when that gap blocks roadmap calls.",
+      "content": "Product analytics starts when logged-in users exist and you will act on funnels, not just pageviews.\n\n[PostHog](/tools/posthog/) is built for named events, funnels, feature flags, and experiments. PostHog Cloud includes **1 million analytics events** and **5,000 web session recordings** free every month, with no card for the free tier.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nGA4 can log events too, with more reporting overhead and a heavier consent story. Keep the event list under ten until a chart changes a decision. See [what are analytics events](/learn/what-are-analytics-events/) and [pageviews vs events](/learn/pageviews-vs-events/).\n\nUse Plausible or Fathom instead on the public site. Marketing tags will not tell you whether a new account invited a teammate. Add product analytics only when that gap blocks roadmap calls. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/).",
       "inToc": true
     },
     {
       "id": "revenue",
       "title": "Revenue",
-      "content": "Revenue analytics matters when payments, not signups, are the metric leadership reviews.\n\n**DataFast** joins site traffic to **Stripe or similar** checkout metadata. The [homepage widget](https://datafa.st/#pricing) (opened **November 30th, 2026**) still lists Starter vs Growth packaging. Dollar amounts are not always static HTML. Our [directory snapshot](/tools/datafast/) lists Starter **$9/month at 10k events**: Default script uses cookies; [cookieless mode](https://datafa.st/docs/gdpr-cookieless-tracking) is optional with weaker multi-day attribution.\n\n**GA4** ecommerce can answer revenue questions when you already live in Google reports and will maintain the setup.\n\nCompare [Plausible vs DataFast](/compare/plausible-vs-datafast/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/). Price the stack in the [pricing calculator](/calculators/pricing/) before you add a third subscription.\n\nThe main limitation is overlap. DataFast does not replace PostHog for in-product funnels. Run both only when marketing attribution and product activation are both weekly decisions.",
+      "content": "Revenue analytics matters when payments, not signups, are the metric leadership reviews.\n\n[DataFast](https://datafa.st/?via=analyticsvs) is best when you want to join site traffic to Stripe or similar checkout metadata. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Starter includes 1 site, 1 member, and 3 years of retention. Default script uses cookies. [Cookieless mode](https://datafa.st/docs/gdpr-cookieless-tracking) is optional with weaker multi-day attribution; identifiers rotate about every 24 hours.\n\nGA4 ecommerce can answer revenue questions when you already live in Google reports and will maintain the setup.\n\nUse PostHog instead if the weekly question is in-app activation. DataFast does not replace PostHog for product funnels. Compare [Plausible vs DataFast](/compare/plausible-vs-datafast/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/). Price the stack in the [pricing calculator](/calculators/pricing/) before you add a third subscription.",
       "inToc": true
     },
     {
       "id": "default-stack",
       "title": "A default stack",
-      "content": "For the marketing site, use **Plausible** or **Fathom**. For the product app, add **PostHog** once people sign in. For revenue, use **DataFast** or **GA4** ecommerce when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings (Hotjar, or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
+      "content": "For the marketing site, use Plausible or Fathom. For the product app, add PostHog once people sign in. For revenue, use DataFast or GA4 ecommerce when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings (Hotjar, or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
       "inToc": true
-    },
-    {
-      "id": "sources-checked",
-      "title": "Sources checked November 30th, 2026",
-      "content": "- [Plausible homepage](https://plausible.io/)\n- [Fathom pricing](https://usefathom.com/pricing)\n- [PostHog pricing](https://posthog.com/pricing)\n- [DataFast homepage](https://datafa.st/#pricing)\n- [DataFast cookieless docs](https://datafa.st/docs/gdpr-cookieless-tracking)\n- Directory profiles for [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), [PostHog](/tools/posthog/), [DataFast](/tools/datafast/), [GA4](/tools/google-analytics-4/)",
-      "inToc": false
     }
   ],
   "faq": [

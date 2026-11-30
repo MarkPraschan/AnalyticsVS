@@ -5,7 +5,7 @@ import ComparisonTable from '../../components/ComparisonTable.astro';
 import QuickAnswerCallout from '../../components/QuickAnswerCallout.astro';
 import TryTheseToolsSection from '../../components/TryTheseToolsSection.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
-import BenchmarkCard from '../../components/BenchmarkCard.astro';
+import WhatWeMeasured from '../../components/WhatWeMeasured.astro';
 import ComparisonFitGrid from '../../components/comparisons/ComparisonFitGrid.astro';
 import ComparisonDimensions from '../../components/comparisons/ComparisonDimensions.astro';
 import ComparisonPricing from '../../components/comparisons/ComparisonPricing.astro';
@@ -17,7 +17,7 @@ import AlsoConsiderBox from '../../components/AlsoConsiderBox.astro';
 import AffiliateDisclosure from '../../components/AffiliateDisclosure.astro';
 import type { CollectionEntry } from 'astro:content';
 import type { ComparisonPageContext } from '../../lib/comparisons';
-import { getBenchmarksForComparison } from '../../lib/comparisons';
+import { loadMeasuredSection, insertMeasuredToc } from '../../lib/measured';
 import { getEntryUpdatedDate, getComparisonPageUpdatedDate } from '../../lib/contentDates';
 import { getToolReviewEntry } from '../../lib/reviews';
 import { renderReviewMarkdown } from '../../lib/markdown';
@@ -32,10 +32,10 @@ interface Props {
 
 const { comparison, context } = Astro.props;
 const tools = context.tools.map(({ tool }) => tool);
-const benchmarks = await getBenchmarksForComparison(comparison.data.tools);
+const measured = await loadMeasuredSection(comparison.data.tools);
 
 const editorialNotes = comparison.data.editorialNotes ?? [];
-const tocHeadings = [
+const tocHeadings = insertMeasuredToc([
   { depth: 2, slug: 'quick-answer', text: 'Quick answer' },
   ...editorialNotes.map((note) => ({
     depth: 2,
@@ -59,9 +59,6 @@ const tocHeadings = [
     : []),
   { depth: 2, slug: 'pricing', text: 'Pricing comparison' },
   { depth: 2, slug: 'setup', text: 'Setup & implementation' },
-  ...(benchmarks.length > 0
-    ? [{ depth: 2, slug: 'benchmarks', text: 'Performance benchmarks' }]
-    : []),
   { depth: 2, slug: 'limitations', text: 'Limitations compared' },
   { depth: 2, slug: 'bottom-line', text: 'Bottom line' },
   ...((comparison.data.alsoConsider?.length ?? 0) > 0
@@ -72,7 +69,7 @@ const tocHeadings = [
     ? [{ depth: 2, slug: 'related-reading', text: 'Related reading' }]
     : []),
   { depth: 2, slug: 'sources', text: 'Sources & review status' },
-];
+], Boolean(measured));
 
 const alsoConsiderTools = await getToolsByIds(
   (comparison.data.alsoConsider ?? []).map((item) => item.toolId),
@@ -160,6 +157,8 @@ const schema = [
         )
       }
 
+      {measured && <WhatWeMeasured model={measured} />}
+
       <ComparisonFitGrid tools={context.tools} />
 
       <section id="feature-comparison" class="mt-10">
@@ -172,19 +171,6 @@ const schema = [
       <ComparisonDimensions dimensions={context.dimensions} />
       <ComparisonPricing tools={context.tools} />
       <ComparisonSetup tools={context.tools} />
-
-      {
-        benchmarks.length > 0 && (
-          <section id="benchmarks" class="mt-10">
-            <h2 class="article-heading">Performance benchmarks</h2>
-            <div class="mt-4 space-y-4">
-              {benchmarks.map((benchmark) => (
-                <BenchmarkCard benchmark={benchmark} />
-              ))}
-            </div>
-          </section>
-        )
-      }
 
       <ComparisonLimitations tools={context.tools} />
       <ComparisonVerdict bottomLine={comparison.data.bottomLine} />

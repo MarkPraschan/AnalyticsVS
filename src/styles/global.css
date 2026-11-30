@@ -90,18 +90,18 @@
     line-height: 1.68;
   }
 
-  @media (min-width: 640px) {
-    body {
-      font-size: 1.1875rem;
-    }
-  }
-
   tbody {
     background-color: var(--color-page);
   }
 
   p {
-    text-wrap: pretty;
+    @apply text-slate-700 text-pretty;
+    font-size: 1.0625rem;
+    line-height: 1.68;
+  }
+
+  table {
+    font-size: 1rem;
   }
 
   h1,
@@ -511,7 +511,7 @@
   }
 
   .prose-content {
-    @apply max-w-none text-fg leading-[1.68];
+    @apply max-w-none leading-[1.68] text-slate-700;
     max-width: 70ch;
 
     & h2 {
@@ -550,7 +550,7 @@
     }
 
     & table {
-      @apply mb-6 w-full border-collapse text-base;
+      @apply mb-6 w-full border-collapse text-[1rem];
     }
 
     & th {
@@ -599,7 +599,7 @@
   }
 
   .data-table {
-    @apply w-full border-collapse bg-page text-base;
+    @apply w-full border-collapse bg-page text-[1rem];
 
     & caption {
       @apply mb-3 text-left font-mono text-xs text-muted;
@@ -687,7 +687,7 @@
   }
 
   .pricing-table {
-    @apply w-full bg-page text-base;
+    @apply w-full bg-page text-[1rem];
 
     & thead th {
       @apply border-0 border-b border-border bg-surface-raised px-4 py-2.5 text-left text-sm font-medium text-muted;
@@ -737,16 +737,16 @@
   }
 
   .comparison-table {
-    @apply w-full text-base;
+    @apply w-full text-[1rem];
     table-layout: auto;
   }
 
   .comparison-table th {
-    @apply !text-base;
+    @apply !text-[1rem];
   }
 
   .comparison-table td {
-    @apply text-base;
+    @apply text-[1rem];
   }
 
   .comparison-table__feature-col {
@@ -775,7 +775,7 @@
   }
 
   .comparison-table__feature-name {
-    @apply !bg-surface !font-body !text-base !font-medium !normal-case !tracking-normal !text-fg whitespace-nowrap;
+    @apply !bg-surface !font-body !text-[1rem] !font-medium !normal-case !tracking-normal !text-fg whitespace-nowrap;
   }
 
   .comparison-table__value {
@@ -1032,16 +1032,57 @@
     -webkit-font-smoothing: auto;
   }
 
-  .prose-content .fit-checklist {
-    @apply mb-4 ml-6 list-none space-y-2;
-
-    & > li {
-      @apply relative pl-1 text-pretty text-fg/90;
-    }
+  .fit-checklist {
+    @apply mb-4 ml-0 list-none space-y-2.5 p-0;
   }
 
-  .prose-content .fit-checklist__marker {
-    @apply absolute top-[0.2em] -left-6 w-6 text-center font-mono text-sm leading-none;
+  .fit-checklist > li {
+    @apply flex items-baseline gap-2.5 text-pretty text-fg/90;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+
+  .fit-checklist__marker {
+    flex: none;
+    width: 1.15em;
+    font-size: 1.25em;
+    line-height: 1;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .fit-checklist__subheading {
+    @apply mb-2 text-sm font-bold;
+  }
+
+  .fit-checklist__subheading--good {
+    @apply text-green-700;
+  }
+
+  .fit-checklist__subheading--bad {
+    @apply text-red-700;
+  }
+
+  .prose-content .fit-checklist {
+    @apply mb-4 ml-0 list-none;
+  }
+
+  .comparison-fit-panel,
+  .comparison-dimension__panel,
+  .tool-review-fit {
+    font-size: 0.9375rem;
+  }
+
+  .comparison-fit-panel .prose-content,
+  .comparison-dimension__panel .prose-content,
+  .tool-review-fit .prose-content {
+    font-size: inherit;
+  }
+
+  .comparison-fit-panel .prose-content p,
+  .comparison-dimension__panel .prose-content p,
+  .tool-review-fit .prose-content p {
+    font-size: inherit;
   }
   .feature-checklist {
     @apply mt-4 grid gap-2;

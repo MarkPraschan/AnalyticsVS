@@ -1,6 +1,6 @@
 {
   "title": "Google Analytics vs DataFast",
-  "description": "Google Analytics 4 vs DataFast. Compare free Google web analytics vs revenue attribution analytics for Stripe SaaS.",
+  "description": "Google Analytics 4 vs DataFast. This page compares free Google web analytics vs revenue attribution analytics for Stripe SaaS.",
   "tools": [
     "google-analytics-4",
     "datafast"

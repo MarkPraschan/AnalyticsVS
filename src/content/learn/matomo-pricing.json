@@ -8,7 +8,7 @@
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/matomo-pricing.webp",
-  "featuredImageAlt": "Pixel art of a price tag hanging from a cloud and a price tag hanging from a server rack.",
+  "featuredImageAlt": "Pixel art of an adventurer at a fork in the path between a glowing cloud data center and a cottage with its own server rack, each with a price tag.",
   "ogImage": "/learn/matomo-pricing-og.jpg",
   "quickAnswer": "Matomo Cloud is a paid hosted plan billed by monthly hits, starting at €22/month excluding tax ($26) for 50,000 hits, with hosting, updates, daily backups, and Cloud features included. On-Premise Community is free software you host yourself; premium plugins such as heatmaps and session recording are extra or bundled. If you only need cookieless traffic stats without running Matomo, hosted Fathom starts at $15/month for 100,000 pageviews.",
   "keyTakeaways": [

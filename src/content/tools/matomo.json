@@ -12,6 +12,10 @@
   },
   "relatedLinks": [
     {
+      "href": "/learn/matomo-pricing/",
+      "label": "Matomo pricing: Cloud vs On-Premise"
+    },
+    {
       "href": "/compare/fathom-vs-matomo/",
       "label": "Matomo vs Fathom"
     },
@@ -97,6 +101,6 @@
     "self_hosted": true,
     "open_source": true
   },
-  "seoTitle": "Matomo Review 2026: Cloud vs Self-Hosted, Hosting & Pricing",
-  "seoDescription": "Matomo Cloud vs On-Premise compared: hosting options, real costs, backups, GDPR controls and when self-hosting Matomo is worth the ops work in 2026."
+  "seoTitle": "Matomo Review 2026: Cloud vs On-Premise Features",
+  "seoDescription": "Matomo review: Cloud versus On-Premise features, GDPR and data ownership, backups, and when Fathom or Plausible is the simpler hosted alternative."
 }

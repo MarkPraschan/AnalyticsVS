@@ -20,6 +20,7 @@ function toToolReview(entry: ToolReviewEntry, slug: string): ToolReview {
     benchmarkNotes: entry.data.benchmarkNotes,
     benchmarkFigures: entry.data.benchmarkFigures ?? [],
     pricingNotes: entry.data.pricingNotes,
+    pricingSummary: entry.data.pricingSummary,
     limitations: entry.data.limitations,
     faq: entry.data.faq,
     sources: entry.data.sources,

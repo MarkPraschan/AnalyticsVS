@@ -34,9 +34,13 @@
   "relatedLinks": [
     {
       "href": "/learn/google-analytics-cost/",
-      "label": "Is Google Analytics free? GA4 and 360 cost"
+      "label": "Is Google Analytics free? GA4 cost"
+    },
+    {
+      "href": "/tools/google-analytics-360/",
+      "label": "Google Analytics 360 pricing"
     }
   ],
-  "seoTitle": "Google Analytics 4 Pricing 2026: Free GA4 vs GA4 360 Cost",
-  "seoDescription": "How much does Google Analytics cost? GA4 standard is free; GA4 360 is a sales contract. See the limits, hidden costs and when paying actually makes sense."
+  "seoTitle": "Google Analytics 4 Review 2026: Free GA4 Cost and Limits",
+  "seoDescription": "Is Google Analytics 4 free? Standard GA4 is $0. See published limits, hidden costs, and when free GA4 is enough. 360 pricing is on a separate page."
 }

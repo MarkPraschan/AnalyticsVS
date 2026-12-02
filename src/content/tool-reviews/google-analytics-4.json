@@ -31,7 +31,7 @@
       "id": "cost",
       "dimension": "other",
       "title": "Cost",
-      "content": "Cost-intent readers should start with [Is Google Analytics free?](/learn/google-analytics-cost/). This profile stays on product fit and setup.\n\nStandard Google Analytics 4 is **$0**. Google Analytics 360 is a custom annual contract through Google or a Sales Partner. Google publishes no list price.{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 17th, 2026.}}\n\nWhat 360 buys is higher limits and an SLA:\n\n| Limit | GA4 (standard) | Google Analytics 360 |\n|---|---|---|\n| Subscription | $0 | Custom annual contract; no public list price |\n| Event data retention (explorations) | 2 or 14 months; Large properties: 2 months | Up to 50 months |\n| Explore sampling | 10 million events per query | 1 billion events per query |\n| BigQuery daily export | 1 million events/day | Up to 20 billion events/day |\n| Data API quota | 200,000 tokens/day | 2 million tokens/day |\n| Key events | 30 | 50 |\n| Event-scoped custom dimensions | 50 per property | 125 per property |\n| Audiences | 100 | 400 |\n| Service level agreement | No | Yes |\n\nThe decision-relevant ceiling is **10 million events per query** in Explore on standard properties.{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 17th, 2026.}}\n\nHidden costs of free GA4 are consent-banner work in many GDPR regions, Tag Manager setup, analyst time, and BigQuery storage and query charges billed by Google Cloud if you export. Streaming BigQuery export adds $0.05 per gigabyte on the Google Cloud side.{{cite:Based on [Google](https://support.google.com/analytics/answer/9358801)'s documentation as of November 24th, 2026.}}\n\nMost sites never need 360. If you are shopping mainly to avoid consent banners, compare cookie-free tools like [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), or [Ahrefs Web Analytics](/tools/ahrefs/), or use our [pricing calculator](/calculators/pricing/)."
+      "content": "Cost-intent readers should start with [Is Google Analytics free?](/learn/google-analytics-cost/). This profile stays on product fit and setup.\n\nStandard Google Analytics 4 is **$0**. Google Analytics 360 is a custom annual contract with no public list price. [Google Analytics 360 pricing](/tools/google-analytics-360/) covers event billing, reseller quotes, SLAs, and what 360 adds over free GA4.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 2nd, 2026.}}\n\nThe decision-relevant free-tier ceiling is **10 million events per query** in Explore on standard properties.{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of December 2nd, 2026.}}\n\nHidden costs of free GA4 are consent-banner work in many GDPR regions, Tag Manager setup, analyst time, and BigQuery storage and query charges billed by Google Cloud if you export. Streaming BigQuery export adds $0.05 per gigabyte on the Google Cloud side.{{cite:Based on [Google](https://support.google.com/analytics/answer/9358801)'s documentation as of December 2nd, 2026.}}\n\nMost sites never need 360. If you are shopping mainly to avoid consent banners, compare cookie-free tools like [Plausible](/tools/plausible/), [Fathom](/tools/fathom/), or [Ahrefs Web Analytics](/tools/ahrefs/), or use our [pricing calculator](/calculators/pricing/)."
     },
     {
       "id": "privacy-compliance",
@@ -42,7 +42,7 @@
   ],
   "setupNotes": "Typical setup:\n\n1. Create a GA4 property and web data stream.\n2. Install gtag.js or deploy via Google Tag Manager.\n3. Configure key events (conversions) and link Google Ads if applicable.\n4. Set data retention, internal traffic filters, and consent defaults.\n5. Validate with DebugView before trusting reports.\n\nCommon pitfalls include duplicate tags inflating counts, missing Consent Mode in the EU, treating GA4 like Universal Analytics reports, and unbounded custom events without naming conventions.",
   "benchmarkNotes": "We recorded a Google Analytics 4 script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
-  "pricingNotes": "Standard GA4 is **$0** for typical site and app volumes. Google Analytics 360 is a custom annual contract through Google or a Sales Partner. Google publishes no list price.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 17th, 2026.}}\n\nPartner blogs sometimes cite about $50,000 a year.{{cite:Based on partner blog estimates; Google does not publish a price.}} Treat it as a rumor until you have a quote.\n\nHidden costs include Tag Manager and consulting time, BigQuery storage and query bills, and compliance tooling. At low traffic, GA4 wins on subscription price versus any paid privacy tool. At high traffic, the standard tier is still $0, but sampling, export, and ops complexity grow.\n\nUse our [pricing calculator](/calculators/pricing/) to compare GA4 ($0) against paid alternatives at your pageview level. For the full cost walkthrough, see [Is Google Analytics free?](/learn/google-analytics-cost/).",
+  "pricingNotes": "Standard GA4 is **$0** for typical site and app volumes. Google Analytics 360 is a custom annual contract through Google or a Sales Partner. Google publishes no list price.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 2nd, 2026.}}\n\n[Google Analytics 360 pricing](/tools/google-analytics-360/) is the page for event billing, reseller quotes, and what 360 includes over free GA4.\n\nHidden costs include Tag Manager and consulting time, BigQuery storage and query bills, and compliance tooling. At low traffic, GA4 wins on subscription price versus any paid privacy tool. At high traffic, the standard tier is still $0, but sampling, export, and ops complexity grow.\n\nUse our [pricing calculator](/calculators/pricing/) to compare GA4 ($0) against paid alternatives at your pageview level. For the free-tier walkthrough, see [Is Google Analytics free?](/learn/google-analytics-cost/).",
   "limitations": [
     "The learning curve is steep versus Plausible or Fathom. Reports are powerful but not simple.",
     "Privacy and EU transfer concerns push some teams to Matomo or EU-hosted tools.",
@@ -53,7 +53,7 @@
   "faq": [
     {
       "question": "Is GA4 still free?",
-      "answer": "Yes. The standard GA4 property has no subscription fee for typical site and app volumes. Google Analytics 360 is a separate paid enterprise product."
+      "answer": "Yes. The standard GA4 property has no subscription fee for typical site and app volumes. Google Analytics 360 is a separate paid enterprise product with no public list price."
     },
     {
       "question": "GA4 vs Universal Analytics: what changed?",
@@ -69,7 +69,7 @@
     },
     {
       "question": "How much does Google Analytics 360 cost?",
-      "answer": "Google Analytics 360 is sold as a custom annual contract through Google or a Sales Partner, and Google does not publish a list price. It mainly buys higher limits, for example up to 50 months of event data retention versus 14, Explore sampling at 1 billion events per query versus 10 million, and up to 20 billion daily BigQuery export events versus 1 million, plus an SLA."
+      "answer": "Google does not publish a list price. 360 is a custom annual contract. Our Google Analytics 360 pricing page covers event billing, reseller quotes, and the limits you get over free GA4."
     },
     {
       "question": "What are the limits of free GA4?",
@@ -105,17 +105,22 @@
     {
       "label": "BigQuery export",
       "url": "https://support.google.com/analytics/answer/9358801",
-      "checkedOn": "2026-11-24"
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "GA4 360 feature limits",
       "url": "https://support.google.com/analytics/answer/11202874",
-      "checkedOn": "2026-11-17"
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "GA4 data retention",
       "url": "https://support.google.com/analytics/answer/7667196",
-      "checkedOn": "2026-11-17"
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Google Marketing Platform billing (360 event fees)",
+      "url": "https://support.google.com/marketingplatform/answer/9013858",
+      "checkedOn": "2026-12-02"
     }
   ]
 }

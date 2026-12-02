@@ -17,7 +17,7 @@ const { tools } = Astro.props;
       tools.map(({ tool, review }) => (
         <div class="comparison-pricing-panel">
           <h3 class="font-heading text-lg font-semibold text-fg">{tool.data.name}</h3>
-          <div class="prose-content review-prose mt-3" set:html={renderReviewMarkdown(review.pricingNotes)} />
+          <div class="prose-content review-prose mt-3" set:html={renderReviewMarkdown(review.pricingSummary ?? review.pricingNotes)} />
           <div class="mt-4">
             <PricingTable tool={tool} />
           </div>

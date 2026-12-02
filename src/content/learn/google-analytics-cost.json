@@ -1,8 +1,8 @@
 {
-  "title": "Is Google Analytics free? What GA4 and GA 360 actually cost",
+  "title": "Is Google Analytics free? What GA4 actually costs",
   "slug": "google-analytics-cost",
   "description": "Is Google Analytics free? Standard GA4 is $0; Google Analytics 360 is a custom contract. Hidden costs, limits, and cheaper paid alternatives.",
-  "seoTitle": "Is Google Analytics Free? GA4 and GA 360 Pricing (2026)",
+  "seoTitle": "Is Google Analytics Free? GA4 Cost Explained (2026)",
   "answerUnderTitle": "Standard Google Analytics 4 does not charge a subscription. The real bill is consent work, setup time, optional BigQuery, and a custom 360 contract if you outgrow the free ceilings.",
   "publishedOn": "2026-11-17",
   "category": "primers",
@@ -15,7 +15,7 @@
     "Standard properties show billable volume of zero in Google Marketing Platform usage reports.",
     "Explore sampling on standard GA4 starts above 10 million events per query; 360 raises that to 1 billion.",
     "Daily BigQuery export on standard GA4 is capped at 1 million events per day.",
-    "360 billing is a base fee that includes the first 25 million monthly events, then tiered per-event fees. Preview rates in Marketing Platform are not contractual.",
+    "360 has no public list price; event billing and reseller quotes live on the Google Analytics 360 pricing page.",
     "If GA4 feels like overkill, Fathom (from $15/month at 100k pageviews) and DataFast (Starter $9/month at 10k events) are the two paid alternatives we would look at first."
   ],
   "heroCta": {
@@ -33,11 +33,11 @@
     },
     {
       "question": "How much does Google Analytics 360 cost?",
-      "answer": "Google does not publish a list price. Official billing docs describe a fixed base fee that includes the first 25 million monthly events, then a variable per-event fee that falls as volume rises. Preview rates in Google Marketing Platform are not contractual and can vary by market. Get a quote from Google or a Sales Partner."
+      "answer": "Google does not publish a list price. 360 is a custom annual contract billed on event volume. The full Google Analytics 360 pricing page on this site covers what Google publishes, reseller quotes, and what 360 includes over free GA4."
     },
     {
       "question": "What is Google Analytics 360 pricing based on?",
-      "answer": "Billable events on 360 properties. Google bills all collected events except user engagement, spam, and hidden system events. Roll-up properties add extra processing charges: Google documents roll-up events at half the source-event cost, subject to your contract."
+      "answer": "Billable events on 360 properties, not pageviews. Google publishes the billing shape, not the dollar rates. The Google Analytics 360 pricing page on this site covers event volume, subproperties, roll-ups, and reseller quotes."
     },
     {
       "question": "Does free GA4 start charging after a traffic limit?",
@@ -97,7 +97,7 @@
     },
     {
       "href": "/tools/google-analytics-360/",
-      "label": "Google Analytics 360 profile"
+      "label": "Google Analytics 360 pricing"
     },
     {
       "href": "/learn/cookieless-analytics/",
@@ -126,7 +126,7 @@
     {
       "id": "is-google-analytics-free",
       "title": "Is it free?",
-      "content": "Yes. The product most teams mean by Google Analytics is a standard Google Analytics 4 property. Google’s 360 docs call these standard properties, and they have zero billable hit volume in Google Marketing Platform usage reports.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} You can run GA4 on a business site without buying [Google Analytics 360](/tools/google-analytics-360/). Growing traffic does not automatically open a GA4 subscription invoice.\n\nThat is the software answer. Standard GA4 is free to subscribe to. It is not free to operate, and it is not unlimited.\n\nA standard property still includes event-based measurement, Google Ads linking, Search Console, Looker Studio, and [BigQuery export](https://support.google.com/analytics/answer/9358801) inside published ceilings. It does not include an SLA, unsampled explorations at huge volume, or unlimited daily BigQuery export. Limits live in our [GA4 vs Google Analytics 360](/compare/google-analytics-4-vs-google-analytics-360/) comparison.",
+      "content": "Yes. The product most teams mean by Google Analytics is a standard Google Analytics 4 property. Google’s 360 docs call these standard properties, and they have zero billable hit volume in Google Marketing Platform usage reports.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} You can run GA4 on a business site without buying 360. [Google Analytics 360 pricing](/tools/google-analytics-360/) is the page for that contract. Growing traffic does not automatically open a GA4 subscription invoice.\n\nThat is the software answer. Standard GA4 is free to subscribe to. It is not free to operate, and it is not unlimited.\n\nA standard property still includes event-based measurement, Google Ads linking, Search Console, Looker Studio, and [BigQuery export](https://support.google.com/analytics/answer/9358801) inside published ceilings. It does not include an SLA, unsampled explorations at huge volume, or unlimited daily BigQuery export. Limits live in our [GA4 vs Google Analytics 360](/compare/google-analytics-4-vs-google-analytics-360/) comparison.",
       "inToc": true
     },
     {
@@ -138,13 +138,13 @@
     {
       "id": "ga4-vs-360-limits",
       "title": "Free-tier limits",
-      "content": "Google does not publish a pageview cap that turns free GA4 into a paid plan. What bites is sampling, export, API quota, and retention. If you hit these weekly, you are in a 360 conversation. If you rarely hit them, stay on free GA4.\n\nThe decision-relevant ceiling is **10 million events per query** in Explore on standard properties (1 billion on 360).{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 30th, 2026.}}\n\n### Standard vs 360\n\n| Limit | GA4 (standard) | Google Analytics 360 |\n|---|---|---|\n| Subscription | $0 (billable volume = 0) | Custom annual contract; no public list price |\n| 360 billing unit | n/a | Base fee includes first 25M events/month, then tiered per-event fees |\n| Event data retention (explorations) | 2 or 14 months; Large properties: 2 months | Up to 50 months; XL: 2 months |\n| Explore sampling | 10M events per query | 1B events per query |\n| Unsampled explorations | Not available | 20K daily unsampled tokens; 5K max per query |\n| BigQuery daily export | 1M events/day | Up to 20B events/day |\n| BigQuery streaming export | Unlimited volume; Cloud ingest fees apply | Same |\n| Data API quota | 200,000 tokens/day | 2M tokens/day |\n| Key events | 30 | 50 |\n| Event-scoped custom dimensions | 50 per property | 125 per property |\n| Audiences | 100 | 400 |\n| Service level agreement | No | Yes, once the account is on a 360 contract |\n\nOur [pricing calculator](/calculators/pricing/) uses a 10 million pageview heuristic for GA4 that Google does not publish as a subscription trigger. Treat that row as a planning aid, not a Google invoice.",
+      "content": "Google does not publish a pageview cap that turns free GA4 into a paid plan. What bites is sampling, export, API quota, and retention. If you hit these weekly, you are in a 360 conversation. If you rarely hit them, stay on free GA4.\n\nThe decision-relevant ceiling is **10 million events per query** in Explore on standard properties (1 billion on 360).{{cite:Based on [Google](https://support.google.com/analytics/answer/11202874)'s documentation as of November 30th, 2026.}}\n\n### Standard vs 360\n\n| Limit | GA4 (standard) | Google Analytics 360 |\n|---|---|---|\n| Subscription | $0 (billable volume = 0) | Custom annual contract; no public list price |\n| Event data retention (explorations) | 2 or 14 months; Large and XL properties: 2 months | Up to 50 months; XL: 2 months |\n| Explore sampling | 10M events per query | 1B events per query |\n| Unsampled explorations | Not available | 20K daily unsampled tokens; 5K max per query |\n| BigQuery daily export | 1M events/day | Up to 20B events/day |\n| BigQuery streaming export | Unlimited volume; Cloud ingest fees apply | Same |\n| Data API quota | 200,000 tokens/day | 2M tokens/day |\n| Key events | 30 | 50 |\n| Event-scoped custom dimensions | 50 per property | 125 per property |\n| Audiences | 100 | 400 |\n| Service level agreement | No | Yes, once the account is on a 360 contract |\n\nContract dollars and event billing are on [Google Analytics 360 pricing](/tools/google-analytics-360/). Our [pricing calculator](/calculators/pricing/) uses a 10 million pageview heuristic for GA4 that Google does not publish as a subscription trigger. Treat that row as a planning aid, not a Google invoice.",
       "inToc": true
     },
     {
       "id": "google-analytics-360-pricing",
       "title": "Google Analytics 360",
-      "content": "Google Analytics 360 is best when you have already hit the free ceilings and need unsampled explorations, much higher BigQuery export, longer retention, or a contractual SLA. Use free GA4 instead if those rows in the table are still theoretical.\n\nGoogle publishes **no list price**. 360 is sold as an annual contract through Google or a Sales Partner. Official billing docs describe a fixed base fee that includes the first 25 million events per month, then a variable per-event fee that falls as volume rises.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nBigQuery storage and queries stay on a separate Google Cloud bill.\n\nPartner blogs sometimes cite about $50,000 a year.{{cite:Based on partner blog estimates; Google does not publish a price.}} Treat it as a rumor until you have a quote, and do not budget from retired Universal Analytics 360 prices.\n\nDo not buy 360 to fix privacy. 360 is still Google Analytics with cookies and Google infrastructure. You are buying higher limits on the same event model.",
+      "content": "Google Analytics 360 has **no published list price**. It is a custom annual contract billed on event volume. [Google Analytics 360 pricing](/tools/google-analytics-360/) covers what Google publishes, reseller quotes, SLAs, BigQuery export, and subproperties.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 2nd, 2026.}}\n\nDo not buy 360 to fix privacy. 360 is still Google Analytics with cookies and Google infrastructure.",
       "inToc": true
     },
     {
@@ -156,7 +156,7 @@
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, and your reports still look complete, stay on free GA4. Our [Google Analytics 4](/tools/google-analytics-4/) profile covers the limits.\n\nIf explorations look incomplete because traffic is huge, daily exports are getting cut off, older event data disappears too soon, or you need a written uptime promise, get a 360 quote. Limits and when to upgrade are in [GA4 vs Google Analytics 360](/compare/google-analytics-4-vs-google-analytics-360/).\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, Fathom is the simpler paid choice. See our [GA4 vs Fathom](/compare/google-analytics-vs-fathom/) comparison.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice. See our [GA4 vs DataFast](/compare/google-analytics-vs-datafast/) comparison.\n\nIf cookie banners are why you are shopping, switch to a privacy-first tool. Do not buy 360 to fix privacy.",
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, and your reports still look complete, stay on free GA4. Our [Google Analytics 4](/tools/google-analytics-4/) profile covers the limits.\n\nIf explorations look incomplete because traffic is huge, daily exports are getting cut off, older event data disappears too soon, or you need a written uptime promise, get a 360 quote. [Google Analytics 360 pricing](/tools/google-analytics-360/) covers the contract. Limits and when to upgrade are in [GA4 vs Google Analytics 360](/compare/google-analytics-4-vs-google-analytics-360/).\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, Fathom is the simpler paid choice. See our [GA4 vs Fathom](/compare/google-analytics-vs-fathom/) comparison.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice. See our [GA4 vs DataFast](/compare/google-analytics-vs-datafast/) comparison.\n\nIf cookie banners are why you are shopping, switch to a privacy-first tool. Do not buy 360 to fix privacy.",
       "inToc": true
     }
   ]

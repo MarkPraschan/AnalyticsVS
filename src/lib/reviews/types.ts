@@ -39,6 +39,7 @@ export interface ToolReview {
   benchmarkNotes?: string;
   benchmarkFigures: ToolReviewFigure[];
   pricingNotes: string;
+  pricingSummary?: string;
   limitations: string[];
   faq: ToolReviewFaq[];
   sources: ToolReviewSource[];

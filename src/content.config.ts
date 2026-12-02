@@ -269,6 +269,8 @@ const toolReviews = defineCollection({
     benchmarkNotes: z.string().optional(),
     benchmarkFigures: z.array(toolReviewFigureSchema).default([]),
     pricingNotes: z.string(),
+    /** Optional short pricing copy for comparison pages. Tool profiles still use pricingNotes. */
+    pricingSummary: z.string().optional(),
     limitations: z.array(z.string()),
     faq: z.array(faqSchema),
     sources: z.array(toolReviewSourceSchema),

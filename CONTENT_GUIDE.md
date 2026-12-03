@@ -173,7 +173,7 @@ npm run preview
 
 ## Suggested next article ideas
 
-Already shipped (do not rewrite as “new”): cookieless analytics, script performance, events primers + per-tool setup, pageviews vs events, web vs product analytics, privacy-first tools, GA4 GDPR alternatives, SaaS startup chooser, website heatmaps, Hotjar alternatives, Stripe revenue attribution, best analytics for a blog, Google Analytics cost, self-hosted web analytics (also covers open-source web analytics intent), and the comparison pairs under `src/content/comparisons/`.
+Already shipped (do not rewrite as “new”): cookieless analytics, script performance, events primers + per-tool setup, pageviews vs events, web vs product analytics, privacy-first tools, GA4 GDPR alternatives, SaaS startup chooser, website heatmaps, Hotjar alternatives, Hotjar pricing, Matomo pricing, Fathom pricing, Stripe revenue attribution, best analytics for a blog, Google Analytics cost, self-hosted web analytics (also covers open-source web analytics intent), and the comparison pairs under `src/content/comparisons/`.
 
 Ranked by likely value; none of these have a dedicated page yet.
 

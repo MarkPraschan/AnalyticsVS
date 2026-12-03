@@ -78,6 +78,10 @@
       "label": "Is Google Analytics free? GA4 and 360 cost"
     },
     {
+      "href": "/learn/fathom-pricing/",
+      "label": "Fathom pricing"
+    },
+    {
       "href": "/tools/fathom/",
       "label": "Fathom Analytics profile"
     },
@@ -121,7 +125,7 @@
       "id": "how-to-switch",
       "title": "How to switch",
       "inToc": true,
-      "content": "To migrate Google Analytics to Fathom, keep GA4 running, add the Fathom embed, import supported GA4 history, recreate a few conversions, then remove Google tags when the overlap looks trustworthy.{{cite:Based on [Fathom](https://usefathom.com/docs/how-tos/switch-from-google-analytics)'s documentation as of November 30th, 2026.}}\n\n1. Create a Fathom site and paste the embed. Leave GA4 in place.\n2. Confirm live pageviews in Fathom realtime.\n3. Import the GA4 property from Site settings → More → Imports.\n4. Recreate the conversions you still need with `fathom.trackEvent`.\n5. Compare both dashboards for a few days.\n6. Remove gtag or Google Tag Manager tags that fire GA, unless you keep GA4 for ads.\n\nHosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial. A card is required. Every plan includes the Google Analytics importer.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} See our [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) comparison. [Is Google Analytics free?](/learn/google-analytics-cost/) covers what staying on GA4 actually costs."
+      "content": "To migrate Google Analytics to Fathom, keep GA4 running, add the Fathom embed, import supported GA4 history, recreate a few conversions, then remove Google tags when the overlap looks trustworthy.{{cite:Based on [Fathom](https://usefathom.com/docs/how-tos/switch-from-google-analytics)'s documentation as of November 30th, 2026.}}\n\n1. Create a Fathom site and paste the embed. Leave GA4 in place.\n2. Confirm live pageviews in Fathom realtime.\n3. Import the GA4 property from Site settings → More → Imports.\n4. Recreate the conversions you still need with `fathom.trackEvent`.\n5. Compare both dashboards for a few days.\n6. Remove gtag or Google Tag Manager tags that fire GA, unless you keep GA4 for ads.\n\nHosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial. A card is required. Every plan includes the Google Analytics importer.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}} [Fathom pricing](/learn/fathom-pricing/) walks every pageview band. See our [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) comparison. [Is Google Analytics free?](/learn/google-analytics-cost/) covers what staying on GA4 actually costs."
     },
     {
       "id": "what-to-check-before-you-switch",

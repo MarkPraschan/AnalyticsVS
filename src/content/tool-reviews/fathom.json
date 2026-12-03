@@ -32,7 +32,7 @@
       "id": "deployment",
       "title": "Hosted vs Fathom Lite",
       "dimension": "deployment",
-      "content": "Fathom sells two related products under one brand.\n\n1. **Fathom Analytics** is hosted SaaS. It starts at **$15/month** for 100,000 pageviews. Fathom handles infrastructure and support for the managed product.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 19th, 2026.}}\n2. **Fathom Lite** is free, self-hosted software you install on your own servers. There is no vendor support, fewer metrics, and you maintain updates yourself.{{cite:Based on [Fathom](https://usefathom.com/pricing/lite)'s website as of November 19th, 2026.}}\n\nChoose hosted Fathom Analytics when you want polish and support. Choose Fathom Lite when you are technical, budget-constrained, and accept self-hosting ops. For open-source self-hosting with an active community edition, [Plausible](/tools/plausible/) or [Umami](/tools/umami/) may still fit better."
+      "content": "Fathom sells two related products under one brand.\n\n1. **Fathom Analytics** is hosted SaaS. It starts at **$15/month** for 100,000 pageviews. Fathom handles infrastructure and support for the managed product.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n2. **Fathom Lite** is free, self-hosted software you install on your own servers. There is no vendor support, fewer metrics, and you maintain updates yourself.{{cite:Based on [Fathom](https://usefathom.com/pricing/lite)'s website as of November 19th, 2026.}}\n\nChoose hosted Fathom Analytics when you want polish and support. Choose Fathom Lite when you are technical, budget-constrained, and accept self-hosting ops. For open-source self-hosting with an active community edition, [Plausible](/tools/plausible/) or [Umami](/tools/umami/) may still fit better."
     },
     {
       "id": "ux-reliability",
@@ -43,7 +43,7 @@
   ],
   "setupNotes": "Typical setup for hosted Fathom Analytics:\n\n1. Add your site in the Fathom dashboard.\n2. Paste the tracking script into your site header, or use a CMS integration.\n3. Configure goals for the conversions you care about.\n4. Share the dashboard with teammates as needed.\n\nFathom Lite requires server provisioning, install, and ongoing maintenance. That path is separate from hosted Fathom Analytics.\n\nCommon pitfalls include staging domains inflating counts, campaigns without UTM tags, and comparing hosted Fathom numbers directly to GA4 without aligning definitions.",
   "benchmarkNotes": "We recorded a hosted Fathom script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
-  "pricingNotes": "Hosted Fathom Analytics bills on monthly pageviews. Plans start at **$15/month** for 100,000 pageviews. Same-feature bands then go $25 at 200k, $45 at 500k, $60 at 1M, $100 at 2M, $140 at 5M, and $200 at 10M.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 19th, 2026.}} Every plan includes at least 50 sites. Extra packs of 50 sites are $10/month. The trial is 7 days and requires a card. Custom events count toward the pageview allowance. Referred customers get $10 off their first invoice.\n\nFathom Lite is free. Your cost is infrastructure and engineer time.\n\nOur [pricing calculator](/calculators/pricing/) reflects hosted Fathom Analytics tiers only, not Lite hosting costs.",
+  "pricingNotes": "Plan-by-plan hosted bands, yearly totals, overage, and the trial live on [Fathom Analytics pricing](/learn/fathom-pricing/).\n\nHosted Fathom Analytics bills on monthly pageviews. Plans start at **$15/month** for 100,000 pageviews ($150/year). Same-feature bands then go $25 at 200k, $45 at 500k, $60 at 1M, $100 at 2M, $140 at 5M, $200 at 10M, $290 at 15M, $380 at 20M, and $470 at 25M. Above 25 million pageviews is custom.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}} Every plan includes at least 50 sites. Extra packs of 50 sites are $10/month or $100/year. The trial is 7 days and requires a card. Custom events count toward the pageview allowance. Referred customers get $10 off their first invoice.\n\nFathom Lite is free. Your cost is infrastructure and engineer time.\n\nOur [pricing calculator](/calculators/pricing/) reflects hosted Fathom Analytics tiers only, not Lite hosting costs.",
   "limitations": [
     "Hosted Fathom Analytics is cloud-only. Self-hosting requires the separate Fathom Lite product.",
     "Fathom Lite has fewer metrics, no vendor support, and less feature velocity than hosted Fathom Analytics.",
@@ -74,12 +74,27 @@
     {
       "label": "Fathom Analytics pricing",
       "url": "https://usefathom.com/pricing",
-      "checkedOn": "2026-11-19"
+      "checkedOn": "2026-12-03"
     },
     {
       "label": "Fathom Lite (self-hosted)",
       "url": "https://usefathom.com/pricing/lite",
-      "checkedOn": "2026-11-19"
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "Fathom billing FAQ",
+      "url": "https://usefathom.com/docs/account/faq",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "Fathom plan limits",
+      "url": "https://usefathom.com/docs/account/limits",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "Fathom free trials",
+      "url": "https://usefathom.com/docs/start/trials",
+      "checkedOn": "2026-12-03"
     },
     {
       "label": "Fathom features",

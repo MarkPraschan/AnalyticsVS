@@ -7,6 +7,9 @@
   "publishedOn": "2026-12-03",
   "category": "primers",
   "status": "published",
+  "featuredImage": "/learn/fathom-pricing.webp",
+  "featuredImageAlt": "Pixel-art ski mountain where a chairlift climbs past lift stations at rising heights, with a Fathom flag on the lodge at the base.",
+  "ogImage": "/learn/fathom-pricing-og.jpg",
   "quickAnswer": "Fathom Analytics pricing is a hosted pageview subscription with no free plan. The entry plan is $15/month for up to 100,000 monthly pageviews, or $150/year. Every paid plan includes the same features, at least 50 sites, unlimited team members, and unlimited data retention. The 7-day trial requires a card. If you only need a few sites and Stripe (or similar) revenue by channel, DataFast Starter at $9/month for 10,000 events is usually the cheaper start.",
   "keyTakeaways": [
     "Yearly plans cost 10 times the monthly price. Extra sites are packs of 50 for $10/month or $100/year.",

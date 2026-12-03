@@ -1,0 +1,162 @@
+{
+  "title": "Fathom Analytics pricing explained: plans, pageview tiers, and what you get",
+  "slug": "fathom-pricing",
+  "description": "Fathom Analytics pricing explained: plans from $15/month at 100k pageviews. Tiers, yearly billing, trial (card required), and when DataFast is cheaper.",
+  "seoTitle": "Fathom Analytics Pricing 2026: Plans & Pageview Tiers",
+  "answerUnderTitle": "Hosted Fathom is one product billed by monthly pageviews. This page walks every published tier, yearly versus monthly, what happens if you go over, the 7-day trial, and when DataFast is the cheaper pick.",
+  "publishedOn": "2026-12-03",
+  "category": "primers",
+  "status": "published",
+  "featuredImage": "/learn/fathom-pricing.webp",
+  "featuredImageAlt": "Pixel-art ski mountain where a chairlift climbs past lift stations at rising heights, with a Fathom flag on the lodge at the base.",
+  "ogImage": "/learn/fathom-pricing-og.jpg",
+  "quickAnswer": "Fathom Analytics pricing is a hosted pageview subscription with no free plan. The entry plan is $15/month for up to 100,000 monthly pageviews, or $150/year. Every paid plan includes the same features, at least 50 sites, unlimited team members, and unlimited data retention. The 7-day trial requires a card. If you only need a few sites and Stripe (or similar) revenue by channel, DataFast Starter at $9/month for 10,000 events is usually the cheaper start.",
+  "keyTakeaways": [
+    "Yearly plans cost 10 times the monthly price. Extra sites are packs of 50 for $10/month or $100/year.",
+    "Custom events and Analytics API requests share the pageview allowance across all sites.",
+    "Going over does not add a per-pageview overage fee. Fathom emails you about a larger plan, then may pause dashboard and API access while still collecting data.",
+    "Referred customers get $10 off their first invoice. Fathom does not publish public discount codes.",
+    "Fathom Lite is a separate free self-hosted download, not a cheaper hosted tier."
+  ],
+  "heroCta": {
+    "toolId": "fathom",
+    "headline": "Want cookieless traffic stats on a published bill?",
+    "note": "Hosted Fathom starts at $15/month for 100,000 pageviews, with the same features on every plan. Referred customers get $10 off their first invoice.",
+    "label": "Try Fathom",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "If Fathom is more (or less) than you need",
+  "faq": [
+    {
+      "question": "How much does Fathom Analytics cost?",
+      "answer": "Hosted Fathom starts at $15/month for up to 100,000 monthly pageviews ($150/year). Published bands then go $25 at 200k, $45 at 500k, $60 at 1M, $100 at 2M, $140 at 5M, $200 at 10M, $290 at 15M, $380 at 20M, and $470 at 25M. Above 25 million pageviews is custom. There is no free hosted plan."
+    },
+    {
+      "question": "Is there a free Fathom plan?",
+      "answer": "No hosted free plan. Fathom Lite is a separate free self-hosted product you install and maintain yourself, with fewer metrics and no vendor support. The hosted product is a 7-day trial, then a paid pageview plan."
+    },
+    {
+      "question": "Does Fathom require a credit card for the trial?",
+      "answer": "Yes. The 7-day trial requires a card. Fathom does not charge until the trial ends, emails you before billing starts, and you can cancel in account settings. The trial has no pageview or feature limits."
+    },
+    {
+      "question": "What happens if I go over my Fathom pageview limit?",
+      "answer": "Fathom does not publish a per-pageview overage fee. Occasional spikes do not turn analytics off. If you stay well over the allowance, Fathom emails you about a larger plan. After reminders and extra time, it can pause dashboard and API access while still collecting data. You approve the upgrade yourself."
+    },
+    {
+      "question": "Is yearly Fathom billing cheaper than monthly?",
+      "answer": "Yes. Yearly plans cost 10 times the monthly price, which is two months free. The $15 monthly plan is $150/year. Extra site packs are $10/month or $100/year."
+    },
+    {
+      "question": "When is DataFast cheaper than Fathom?",
+      "answer": "At low volume on one site, DataFast Starter is $9/month for 10,000 events, versus Fathom’s $15 floor for 100,000 pageviews. DataFast is also the better fit when the weekly question is which channel produced a paying customer. Fathom is usually cheaper at 100,000 pageviews ($15 versus DataFast Starter $19) and includes at least 50 sites on every plan."
+    },
+    {
+      "question": "Does Fathom have a referral discount?",
+      "answer": "Fathom does not run public discount codes. Referred customers get $10 off their first invoice. Yearly billing is the other published way to save."
+    }
+  ],
+  "relatedComparisons": [
+    "fathom-vs-datafast",
+    "plausible-vs-fathom",
+    "google-analytics-vs-fathom"
+  ],
+  "relatedTools": [
+    "fathom",
+    "datafast",
+    "plausible"
+  ],
+  "relatedGuides": [
+    "best-privacy-first-analytics-tools"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
+    },
+    {
+      "href": "/compare/fathom-vs-datafast/",
+      "label": "Fathom vs DataFast"
+    },
+    {
+      "href": "/compare/plausible-vs-fathom/",
+      "label": "Plausible vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/learn/switch-google-analytics-to-fathom/",
+      "label": "Migrate Google Analytics to Fathom"
+    },
+    {
+      "href": "/calculators/pricing/",
+      "label": "Analytics pricing calculator"
+    },
+    {
+      "href": "/tools/datafast/",
+      "label": "DataFast profile"
+    },
+    {
+      "href": "/learn/google-analytics-cost/",
+      "label": "Is Google Analytics free? GA4 cost"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    }
+  ],
+  "toolShortlist": [
+    {
+      "toolId": "fathom",
+      "bestFor": "Marketing sites that want cookieless page, referrer, and goal stats. $15/month at 100k pageviews, 50+ sites included. Referred customers get $10 off their first invoice."
+    },
+    {
+      "toolId": "datafast",
+      "bestFor": "Indie SaaS that would rather pay $9/month at 10k events for Stripe (or similar) revenue by channel than buy Fathom’s 100k pageview floor."
+    },
+    {
+      "toolId": "plausible",
+      "bestFor": "A small single site that wants a lower hosted floor than Fathom. See Plausible vs Fathom for the 10k pageview Starter comparison."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-costs",
+      "title": "What it costs",
+      "inToc": true,
+      "content": "Hosted [Fathom Analytics](https://usefathom.com/ref/U4V5UE) is best when you want cookieless pages, referrers, UTMs, and goals on a vendor-run dashboard. Product fit lives on the [Fathom profile](/tools/fathom/). You pick a monthly pageview band. Every band includes the same features.\n\nThe published entry plan is **$15/month** for up to **100,000 monthly pageviews**, or **$150/year**.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}} There is no free hosted plan. The 7-day trial requires a card. Fathom emails you before billing starts, and you can cancel in account settings.\n\nPrices are USD and renew until you cancel. Yearly plans cost 10 times the monthly price. Pageviews and custom events share one allowance across all sites. Every plan includes at least 50 sites. Extra sites are packs of 50 for $10/month or $100/year.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nUse [Plausible vs Fathom](/compare/plausible-vs-fathom/) if the question is a cheaper 10,000-pageview hosted floor. Use [Fathom vs DataFast](/compare/fathom-vs-datafast/) if the question is traffic stats versus payment revenue. [Is Google Analytics free?](/learn/google-analytics-cost/) covers staying on GA4 instead."
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you want cookieless marketing analytics on many sites and 100,000 pageviews is a realistic month, start on hosted Fathom at $15/month.\n\nIf you have one small site well under 100,000 pageviews and you only need pages and referrers, compare [Plausible vs Fathom](/compare/plausible-vs-fathom/) before you pay Fathom’s floor.\n\nIf the weekly question is which channel produced a paying customer, use [DataFast](https://datafa.st/?via=analyticsvs) instead of stretching Fathom events to fake revenue reports.\n\nIf you will install and patch a server yourself, Fathom Lite is the $0 software path. Budget the box. See [self-hosted web analytics](/learn/self-hosted-web-analytics/).\n\nIf you still need Google Ads, Looker Studio, or BigQuery every week, stay on [GA4](/tools/google-analytics-4/), or run it beside Fathom. The cutover steps are on [migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/)."
+    },
+    {
+      "id": "pageview-tiers",
+      "title": "Pageview tiers",
+      "inToc": true,
+      "content": "Fathom sells one hosted product. The bands below are pageview ceilings, not different feature packs. Start small during the trial and measure real pageviews beside your current tag. If you outgrow a band, Fathom gets in touch about a larger one.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\n| Monthly pageviews | Monthly | Yearly (10× monthly) |\n|---|---|---|\n| 100,000 | **$15** | **$150** |\n| 200,000 | $25 | $250 |\n| 500,000 | $45 | $450 |\n| 1,000,000 | $60 | $600 |\n| 2,000,000 | $100 | $1,000 |\n| 5,000,000 | $140 | $1,400 |\n| 10,000,000 | $200 | $2,000 |\n| 15,000,000 | $290 | $2,900 |\n| 20,000,000 | $380 | $3,800 |\n| 25,000,000 | $470 | $4,700 |\n| Over 25,000,000 | Custom | Custom |\n\n{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nCustom events count toward the same allowance, whether they come from the site or the API. Requests to the Analytics API count too.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nFathom’s pricing page says bigger plans include more than 50 sites, and asks you to select a plan to see the exact count. This article does not invent those higher site numbers. Self-serve extra packs are 50 sites for $10/month or $100/year, up to 15 packs (750 extra sites) from billing settings. More than that is a conversation with Fathom.{{cite:Based on [Fathom](https://usefathom.com/docs/account/faq)'s documentation as of December 3rd, 2026.}}\n\nInvoice billing and purchase orders are not on the self-serve card plans. Those sit on custom plans. Self-serve is card only, monthly or yearly.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nThe [pricing calculator](/calculators/pricing/) uses these hosted bands. It does not price Fathom Lite hosting."
+    },
+    {
+      "id": "what-you-get",
+      "title": "What you get",
+      "inToc": true,
+      "content": "Fathom is best when a short marketing dashboard is enough. The main limitation is scope: no heatmaps, no session replay, and no product-analytics suite. Pair a behavior tool if you need click maps. See [website heatmaps](/learn/website-heatmaps/).\n\nEvery hosted plan includes the same feature set: cookie-free analytics, **unlimited data retention**, unlimited team members with admin, editor, and viewer roles, a real-time dashboard, event and revenue tracking, UTM campaigns, saved views and shared dashboards, automatic bot filtering, Google Search Console, a Google Analytics import, unlimited email reports and exports, an analytics API, EU data isolation, and email support.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nRevenue tracking here means a value on `fathom.trackEvent`, not a Stripe restricted API key. If you need the payment record joined to the visit, that is [DataFast](/tools/datafast/). Event setup lives on [events in Plausible and Fathom](/learn/setup-events-plausible-fathom/).\n\nFathom Lite is not a cheaper hosted plan. It is free software you host. Lite has fewer metrics (no device, browser, or country breakdowns on Fathom’s comparison), no events, no email reports, and no vendor support.{{cite:Based on [Fathom](https://usefathom.com/pricing/lite)'s website as of December 3rd, 2026.}}"
+    },
+    {
+      "id": "overage-and-trial",
+      "title": "Overage, trial, discounts",
+      "inToc": true,
+      "content": "The trial is **7 days** and a **card is required**. Fathom asks for the card to limit trial abuse, because the trial has no pageview or feature cap. The card is not charged until the trial ends. Fathom emails you before the first invoice. If you cancel in account settings during the trial, you pay nothing.{{cite:Based on [Fathom](https://usefathom.com/docs/start/trials)'s documentation as of December 3rd, 2026.}}\n\nThere is **no published per-pageview overage fee**. Occasional spikes do not turn collection off. If you stay well over the allowance, Fathom emails you about a larger plan. After reminders and extra time, it can pause dashboard and API access. Collection continues and history stays. You approve the upgrade. A one-off spike can be excluded for a month once a year from the email Fathom sends.{{cite:Based on [Fathom](https://usefathom.com/docs/account/limits)'s documentation as of December 3rd, 2026.}}\n\nIf you exceed the limit for two months in a row, Fathom gets in touch about a larger plan. If you are under your current tier for two months in a row (and you are not already on the lowest tier), you can move down from billing settings.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nFathom does not run sales or public discount codes. The published ways to save are yearly billing and a **$10 credit** if you are referred by an affiliate.{{cite:Based on [Fathom](https://usefathom.com/docs/account/faq)'s documentation as of December 3rd, 2026.}} Registered charities in a short list of impact areas can ask about a specially priced account. Fathom does not publish that charity price."
+    },
+    {
+      "id": "datafast-vs-fathom",
+      "title": "When DataFast is cheaper",
+      "inToc": true,
+      "content": "[DataFast](https://datafa.st/?via=analyticsvs) is best when you sell online and the weekly question is which channel produced the payment. Use Fathom if you only need cookieless traffic stats and you are willing to fire a valued event on purchase.\n\nDataFast Starter is **$9/month** ($90/year) for up to 10,000 events, with 1 website, 1 team member, and 3 years of retention. Growth is **$19/month** ($190/year) at that same 10,000-event band, with 30 websites, 30 team members, and 5+ years of retention. The trial is 14 days with no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 3rd, 2026.}}\n\nEvents on DataFast are pageviews, payments, trial sign-ups, and custom goals, counted together. That is not the same unit as a Fathom pageview, so treat the table as a planning aid, not a one-to-one invoice match.\n\n### Cost at a few traffic levels\n\n| Monthly volume | Hosted Fathom | DataFast Starter | DataFast Growth |\n|---|---|---|\n| 10,000 | **$15** (100k floor) | **$9** | **$19** |\n| 100,000 | **$15** | $19 | $39 |\n| 200,000 | $25 | $29 | $59 |\n| 500,000 | $45 | $49 | $99 |\n| 1,000,000 | $60 | $69 | $139 |\n\n{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website and [DataFast](https://datafa.st/#pricing)'s website as of December 3rd, 2026.}}\n\nPick DataFast when you are on one site, well under 100,000 events, and you want processor revenue in the dashboard. Pick Fathom when you want many sites, cookieless tracking by default, and unlimited retention at the 100,000-pageview band.\n\nIf DataFast usage exceeds the plan, DataFast does not discard events. The dashboard locks at 100% of the allowance until you upgrade. You can instead pause tracking at the limit from billing.{{cite:Based on [DataFast](https://datafa.st/tos)'s terms as of December 3rd, 2026.}}\n\nThe pair-wise write-up is [Fathom vs DataFast](/compare/fathom-vs-datafast/). Stripe join details are on [Stripe revenue attribution](/learn/stripe-revenue-attribution/)."
+    }
+  ]
+}

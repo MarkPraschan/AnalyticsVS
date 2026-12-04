@@ -105,6 +105,10 @@
     {
       "href": "/learn/cookieless-analytics/",
       "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
     }
   ],
   "toolShortlist": [
@@ -144,7 +148,7 @@
       "id": "what-you-get",
       "title": "What you get",
       "inToc": true,
-      "content": "Fathom is best when a short marketing dashboard is enough. The main limitation is scope: no heatmaps, no session replay, and no product-analytics suite. Pair a behavior tool if you need click maps. See [website heatmaps](/learn/website-heatmaps/).\n\nEvery hosted plan includes the same feature set: cookie-free analytics, **unlimited data retention**, unlimited team members with admin, editor, and viewer roles, a real-time dashboard, event and revenue tracking, UTM campaigns, saved views and shared dashboards, automatic bot filtering, Google Search Console, a Google Analytics import, unlimited email reports and exports, an analytics API, EU data isolation, and email support.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nRevenue tracking here means a value on `fathom.trackEvent`, not a Stripe restricted API key. If you need the payment record joined to the visit, that is [DataFast](/tools/datafast/). Event setup lives on [events in Plausible and Fathom](/learn/setup-events-plausible-fathom/).\n\nFathom Lite is not a cheaper hosted plan. It is free software you host. Lite has fewer metrics (no device, browser, or country breakdowns on Fathom’s comparison), no events, no email reports, and no vendor support.{{cite:Based on [Fathom](https://usefathom.com/pricing/lite)'s website as of December 3rd, 2026.}}"
+      "content": "Fathom is best when a short marketing dashboard is enough. The main limitation is scope: no heatmaps, no session replay, and no product-analytics suite. Pair a behavior tool if you need click maps, and use [Hotjar pricing](/learn/hotjar-pricing/) to size Free versus Growth session packs separately from Fathom pageviews. See [website heatmaps](/learn/website-heatmaps/).\n\nEvery hosted plan includes the same feature set: cookie-free analytics, **unlimited data retention**, unlimited team members with admin, editor, and viewer roles, a real-time dashboard, event and revenue tracking, UTM campaigns, saved views and shared dashboards, automatic bot filtering, Google Search Console, a Google Analytics import, unlimited email reports and exports, an analytics API, EU data isolation, and email support.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 3rd, 2026.}}\n\nRevenue tracking here means a value on `fathom.trackEvent`, not a Stripe restricted API key. If you need the payment record joined to the visit, that is [DataFast](/tools/datafast/). Event setup lives on [events in Plausible and Fathom](/learn/setup-events-plausible-fathom/).\n\nFathom Lite is not a cheaper hosted plan. It is free software you host. Lite has fewer metrics (no device, browser, or country breakdowns on Fathom’s comparison), no events, no email reports, and no vendor support.{{cite:Based on [Fathom](https://usefathom.com/pricing/lite)'s website as of December 3rd, 2026.}}"
     },
     {
       "id": "overage-and-trial",

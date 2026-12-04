@@ -77,6 +77,10 @@
     {
       "href": "/learn/website-heatmaps/",
       "label": "When heatmaps are the right tool"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
     }
   ],
   "editorialNotes": [
@@ -98,7 +102,7 @@
     },
     {
       "title": "What both skip",
-      "content": "Fathom’s [Does Fathom have X?](https://usefathom.com/docs/troubleshooting/features) page says if a feature is not on the website or in the help centre, it does not exist. The [features list](https://usefathom.com/features) covers cookieless tracking, events with values, UTMs, API, email reports, GA import, and Search Console. It does not cover heatmaps, session replay, or a funnel builder.{{cite:Based on [Fathom](https://usefathom.com/features)'s website as of November 11th, 2026.}}\n\nDataFast documents [conversion funnels](https://datafa.st/docs/conversion-funnels) (including revenue at funnel steps) and [custom goals](https://datafa.st/docs/custom-goals). It still does not list heatmaps or session recordings. Our directory flags match: heatmaps and session recordings are false for both tools.\n\nIf the unsolved problem is why people abandoned this URL, that is a [website heatmap](/learn/website-heatmaps/) job. [Hotjar](/tools/hotjar/) (now Contentsquare) is the affiliate behavior tool on AnalyticsVS for heatmaps and recordings. Mixing Fathom or DataFast with Hotjar is two privacy reviews, not one."
+      "content": "Fathom’s [Does Fathom have X?](https://usefathom.com/docs/troubleshooting/features) page says if a feature is not on the website or in the help centre, it does not exist. The [features list](https://usefathom.com/features) covers cookieless tracking, events with values, UTMs, API, email reports, GA import, and Search Console. It does not cover heatmaps, session replay, or a funnel builder.{{cite:Based on [Fathom](https://usefathom.com/features)'s website as of November 11th, 2026.}}\n\nDataFast documents [conversion funnels](https://datafa.st/docs/conversion-funnels) (including revenue at funnel steps) and [custom goals](https://datafa.st/docs/custom-goals). It still does not list heatmaps or session recordings. Our directory flags match: heatmaps and session recordings are false for both tools.\n\nIf the unsolved problem is why people abandoned this URL, that is a [website heatmap](/learn/website-heatmaps/) job. [Hotjar](/tools/hotjar/) (now Contentsquare) is the affiliate behavior tool on AnalyticsVS for heatmaps and recordings. [Hotjar pricing versus Fathom or DataFast](/learn/hotjar-pricing/) walks Free and Growth session packs so you do not scale a traffic plan to buy click maps. Mixing Fathom or DataFast with Hotjar is two privacy reviews, not one."
     },
     {
       "title": "Affiliate disclosure",

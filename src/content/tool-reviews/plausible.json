@@ -66,22 +66,27 @@
     {
       "label": "Plausible homepage (Cloud pricing widget)",
       "url": "https://plausible.io/",
-      "checkedOn": "2026-11-24"
+      "checkedOn": "2026-12-04"
     },
     {
       "label": "Plausible subscription plans",
       "url": "https://plausible.io/docs/subscription-plans",
-      "checkedOn": "2026-11-24"
+      "checkedOn": "2026-12-04"
     },
     {
       "label": "Plausible data policy",
       "url": "https://plausible.io/data-policy",
-      "checkedOn": "2026-11-24"
+      "checkedOn": "2026-12-04"
     },
     {
       "label": "Plausible CE self-hosting (Cloud vs CE)",
       "url": "https://plausible.io/docs/self-hosting",
-      "checkedOn": "2026-11-24"
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "label": "Plausible Google Analytics import",
+      "url": "https://plausible.io/docs/google-analytics-import",
+      "checkedOn": "2026-12-04"
     }
   ]
 }

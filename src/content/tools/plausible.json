@@ -47,7 +47,7 @@
       }
     ],
     "hasFreeTrial": true,
-    "notes": "Starter Cloud prices from the plausible.io homepage widget, checked 24 Nov 2026 (plausible.io/pricing 404s). At 10k pageviews Growth is $14/month and Business is $19/month. 30-day trial, no card. CE is free self-hosted software.",
+    "notes": "Cloud Starter is one site. At 10,000 pageviews Growth is $14/month (up to 3 sites) and Business is $19/month. 30-day trial, no card required. Community Edition is free self-hosted software.",
     "projectLimits": {
       "included": 1,
       "plans": [

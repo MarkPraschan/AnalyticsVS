@@ -32,7 +32,7 @@
       "id": "web-analytics",
       "title": "Web analytics & funnels",
       "dimension": "analytics-scope",
-      "content": "Beyond revenue, DataFast covers standard web analytics: pageviews, referrers, devices, countries, and realtime visitors. You can define goals and funnels to see where visitors drop off before payment.{{cite:Based on [DataFast](https://datafa.st/docs/conversion-funnels)'s documentation as of November 11th, 2026.}}\n\nCompared with GA4, reporting depth is narrower. There is no BigQuery export and no native Google Ads link. Compared with Plausible, you get revenue-aware channel reports that privacy-first tools do not offer out of the box.\n\nIf your question is how power users navigate the app, look at product analytics instead."
+      "content": "Beyond revenue, DataFast covers standard web analytics: pageviews, referrers, devices, countries, and realtime visitors. You can define goals and funnels to see where visitors drop off before payment.{{cite:Based on [DataFast](https://datafa.st/docs/conversion-funnels)'s documentation as of November 11th, 2026.}}\n\nCompared with GA4, reporting depth is narrower. There is no BigQuery export and no native Google Ads link. Compared with Plausible, you get revenue-aware channel reports that privacy-first tools do not offer out of the box.\n\nIf your question is how power users navigate the app, look at product analytics instead. DataFast does not include heatmaps or session replay. For click maps on a checkout URL, keep DataFast for revenue and read [what Hotjar pricing looks like as traffic grows](/learn/hotjar-pricing/) so heatmap sessions stay a separate bill."
     },
     {
       "id": "privacy-compliance",

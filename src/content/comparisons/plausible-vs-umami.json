@@ -8,7 +8,7 @@
   "category": "privacy-analytics",
   "verdict": "Plausible is best when you want a vendor-managed cookieless dashboard, human support on Cloud, and predictable pageview pricing. Use Umami if you prefer MIT open source, Docker self-hosting, or Umami Cloud Hobby at $0 up to 100,000 events, and you can handle your own ops.",
   "quickAnswer": "Plausible vs Umami is managed Cloud versus open-source ownership. Plausible is best if you want a vendor-managed dashboard and pageview pricing from $9/month at 10,000 pageviews. Use Umami if you prefer MIT-licensed self-hosting, or Umami Cloud Hobby when a free hosted plan is enough.",
-  "bottomLine": "Choose Plausible Cloud when you want the fastest path to a supported, privacy-first analytics product with a clear cloud bill. Starter is $9/month at 10,000 pageviews. Choose Umami when you want maximum control, MIT open source, and the lowest marginal cost via self-hosting, and you can maintain the stack yourself. Umami Cloud Hobby is $0 up to 100,000 events. Pro is $20/month. Business is $200/month.",
+  "bottomLine": "Choose Plausible Cloud when you want the fastest path to a supported, privacy-first analytics product with a clear cloud bill. Starter is $9/month at 10,000 pageviews. Choose Umami when you want maximum control, MIT open source, and the lowest marginal cost via self-hosting, and you can maintain the stack yourself. Umami Cloud Hobby is $0 up to 100,000 events. Pro is $20/month. Business is $200/month. The Umami Cloud plan table is on the Umami tool page.",
   "faq": [
     {
       "question": "Are Plausible and Umami both privacy-friendly?",
@@ -16,7 +16,7 @@
     },
     {
       "question": "Which is cheaper for a side project, Plausible or Umami?",
-      "answer": "Self-hosted Umami is free software plus your hosting cost, often the cheapest option if you already run a VPS. Umami Cloud Hobby is $0 up to 100,000 events. Plausible Cloud Starter is $9/month for 10,000 pageviews. Umami Cloud Pro is $20/month. Business is $200/month."
+      "answer": "Self-hosted Umami is free software plus your hosting cost, often the cheapest option if you already run a VPS. Umami Cloud Hobby is $0 up to 100,000 events. Plausible Cloud Starter is $9/month for 10,000 pageviews. Umami Cloud Pro is $20/month. Business is $200/month. The Umami Cloud plan table is on the Umami tool page."
     },
     {
       "question": "Can I self-host both Plausible and Umami?",
@@ -38,7 +38,17 @@
     },
     {
       "title": "Pricing",
-      "content": "Plausible Cloud bills on monthly pageviews. Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} Umami Cloud bills on monthly events (pageviews plus custom events count toward the same pool). Hobby is **$0** up to 100,000 events.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of November 30th, 2026.}} Pro is $20/month. Business is $200/month.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of August 2026.}}\n\nSelf-hosted Umami and Plausible Community Edition have no per-hit SaaS fee. Compare total cost including engineer time, not just subscription lines. Run hosted bands through the [pricing calculator](/calculators/pricing/)."
+      "content": "Plausible Cloud bills on monthly pageviews. Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} Umami Cloud Hobby is **$0** up to 100,000 events. Pro is **$20**. Business is **$200**.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}} The plan table lives on [Umami Analytics](/tools/umami/).\n\nSelf-hosted Umami and Plausible Community Edition have no per-hit SaaS fee. Compare total cost including engineer time, not just subscription lines. Run hosted bands through the [pricing calculator](/calculators/pricing/)."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/tools/umami/",
+      "label": "Umami Cloud plans and pricing"
+    },
+    {
+      "href": "/learn/self-hosted-web-analytics/",
+      "label": "Self-hosted web analytics"
     }
   ],
   "seoTitle": "Plausible vs Umami 2026: Pricing, Self-Hosting, Features",

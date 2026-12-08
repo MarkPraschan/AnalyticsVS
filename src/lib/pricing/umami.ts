@@ -13,23 +13,35 @@ export function calculateUmamiPricing(input: PricingInput): PricingResult {
       label: 'Hobby (up to 100K events · 1 site)',
       note: 'Self-hosted is also free',
     };
-  } else if (events <= 1_000_000 && projects <= 10) {
+  } else if (events <= 1_000_000 && projects <= 20) {
     base = {
       monthlyCost: 20,
       label: 'Pro (up to 1M events)',
-      note: projects > 1 ? 'Pro supports multiple websites' : '',
+      note: projects > 1 ? 'Pro includes up to 20 websites' : '',
     };
-  } else if (events <= 10_000_000 && projects <= 100) {
-    base = { monthlyCost: 200, label: 'Business (up to 10M events)', note: '' };
+  } else if (events <= 10_000_000) {
+    base = {
+      monthlyCost: 200,
+      label: 'Business (up to 10M events)',
+      note: projects > 20 ? 'Business includes unlimited websites' : '',
+    };
   } else {
     base = { monthlyCost: null, label: 'Enterprise', note: '' };
   }
 
-  if (projects > 1 && events <= 100_000) {
+  if (projects > 1 && events <= 100_000 && projects <= 20) {
     base = {
       monthlyCost: 20,
       label: 'Pro required for multiple sites',
       note: 'Hobby is limited to one website on Umami Cloud',
+    };
+  }
+
+  if (projects > 20 && events <= 10_000_000) {
+    base = {
+      monthlyCost: 200,
+      label: 'Business required above 20 sites',
+      note: 'Pro includes up to 20 websites; Business is unlimited',
     };
   }
 

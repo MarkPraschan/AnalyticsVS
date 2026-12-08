@@ -1,65 +1,80 @@
 {
   "tool": "umami",
   "reviewStatus": "reviewed",
-  "quickAnswer": "Umami is best when you want open-source, self-hostable web analytics with a clean UI, or a free hosted Hobby plan for light traffic. Umami Cloud Hobby is $0 up to 100,000 events, Pro is $20, and Business is $200. Use Plausible Cloud or PostHog instead if you need managed Google Ads depth, enterprise SLAs, or product analytics.",
+  "quickAnswer": "Umami Cloud is hosted Umami Analytics. Hobby is $0 up to 100,000 events on one website, Pro is $20 per month, and Business is $200 per month. Self-host Umami if you want MIT-licensed software on your own infrastructure. Use Fathom or DataFast if you want hosted analytics without Umami Cloud or a server.",
   "bestFor": [
-    "Developers comfortable self-hosting on Docker, a VPS, or a PaaS template.",
-    "Teams wanting simple dashboards without GA4 complexity.",
-    "Side projects and startups that can start on Cloud Hobby at $0 for 100,000 events.",
+    "Teams that want Umami Cloud without operating a database, backups, or upgrades.",
+    "Side projects that fit Cloud Hobby at $0 for 100,000 events, one website, and six months of retention.",
+    "Developers who prefer MIT-licensed self-hosting on Docker, a VPS, or a PaaS template.",
     "Privacy-conscious sites that want cookieless tracking they can run in their own environment."
   ],
   "notFor": [
-    "Non-technical teams without anyone to deploy and maintain infrastructure, unless they stay on Umami Cloud.",
-    "Enterprise requirements for SLAs, SSO, and dedicated support.",
-    "Deep marketing integrations such as Google Ads or BigQuery pipelines.",
-    "Session replay, heatmaps on lower Cloud tiers, or feature flags. Use Hotjar or PostHog for behavior and product work."
+    "Teams that need Google Ads linking, Search Console as a native report, or BigQuery export.",
+    "Heatmaps or session replays on Cloud Hobby or Pro. Those Cloud features start at Business.",
+    "Enterprise SSO, an uptime SLA, or invoice billing without an Enterprise contract.",
+    "Non-technical teams that do not want Umami specifically. Use Fathom or DataFast instead of self-hosting."
   ],
   "sections": [
+    {
+      "id": "umami-cloud",
+      "title": "Umami Cloud",
+      "dimension": "deployment",
+      "content": "Umami Cloud is best when you want the Umami dashboard without running the database. It is the managed product from the Umami team. Sign up is free on Hobby.{{cite:Based on [Umami](https://docs.umami.is/docs/cloud)'s documentation as of December 8th, 2026.}}\n\nHobby is **$0** up to 100,000 events per month, one website, six months of retention, and community support. Pro is **$20** per month for 1 million events included, then **$0.00003** per extra event, up to 20 websites, up to 10 team members, and two years of retention. Business is **$200** per month for 10 million events included, then **$0.00002** per extra event, unlimited websites, unlimited team members, and five years of retention. Enterprise is custom (SSO, uptime SLA, invoice billing). Pro and Business include a 14-day free trial.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\n| Plan | Price | Events included | Websites | Retention |\n| --- | --- | --- | --- | --- |\n| Hobby | $0 | 100,000 | 1 | 6 months |\n| Pro | $20/month | 1 million | Up to 20 | 2 years |\n| Business | $200/month | 10 million | Unlimited | 5 years |\n| Enterprise | Custom | Custom | Unlimited | Custom |\n\nEach pageview and custom event counts as one event. Event properties and session data you store also count toward usage. If Hobby hits its cap, collection pauses until next month or you upgrade. On Pro and Business, extra events bill at the plan rate unless you set a monthly budget.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\nCloud and self-hosted share the same analytics features (including funnels, goals, journeys, retention, UTM, revenue, and attribution). Scheduled email reports start at Cloud Pro. Session replays and heatmaps are on Cloud Business and Enterprise, or on self-hosted Umami from v3.1 (replays) and v3.2 (heatmaps).{{cite:Based on [Umami](https://docs.umami.is/docs/cloud)'s documentation as of December 8th, 2026.}} Streaming API is on Cloud Business. Umami’s pricing FAQ says email reports and the streaming API are not in the self-hosted product.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\nFor the ops cost of running the box yourself, see [self-hosted web analytics](/learn/self-hosted-web-analytics/). If you want hosted privacy analytics without Umami’s event meter, [Fathom](https://usefathom.com/ref/U4V5UE) starts at **$15/month** for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 8th, 2026.}} Use [DataFast](https://datafa.st/?via=analyticsvs) when Stripe or payment revenue attribution is the weekly job."
+    },
     {
       "id": "simplicity",
       "title": "Simplicity & scope",
       "dimension": "analytics-scope",
-      "content": "Umami is best when the weekly questions are pageviews, referrers, browsers, countries, and a few custom events. The dashboard is fast and readable. Scope is closer to Plausible than Matomo or GA4.\n\nThat focus keeps the codebase and script lean. You will not get GA4-style ecommerce, a tag manager, or warehouse export by default.\n\nFor personal sites, docs, and SaaS marketing pages, Umami often answers the only questions you actually check weekly."
+      "content": "Umami is best when the weekly questions are pageviews, referrers, browsers, countries, and a few custom events. The dashboard is fast and readable. Scope is closer to Plausible than Matomo or GA4.\n\nVendor docs also list funnels, goals, journeys, retention, revenue, and attribution on Cloud and on self-hosted Umami. That is still a web analytics product, not a PostHog-style flags and experiments suite.{{cite:Based on [Umami](https://docs.umami.is/docs)'s documentation as of December 8th, 2026.}}\n\nYou will not get GA4-style ecommerce catalogs, a tag manager, or warehouse export by default. For personal sites, docs, and SaaS marketing pages, Umami often answers the questions you actually check weekly."
     },
     {
       "id": "open-source",
-      "title": "Open source & self-hosting",
+      "title": "Open source",
       "dimension": "deployment",
-      "content": "Umami is MIT-licensed and widely deployed via Docker, cloud templates, and Umami Cloud. Self-hosting means your analytics database lives where you put it.{{cite:Based on [Umami](https://github.com/umami-software/umami)'s website as of August 27th, 2026.}}\n\nCommunity support is the model. Plan for upgrades, database backups, and monitoring yourself on self-hosted.\n\nUmami Cloud is the middle path if you like the product but not the ops. Cloud Hobby is **$0** up to 100,000 events. Pro is **$20**. Business is **$200**.{{cite:Based on [Umami](https://umami.is/)'s website as of August 27th, 2026.}}\n\nFor the real cost of self-hosting versus Umami Cloud, Matomo, and Plausible CE, see [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "content": "Umami is MIT-licensed. You can self-host it with Docker or a one-click template, and the analytics database lives where you put it.{{cite:Based on [Umami](https://github.com/umami-software/umami/blob/master/LICENSE)'s website as of December 8th, 2026.}}\n\nCommunity support is the model on self-hosted. Plan for upgrades, database backups, and monitoring yourself.\n\nThis page owns Umami Cloud plans. The self-hosting primer (server, backups, and when not to DIY) is [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
       "id": "privacy",
       "title": "Privacy posture",
       "dimension": "privacy-compliance",
-      "content": "Umami is best when you want cookieless tracking without a Google tag. Default configurations avoid invasive fingerprinting. Because you can self-host, data never needs to leave your environment.\n\nCompliance still requires correct configuration, privacy-policy updates, and regional rules, especially if you log authenticated user IDs in custom events.\n\nA cloud-only alternative is [Ahrefs Web Analytics](/tools/ahrefs/), which is free up to 1 million events per project per month."
+      "content": "Umami is best when you want cookieless tracking without a Google tag. Umami’s pricing FAQ states it does not use cookies, does not collect personal data, and does not track users across websites. Cloud servers are in the US and EU.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\nCompliance still requires correct configuration, privacy-policy updates, and regional rules, especially if you log authenticated user IDs in custom events.\n\nA cloud-only alternative is [Ahrefs Web Analytics](/tools/ahrefs/), which is free up to 1 million events per project per month."
     }
   ],
-  "setupNotes": "Typical setup for self-hosted Docker:\n\n1. Deploy Umami with Docker Compose or a one-click template.\n2. Create an admin account and add your website ID.\n3. Insert the Umami tracking script on your site.\n4. Optionally configure custom events via umami.track().\n5. Lock down the admin URL and enable backups on your database.\n\nCommon pitfalls include exposing admin without auth hardening, losing data without database backups, and forgetting to exclude your own visits.",
+  "setupNotes": "Typical setup for Umami Cloud:\n\n1. Create a free account at [cloud.umami.is](https://cloud.umami.is/signup).\n2. Add your website and copy the tracking script.\n3. Insert the script on your site.\n4. Optionally configure custom events via umami.track().\n5. Watch Hobby usage if you are near 100,000 events.\n\nTypical setup for self-hosted Docker:\n\n1. Deploy Umami with Docker Compose or a one-click template.\n2. Create an admin account and add your website ID.\n3. Insert the Umami tracking script on your site.\n4. Optionally configure custom events via umami.track().\n5. Lock down the admin URL and enable backups on your database.\n\nCommon pitfalls include exposing admin without auth hardening, losing data without database backups, and forgetting to exclude your own visits. For the real cost of running the box, see [self-hosted web analytics](/learn/self-hosted-web-analytics/).",
   "benchmarkNotes": "We recorded an Umami script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
-  "pricingNotes": "Self-hosted Umami is free software. Your cost is hosting and the time to update it. Umami Cloud Hobby is **$0** up to 100,000 events. Pro is **$20**. Business is **$200**.{{cite:Based on [Umami](https://umami.is/)'s website as of August 27th, 2026.}} Hobby is limited to one website. Pro and Business support multiple sites. Events include pageviews and custom events.\n\nThose Cloud amounts were published in August 2026. They were not on a public pricing table on November 30th, 2026.\n\nAt high pageview volume, self-hosted Umami can undercut per-pageview SaaS bills if you already operate the box. At low volume, Plausible Cloud’s $9 Starter tier may be less hassle.\n\nUse our [pricing calculator](/calculators/pricing/) to compare Umami against paid SaaS tools.",
+  "pricingNotes": "Umami Cloud Hobby is **$0** up to 100,000 events, one website, and six months of retention. Pro is **$20** per month for 1 million events included ($0.00003 per extra event), up to 20 websites, and two years of retention. Business is **$200** per month for 10 million events included ($0.00002 per extra event), unlimited websites, five years of retention, 5,000 session replays included ($0.005 per extra replay), and heatmaps. Enterprise is custom. Pro and Business have a 14-day trial.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\nEvents include pageviews, custom events, stored event properties, and stored session data. Hobby collection pauses at the cap. Paid plans can set a monthly spending budget.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}}\n\nSelf-hosted Umami is MIT-licensed software. Your cost is hosting and the time to update it. See [self-hosted web analytics](/learn/self-hosted-web-analytics/) for that path, not a second Cloud price list.\n\nAt high volume, self-hosted Umami can undercut per-event SaaS if you already operate the box. At low volume, hosted [Fathom](https://usefathom.com/ref/U4V5UE) (**$15/month** at 100,000 pageviews) or [DataFast](https://datafa.st/?via=analyticsvs) may be less hassle if you do not need the Umami UI.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 8th, 2026.}}\n\nUse our [pricing calculator](/calculators/pricing/) to compare Umami Cloud bands against paid SaaS tools.",
+  "pricingSummary": "Umami Cloud Hobby is **$0** up to 100,000 events. Pro is **$20**. Business is **$200**.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 8th, 2026.}} The full plan table is on [Umami Analytics](/tools/umami/).",
   "limitations": [
-    "Self-hosting is the default power path. Non-technical teams should use Umami Cloud, Plausible, or Fathom.",
-    "The feature set is intentionally narrow. Replay and deep funnels are not the core product on lower Cloud tiers.",
+    "Cloud Hobby is one website, 100,000 events, six months of retention, and community support only.",
+    "Heatmaps and session replays on Umami Cloud require Business or Enterprise. Directory flags stay off because those features are not on Hobby or Pro.",
     "There is no official Google Ads integration or BigQuery export.",
-    "Enterprise support and compliance documentation are lighter than Matomo Cloud.",
+    "Enterprise SSO, uptime SLA, and invoice billing are Enterprise-only. Umami does not publish an Enterprise list price.",
     "Recorded script numbers are on this profile’s What we measured cards."
   ],
   "faq": [
     {
       "question": "What is Umami Analytics?",
-      "answer": "Umami Analytics is an open-source, privacy-focused web analytics tool for pageviews, referrers, devices, countries, and custom events. You can self-host it for free or use Umami Cloud as a managed option."
+      "answer": "Umami Analytics is an open-source, privacy-focused web analytics tool for pageviews, referrers, devices, countries, and custom events. You can use Umami Cloud as a managed option or self-host the MIT-licensed app for free."
+    },
+    {
+      "question": "How much does Umami Cloud cost?",
+      "answer": "Hobby is $0 up to 100,000 events per month, one website, and six months of retention. Pro is $20 per month for 1 million events included. Business is $200 per month for 10 million events included. Enterprise is custom. Pro and Business include a 14-day free trial."
+    },
+    {
+      "question": "What is Umami Cloud Hobby?",
+      "answer": "Hobby is the free Umami Cloud plan: 100,000 events per month, one website, six months of data retention, and community support. If you hit the event cap, collection pauses until the next month or until you upgrade."
     },
     {
       "question": "Umami Cloud vs self-hosted: which should I use?",
-      "answer": "Use Umami Cloud if you want the Umami product without operating a database, backups, and upgrades. Self-host if you want the data on your infrastructure and are comfortable with Docker or similar deploys. Non-technical teams should prefer Umami Cloud, Plausible, or Fathom over self-hosting."
+      "answer": "Use Umami Cloud if you want the Umami product without operating a database, backups, and upgrades. Self-host if you want the data on your infrastructure and are comfortable with Docker or similar deploys. Non-technical teams should prefer Umami Cloud, Fathom, or DataFast over self-hosting."
     },
     {
       "question": "Umami vs Plausible?",
-      "answer": "Choose Plausible for managed privacy analytics with vendor support. Choose Umami when you want MIT-licensed open source and self-hosting control, or a free Cloud Hobby plan up to 100,000 events."
+      "answer": "Choose Plausible for managed privacy analytics with vendor support. Choose Umami when you want MIT-licensed open source and self-hosting control, or a free Cloud Hobby plan up to 100,000 events. The pair comparison is Plausible vs Umami."
     },
     {
       "question": "Is Umami hard to self-host?",
-      "answer": "Docker deployments are straightforward for developers. Non-developers should use Umami Cloud or pick Plausible or Fathom instead."
+      "answer": "Docker deployments are straightforward for developers. Non-developers should use Umami Cloud or pick Fathom or DataFast instead."
     },
     {
       "question": "Can Umami replace GA4?",
@@ -67,24 +82,44 @@
     },
     {
       "question": "Does Umami use cookies?",
-      "answer": "Umami supports cookieless modes. Verify your specific configuration and legal requirements."
+      "answer": "Umami’s public pricing FAQ says it does not use cookies and does not collect personal data. Verify your specific configuration and legal requirements."
     }
   ],
   "sources": [
     {
-      "label": "Umami website",
-      "url": "https://umami.is/",
-      "checkedOn": "2026-08-27"
+      "label": "Umami Cloud pricing",
+      "url": "https://umami.is/pricing",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "label": "Umami Cloud overview",
+      "url": "https://docs.umami.is/docs/cloud",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "label": "Umami Cloud subscription",
+      "url": "https://docs.umami.is/docs/cloud/subscription",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "label": "Umami docs",
+      "url": "https://docs.umami.is/docs",
+      "checkedOn": "2026-12-08"
     },
     {
       "label": "Umami GitHub",
       "url": "https://github.com/umami-software/umami",
-      "checkedOn": "2026-08-27"
+      "checkedOn": "2026-12-08"
     },
     {
-      "label": "Umami docs",
-      "url": "https://umami.is/docs",
-      "checkedOn": "2026-08-27"
+      "label": "Umami MIT license",
+      "url": "https://github.com/umami-software/umami/blob/master/LICENSE",
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "label": "Fathom pricing",
+      "url": "https://usefathom.com/pricing",
+      "checkedOn": "2026-12-08"
     }
   ]
 }

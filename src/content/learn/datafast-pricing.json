@@ -1,0 +1,170 @@
+{
+  "title": "DataFast pricing explained: plans, event tiers, trial, and cost as events grow",
+  "slug": "datafast-pricing",
+  "description": "DataFast pricing explained: Starter is $9/month at 10k events. Plans, Growth vs Starter, event tiers, 14-day trial, and what the bill is as events grow.",
+  "seoTitle": "DataFast Pricing 2026: Plans, Event Tiers & Trial",
+  "answerUnderTitle": "DataFast is two plan types billed by monthly events. This page walks Starter versus Growth, every published event band, yearly billing, the 14-day trial, and what the invoice does as events grow.",
+  "publishedOn": "2026-12-15",
+  "category": "primers",
+  "status": "published",
+  "featuredImage": "/learn/datafast-pricing.webp",
+  "featuredImageAlt": "Pixel-art seaside harbor where a rowboat, a cargo boat and a big cargo ship carry growing piles of glowing event cubes past bigger and bigger price tags, with a DataFast flag on the harbor booth.",
+  "ogImage": "/learn/datafast-pricing-og.jpg",
+  "quickAnswer": "DataFast pricing is a hosted event subscription with no free plan. Starter is $9/month for up to 10,000 monthly events, or $90/year. Growth is $19/month at that same 10,000-event band. The 14-day trial does not require a card. If you only need cookieless traffic stats on many sites, hosted Fathom at $15/month for 100,000 pageviews is usually the better buy.",
+  "keyTakeaways": [
+    "Events are pageviews, payments, free-trial sign-ups, and custom goals, counted together across every website on the account.",
+    "Yearly billing is 10 times the monthly price.",
+    "At 100% of the event allowance the dashboard locks. DataFast keeps recording events, and you unlock by upgrading to a band that covers that month.",
+    "Starter is 1 website, 1 team member, and 3 years of retention. Growth is 30 websites, 30 team members, 5+ years of retention, plus social mentions and link attribution.",
+    "Both cards include 100,000 AI bot requests. Extra packs are $9 per additional million requests per month."
+  ],
+  "heroCta": {
+    "toolId": "datafast",
+    "headline": "Want processor revenue next to referrers on a published bill?",
+    "note": "Starter is $9/month for 10,000 events, with a 14-day trial and no card required. Yearly Starter at that band is $90.",
+    "label": "Try DataFast",
+    "afterSection": "how-to-choose"
+  },
+  "toolShortlistHeading": "If DataFast is more (or less) than you need",
+  "faq": [
+    {
+      "question": "How much does DataFast cost?",
+      "answer": "DataFast Starter starts at $9/month for up to 10,000 monthly events ($90/year). Growth starts at $19/month at that same 10,000-event band ($190/year). Published Starter bands then go $19 at 100k, $29 at 200k, $49 at 500k, $69 at 1M, $89 at 2M, $129 at 5M, $169 at 10M, and $199 at 10M+. There is no free plan."
+    },
+    {
+      "question": "Does DataFast have a free trial?",
+      "answer": "Yes. The trial is 14 days and no card is required. The pricing cards say $0.00 due today. After the trial, a paid plan is required. If you do not subscribe, the dashboard locks, tracking stops, and collected data is deleted 7 days after the trial ends."
+    },
+    {
+      "question": "Is there a free DataFast plan?",
+      "answer": "No. DataFast is a paid subscription after the 14-day trial. There is no ongoing free tier on the pricing page or in the terms."
+    },
+    {
+      "question": "What counts as an event on DataFast?",
+      "answer": "An event is any data point the DataFast script tracks: pageviews, payment events, free-trial sign-ups, and custom goals. All types count equally. Usage is pooled across every website on the account for the current monthly billing cycle, including on yearly subscriptions."
+    },
+    {
+      "question": "What happens if I go over my DataFast event limit?",
+      "answer": "DataFast emails you at 75% of the allowance. At 100% the dashboard locks until you upgrade to a band that covers that month’s usage. Events keep being recorded. DataFast does not discard or throttle events when you go over."
+    },
+    {
+      "question": "What is the difference between DataFast Starter and Growth?",
+      "answer": "Both plans use the same event bands. Starter is 1 website, 1 team member, and 3 years of retention. Growth is 30 websites, 30 team members, and 5+ years of retention, plus social mentions (X and Reddit) and X link attribution. At 10,000 events Starter is $9/month and Growth is $19/month."
+    },
+    {
+      "question": "Is yearly DataFast billing cheaper than monthly?",
+      "answer": "Yes. Yearly prices are 10 times the monthly price, which is two months free. The $9 monthly Starter plan is $90/year."
+    },
+    {
+      "question": "When is Fathom cheaper than DataFast?",
+      "answer": "At 100,000 comparable units, hosted Fathom is $15/month for 100,000 pageviews, versus DataFast Starter at $19 and Growth at $39. Fathom also includes at least 50 sites on every plan. DataFast is usually cheaper on one small site well under 100,000 events, and it is the better fit when the weekly question is which channel produced a paying customer."
+    }
+  ],
+  "relatedComparisons": [
+    "fathom-vs-datafast",
+    "plausible-vs-datafast",
+    "google-analytics-vs-datafast"
+  ],
+  "relatedTools": [
+    "datafast",
+    "fathom",
+    "plausible"
+  ],
+  "relatedGuides": [
+    "best-privacy-first-analytics-tools"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/tools/datafast/",
+      "label": "DataFast profile"
+    },
+    {
+      "href": "/compare/fathom-vs-datafast/",
+      "label": "Fathom vs DataFast"
+    },
+    {
+      "href": "/compare/plausible-vs-datafast/",
+      "label": "Plausible vs DataFast"
+    },
+    {
+      "href": "/compare/google-analytics-vs-datafast/",
+      "label": "Google Analytics vs DataFast"
+    },
+    {
+      "href": "/learn/fathom-pricing/",
+      "label": "Fathom pricing"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
+    },
+    {
+      "href": "/learn/setup-events-datafast/",
+      "label": "Set up DataFast events and revenue"
+    },
+    {
+      "href": "/calculators/pricing/",
+      "label": "Analytics pricing calculator"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
+    }
+  ],
+  "toolShortlist": [
+    {
+      "toolId": "datafast",
+      "bestFor": "Indie SaaS that wants Stripe (or similar) revenue by channel. $9/month at 10k events on Starter, 14-day trial, no card required."
+    },
+    {
+      "toolId": "fathom",
+      "bestFor": "Cookieless traffic stats on many sites when you do not need a payment-processor join. $15/month at 100k pageviews."
+    },
+    {
+      "toolId": "plausible",
+      "bestFor": "A small single site that wants a 10,000-pageview hosted floor without connecting Stripe. See Plausible vs DataFast."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-costs",
+      "title": "What it costs",
+      "inToc": true,
+      "content": "[DataFast](https://datafa.st/?via=analyticsvs) is best when you sell online and the weekly question is which marketing channel produced a paying customer. Product fit lives on the [DataFast profile](/tools/datafast/). You pick Starter or Growth, then a monthly event band.\n\nThe published entry plan is **$9/month** for up to **10,000 monthly events** on Starter, or **$90/year**. Growth at that same 10,000-event band is **$19/month**, or **$190/year**.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} There is no free plan. The trial is 14 days and no card is required. The cards say $0.00 due today.\n\nPrices are USD. Yearly prices are 10 times the monthly price. Events are pageviews, payments, and goals you track, counted across all websites on the account.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nConnecting Stripe (or a similar processor) is a separate setup step, not a higher plan. The join itself is on [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Use [Fathom vs DataFast](/compare/fathom-vs-datafast/) if the question is traffic stats versus payment revenue. [Is Google Analytics free?](/learn/google-analytics-cost/) covers staying on GA4 instead."
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you sell on one site, you are well under 100,000 events, and you want processor revenue in the dashboard, start on DataFast Starter at $9/month.\n\nIf you need several sites, extra seats, social mentions, or X link attribution, use Growth. At 10,000 events that is $19/month.\n\nIf you only need cookieless pages, referrers, and goals on many sites, use [Fathom](https://usefathom.com/ref/U4V5UE) instead of paying DataFast Growth for 30 sites. Hosted Fathom starts at $15/month for 100,000 pageviews and includes at least 50 sites. See [Fathom pricing](/learn/fathom-pricing/).\n\nIf Google Ads, Looker Studio, or BigQuery is weekly work, stay on [GA4](/tools/google-analytics-4/), or run it beside DataFast. Compare [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/).\n\nIf the unsolved problem is a click map or recording on a checkout URL, keep DataFast for revenue and size [Hotjar pricing](/learn/hotjar-pricing/) separately. DataFast does not include heatmaps or session replay."
+    },
+    {
+      "id": "event-tiers",
+      "title": "Event tiers",
+      "inToc": true,
+      "content": "DataFast sells two plan types on the same event ladder. The bands below are monthly event ceilings. Start on the 10,000-event band during the trial and measure real usage beside your current tag.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\n| Monthly events | Starter monthly | Starter yearly | Growth monthly | Growth yearly |\n|---|---|---|---|---|\n| 10,000 | **$9** | **$90** | **$19** | **$190** |\n| 100,000 | $19 | $190 | $39 | $390 |\n| 200,000 | $29 | $290 | $59 | $590 |\n| 500,000 | $49 | $490 | $99 | $990 |\n| 1,000,000 | $69 | $690 | $139 | $1,390 |\n| 2,000,000 | $89 | $890 | $179 | $1,790 |\n| 5,000,000 | $129 | $1,290 | $259 | $2,590 |\n| 10,000,000 | $169 | $1,690 | $339 | $3,390 |\n| 10,000,000+ | $199 | $1,990 | $399 | $3,990 |\n\n{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nThe homepage FAQ says to start on 10k events if you are new, 100k or 200k if you already see a couple of hundred visitors a day, and 1M+ if you see 1,000+ visitors a day.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\n### A worked month\n\nA Stripe SaaS with 7,000 pageviews, 80 payments, and 40 trial-signup goals is **7,120 events**. That stays on Starter at **$9/month** ($90/year).\n\nIf that product grows to 90,000 pageviews, 400 payments, and 200 goals, the month is **90,600 events**. Starter moves to the 100,000-event band at **$19/month** ($190/year). Growth at that volume is **$39/month**.\n\nAdd a second marketing site on the same account and you leave Starter, because Starter includes 1 website. Growth at 90,600 events is still **$39/month**.\n\nEvents are not the same unit as a Fathom pageview. Treat a side-by-side table as a planning aid, not a one-to-one invoice match. The [pricing calculator](/calculators/pricing/) uses these DataFast bands."
+    },
+    {
+      "id": "starter-vs-growth",
+      "title": "Starter vs Growth",
+      "inToc": true,
+      "content": "Starter is best for a solo founder on one site. Growth is best when you need more sites, seats, or the social features Starter leaves off.\n\n| | Starter | Growth |\n|---|---|---|\n| Price at 10,000 events | **$9/month** ($90/year) | **$19/month** ($190/year) |\n| Websites | 1 | 30 |\n| Team members | 1 | 30 |\n| Data retention | 3 years | 5+ years |\n| Social mentions (X and Reddit) | No | Yes |\n| X link attribution | No | Yes |\n| API, CLI, and MCP | Yes | Yes |\n| AI bot requests | 100,000 included | 100,000 included |\n\n{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nBoth cards include API, CLI, and MCP. Extra AI bot capacity is **$9/month** per additional million requests.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nRevenue attribution is not a Growth-only switch. You connect a payment provider in Site Settings on either plan. [Connect your payment provider](https://datafa.st/docs/connect-payment-provider) lists Stripe, Lemon Squeezy, Polar, Shopify, and similar.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of December 15th, 2026.}} Setup steps live in [set up events and revenue tracking in DataFast](/learn/setup-events-datafast/).\n\nThe main Starter limitation is capacity: one site, one seat, and 3 years of retention. The main Growth limitation is still product scope. There are no heatmaps, no session replay, and no self-hosted edition."
+    },
+    {
+      "id": "trial-and-overage",
+      "title": "Trial, overage, yearly",
+      "inToc": true,
+      "content": "The trial is **14 days** and **no card is required**.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} After the trial, a subscription is required. If you do not start one, the dashboard locks, event tracking stops, and collected analytics data is deleted **7 days** after the trial ends. If you cancel a paid subscription, tracking continues for **30 days**, then tracking stops and data is deleted.{{cite:Based on [DataFast](https://datafa.st/tos)'s terms as of December 15th, 2026.}}\n\nYearly prices are 10 times monthly. Usage on a yearly subscription is still measured in monthly cycles. You can downgrade later if usage drops, but you still cover excess usage in the current monthly cycle before the lower band applies.{{cite:Based on [DataFast](https://datafa.st/tos)'s terms as of December 15th, 2026.}}\n\nDataFast does not publish a per-event overage fee. It also does not discard events when you go over. At **75%** of the allowance you get an email. At **100%** the dashboard locks until you upgrade to a plan that covers that month’s usage. Collection continues while the dashboard is locked.{{cite:Based on [DataFast](https://datafa.st/tos)'s terms as of December 15th, 2026.}}\n\nThe homepage FAQ matches that lock: tracking continues, and you upgrade to open the dashboard.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}"
+    },
+    {
+      "id": "when-fathom-is-cheaper",
+      "title": "When Fathom is the better buy",
+      "inToc": true,
+      "content": "[Fathom Analytics](https://usefathom.com/ref/U4V5UE) is best when you want cookieless pages, referrers, UTMs, and goals on a vendor-run dashboard, and you can fire a valued event on purchase. Use DataFast if the weekly question is which channel produced the payment record.\n\nHosted Fathom starts at **$15/month** for up to 100,000 monthly pageviews, or **$150/year**. Every hosted plan includes the same features, at least 50 sites, unlimited team members, and unlimited data retention. The 7-day trial requires a card.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 15th, 2026.}}\n\n### Cost at a few volume levels\n\n| Monthly volume | Hosted Fathom | DataFast Starter | DataFast Growth |\n|---|---|---|---|\n| 10,000 | **$15** (100k floor) | **$9** | **$19** |\n| 100,000 | **$15** | $19 | $39 |\n| 200,000 | $25 | $29 | $59 |\n| 500,000 | $45 | $49 | $99 |\n| 1,000,000 | $60 | $69 | $139 |\n\n{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website and [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nPick Fathom when you want many sites, cookieless tracking by default, and unlimited retention at the 100,000-pageview band. Pick DataFast when you are on one site, well under 100,000 events, and you want processor revenue in the dashboard.\n\nFathom revenue tracking is a value on `fathom.trackEvent`, not a Stripe restricted API key. The pair-wise write-up is [Fathom vs DataFast](/compare/fathom-vs-datafast/). Hosted bands and overage for Fathom live on [Fathom pricing](/learn/fathom-pricing/)."
+    }
+  ]
+}

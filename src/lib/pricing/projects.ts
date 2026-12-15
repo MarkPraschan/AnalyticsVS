@@ -36,7 +36,10 @@ export const TOOL_PROJECT_CONFIGS: Record<string, ToolProjectConfig> = {
   },
   umami: {
     includedProjects: 1,
-    plans: [{ name: 'Pro', maxProjects: 10 }, { name: 'Business', maxProjects: 100 }],
+    plans: [
+      { name: 'Pro', maxProjects: 20 },
+      { name: 'Business', maxProjects: Number.POSITIVE_INFINITY },
+    ],
   },
   datafast: {
     includedProjects: 1,

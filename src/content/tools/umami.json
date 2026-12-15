@@ -3,7 +3,7 @@
   "name": "Umami Analytics",
   "slug": "umami",
   "category": "privacy-analytics",
-  "tagline": "Simple, fast, privacy-focused website analytics",
+  "tagline": "Privacy-first Umami Cloud and self-hostable website analytics",
   "website": "https://umami.is",
   "brandColor": "#111827",
   "affiliate": {
@@ -13,7 +13,7 @@
   "alsoConsider": [
     {
       "toolId": "fathom",
-      "note": "Polished hosted privacy analytics if you want less ops than self-hosting Umami — referred customers get $10 off their first invoice.",
+      "note": "Polished hosted privacy analytics if you want less ops than self-hosting Umami. Referred customers get $10 off their first invoice.",
       "compareHref": "/compare/fathom-vs-umami/",
       "compareLabel": "Fathom vs Umami"
     },
@@ -66,22 +66,29 @@
         "limit": 10000000,
         "price": 200,
         "label": "Business (up to 10M events)"
+      },
+      {
+        "limit": 10000001,
+        "price": null,
+        "label": "Enterprise (custom)"
       }
     ],
-    "notes": "Cloud pricing as of Aug 2026. Self-hosted is free. Events include pageviews and custom events.",
+    "hasFreeTrial": true,
+    "notes": "Umami Cloud as of 8 Dec 2026 (https://umami.is/pricing). Hobby is $0 for 100K events, 1 website, 6 months retention. Pro is $20 for 1M events, 20 websites. Business is $200 for 10M events, unlimited websites. Enterprise is custom. Self-hosted is MIT-licensed with no SaaS fee.",
     "projectLimits": {
       "included": 1,
       "plans": [
         {
           "name": "Pro",
-          "maxProjects": 10
+          "maxProjects": 20
         },
         {
           "name": "Business",
-          "maxProjects": 100
+          "maxProjects": 1000000,
+          "notes": "Umami publishes unlimited websites on Business and Enterprise."
         }
       ],
-      "notes": "Hobby is limited to one website; Pro and Business support multiple sites."
+      "notes": "Hobby is limited to one website. Pro includes up to 20 websites. Business and Enterprise have unlimited websites."
     }
   },
   "features": {
@@ -89,14 +96,15 @@
     "gdpr_compliant": true,
     "real_time": true,
     "custom_events": true,
-    "funnels": false,
+    "funnels": true,
     "heatmaps": false,
     "session_recordings": false,
     "ab_testing": false,
     "product_analytics": false,
     "self_hosted": true,
-    "open_source": true
+    "open_source": true,
+    "revenue_tracking": true
   },
-  "seoTitle": "Umami Analytics Review 2026: Cloud vs Self-Hosted & Pricing",
-  "seoDescription": "Umami reviewed: open-source, privacy-first web analytics. Compare Umami Cloud pricing with self-hosting, see its limits, and how it stacks up to Plausible."
+  "seoTitle": "Umami Cloud Pricing 2026: Hobby, Pro, Business",
+  "seoDescription": "Umami Cloud pricing for Umami Analytics: Hobby is $0 up to 100K events, Pro is $20, Business is $200. See Hobby limits, paid tiers, and Cloud vs self-host."
 }

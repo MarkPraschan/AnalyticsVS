@@ -35,6 +35,10 @@
   "afterVerdict": "If you are choosing tools because you need Stripe attribution or revenue-per-channel reports, not only cookieless pageviews, start with [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Affiliate visit links for DataFast use our partner URL; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
+      "href": "/learn/datafast-pricing/",
+      "label": "DataFast pricing: plans, event tiers, and trial"
+    },
+    {
       "href": "/learn/stripe-revenue-attribution/",
       "label": "How Stripe revenue attribution actually works"
     },
@@ -58,7 +62,7 @@
     },
     {
       "title": "Pricing and privacy",
-      "content": "Plausible Cloud Starter is **$9/month** at 10,000 pageviews. DataFast Starter is **$9/month** at 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Events are pageviews, payments, and goals. Those units are not one to one.\n\nPlausible is cookieless by default. DataFast’s default script uses first-party cookies for the strongest revenue matching. The cookieless script’s identifiers rotate about every 24 hours, which weakens multi-day journeys. If channel-to-revenue is why you picked DataFast, stay on the default script. Primer: [cookieless analytics](/learn/cookieless-analytics/).\n\nBoth are lightweight versus GA4 and PostHog on our recorded benches (single-digit KiB transfer and about +250 ms load overhead on the Slow-4G fixture). See individual [benchmark](/benchmarks/) pages for exact numbers."
+      "content": "Plausible Cloud Starter is **$9/month** at 10,000 pageviews. DataFast Starter is **$9/month** at 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} Events are pageviews, payments, and goals. Those units are not one to one. The full DataFast band list is on [DataFast pricing](/learn/datafast-pricing/).\n\nPlausible is cookieless by default. DataFast’s default script uses first-party cookies for the strongest revenue matching. The cookieless script’s identifiers rotate about every 24 hours, which weakens multi-day journeys. If channel-to-revenue is why you picked DataFast, stay on the default script. Primer: [cookieless analytics](/learn/cookieless-analytics/).\n\nBoth are lightweight versus GA4 and PostHog on our recorded benches (single-digit KiB transfer and about +250 ms load overhead on the Slow-4G fixture). See individual [benchmark](/benchmarks/) pages for exact numbers."
     },
     {
       "title": "Affiliate disclosure",

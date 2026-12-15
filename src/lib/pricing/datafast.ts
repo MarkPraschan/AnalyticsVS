@@ -11,6 +11,7 @@ const STARTER_TIERS = [
   { limit: 2_000_000, price: 89 },
   { limit: 5_000_000, price: 129 },
   { limit: 10_000_000, price: 169 },
+  { limit: Number.MAX_SAFE_INTEGER, price: 199, label: '10M+ events' },
 ];
 
 const GROWTH_TIERS = [
@@ -22,6 +23,7 @@ const GROWTH_TIERS = [
   { limit: 2_000_000, price: 179 },
   { limit: 5_000_000, price: 259 },
   { limit: 10_000_000, price: 339 },
+  { limit: Number.MAX_SAFE_INTEGER, price: 399, label: '10M+ events' },
 ];
 
 export function calculateDataFastPricing(input: PricingInput): PricingResult {

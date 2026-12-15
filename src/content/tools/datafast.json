@@ -17,38 +17,16 @@
     "tiers": [
       {
         "limit": 10000,
-        "price": 9
+        "price": 9,
+        "label": "Starter"
       },
       {
-        "limit": 100000,
-        "price": 19
-      },
-      {
-        "limit": 200000,
-        "price": 29
-      },
-      {
-        "limit": 500000,
-        "price": 49
-      },
-      {
-        "limit": 1000000,
-        "price": 69
-      },
-      {
-        "limit": 2000000,
-        "price": 89
-      },
-      {
-        "limit": 5000000,
-        "price": 129
-      },
-      {
-        "limit": 10000000,
-        "price": 169
+        "limit": 10000,
+        "price": 19,
+        "label": "Growth"
       }
     ],
-    "notes": "Starter monthly prices from the DataFast homepage widget (https://datafa.st/#pricing), checked 11 Nov 2026. Events are pageviews, payments, and goals. Growth is a higher base ($19 at 10k events) with 30 sites.",
+    "notes": "Starter is $9/month and Growth is $19/month at 10,000 events (https://datafa.st/#pricing), checked 15 Dec 2026. Full event bands: /learn/datafast-pricing/.",
     "hasFreeTrial": true,
     "projectLimits": {
       "included": 1,
@@ -76,6 +54,10 @@
   },
   "relatedLinks": [
     {
+      "href": "/learn/datafast-pricing/",
+      "label": "DataFast pricing"
+    },
+    {
       "href": "/compare/fathom-vs-datafast/",
       "label": "Fathom vs DataFast"
     },
@@ -100,6 +82,6 @@
       "label": "Hotjar pricing (heatmaps beside DataFast)"
     }
   ],
-  "seoTitle": "DataFast Review 2026: Revenue Analytics, Pricing & Limits",
-  "seoDescription": "DataFast reviewed: revenue-first web analytics with Stripe attribution. See pricing, script benchmarks, limits, and how it compares to PostHog, Plausible."
+  "seoTitle": "DataFast Review 2026: Stripe Revenue Analytics",
+  "seoDescription": "DataFast reviewed: revenue-first web analytics with Stripe attribution. Script benchmarks, limits, and how it compares to PostHog, Plausible, and Fathom."
 }

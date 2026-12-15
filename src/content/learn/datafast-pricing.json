@@ -7,6 +7,9 @@
   "publishedOn": "2026-12-15",
   "category": "primers",
   "status": "published",
+  "featuredImage": "/learn/datafast-pricing.webp",
+  "featuredImageAlt": "Pixel-art seaside harbor where a rowboat, a cargo boat and a big cargo ship carry growing piles of glowing event cubes past bigger and bigger price tags, with a DataFast flag on the harbor booth.",
+  "ogImage": "/learn/datafast-pricing-og.jpg",
   "quickAnswer": "DataFast pricing is a hosted event subscription with no free plan. Starter is $9/month for up to 10,000 monthly events, or $90/year. Growth is $19/month at that same 10,000-event band. The 14-day trial does not require a card. If you only need cookieless traffic stats on many sites, hosted Fathom at $15/month for 100,000 pageviews is usually the better buy.",
   "keyTakeaways": [
     "Events are pageviews, payments, free-trial sign-ups, and custom goals, counted together across every website on the account.",

@@ -3,7 +3,7 @@
   "name": "Google Analytics 4",
   "slug": "google-analytics-4",
   "category": "web-analytics",
-  "tagline": "Enterprise-grade web and app analytics from Google",
+  "tagline": "Event-based web and app analytics with Google Ads and Search Console linking",
   "website": "https://analytics.google.com",
   "brandColor": "#E37400",
   "affiliate": {
@@ -34,13 +34,13 @@
   "relatedLinks": [
     {
       "href": "/learn/google-analytics-cost/",
-      "label": "Is Google Analytics free? GA4 cost"
+      "label": "Google Analytics cost"
     },
     {
       "href": "/tools/google-analytics-360/",
       "label": "Google Analytics 360 pricing"
     }
   ],
-  "seoTitle": "Google Analytics 4 Review 2026: Free GA4 Cost and Limits",
-  "seoDescription": "Is Google Analytics 4 free? Standard GA4 is $0. See published limits, hidden costs, and when free GA4 is enough. 360 pricing is on a separate page."
+  "seoTitle": "Google Analytics 4 Review 2026: Features, Ads Fit",
+  "seoDescription": "Google Analytics 4 product review covering features, typical setup, Google Ads and Search Console fit, and published property limits at a glance."
 }

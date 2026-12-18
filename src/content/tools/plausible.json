@@ -47,14 +47,14 @@
       }
     ],
     "hasFreeTrial": true,
-    "notes": "Cloud Starter is one site. At 10,000 pageviews Growth is $14/month (up to 3 sites) and Business is $19/month. 30-day trial, no card required. Community Edition is free self-hosted software.",
+    "notes": "Cloud Starter is one site. At 10,000 pageviews Growth is $14/month (up to 3 sites) and Business is $19/month. 30-day trial, no card required. Community Edition is free self-hosted software. Vendor homepage widget checked 18 Dec 2026.",
     "projectLimits": {
       "included": 1,
       "plans": [
         {
           "name": "Growth",
           "maxProjects": 3,
-          "notes": "Homepage Growth plan: up to 3 sites on one subscription (checked 24 Nov 2026)."
+          "notes": "Homepage Growth plan: up to 3 sites on one subscription (checked 18 Dec 2026)."
         }
       ]
     }
@@ -72,6 +72,20 @@
     "self_hosted": true,
     "open_source": true
   },
+  "relatedLinks": [
+    {
+      "href": "/compare/matomo-vs-plausible/",
+      "label": "Plausible vs Matomo"
+    },
+    {
+      "href": "/learn/self-hosted-web-analytics/",
+      "label": "Self-hosted web analytics (Plausible CE)"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    }
+  ],
   "seoTitle": "Plausible Analytics Review 2026: Pricing, Privacy & Limits",
-  "seoDescription": "Plausible Analytics reviewed: cookie-free tracking, pricing by pageviews, script speed benchmarks, limits, and how it compares to Fathom, Umami and GA4."
+  "seoDescription": "Plausible Analytics reviewed: cookieless Cloud pricing from $9/month, a 30-day trial, Community Edition self-hosting, and when a light dashboard is enough."
 }

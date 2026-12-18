@@ -19,7 +19,7 @@
       "id": "heatmaps-recordings",
       "title": "Heatmaps & recordings",
       "dimension": "product-capabilities",
-      "content": "Hotjar is best when you need click, move, and scroll heatmaps plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. High-traffic sites need higher tiers or filters to stay within quota. Mask sensitive fields in forms and exclude admin areas before going live.\n\nHotjar complements analytics. It rarely replaces them. Most teams keep a traffic tool and add Hotjar for UX diagnosis. If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
+      "content": "Hotjar is best when you need click, move, and scroll [website heatmaps](/learn/website-heatmaps/) plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. High-traffic sites need higher tiers or filters to stay within quota. Mask sensitive fields in forms and exclude admin areas before going live.\n\nHotjar complements analytics. It rarely replaces them. Most teams keep a traffic tool and add Hotjar for UX diagnosis. If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
     },
     {
       "id": "feedback-tools",
@@ -66,8 +66,9 @@
     }
   ],
   "sources": [
-    { "label": "Hotjar pricing (redirects to Contentsquare)", "url": "https://www.hotjar.com/pricing/", "checkedOn": "2026-11-30" },
-    { "label": "Contentsquare pricing", "url": "https://www.contentsquare.com/pricing/", "checkedOn": "2026-11-30" },
+    { "label": "Hotjar pricing (redirects to Contentsquare)", "url": "https://www.hotjar.com/pricing/", "checkedOn": "2026-12-16" },
+    { "label": "Contentsquare pricing", "url": "https://www.contentsquare.com/pricing/", "checkedOn": "2026-12-16" },
+    { "label": "Contentsquare heatmap types", "url": "https://support.contentsquare.com/hc/en-us/articles/37271834111633-Types-of-Heatmaps", "checkedOn": "2026-12-16" },
     { "label": "Hotjar privacy", "url": "https://www.hotjar.com/legal/policies/privacy/", "checkedOn": "2026-08-27" },
     { "label": "Hotjar installation docs", "url": "https://help.hotjar.com/hc/en-us/articles/115009336727", "checkedOn": "2026-08-27" }
   ]

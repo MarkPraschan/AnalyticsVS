@@ -57,6 +57,10 @@
   },
   "relatedLinks": [
     {
+      "href": "/learn/website-heatmaps/",
+      "label": "Website heatmaps (click, scroll, move maps)"
+    },
+    {
       "href": "/learn/hotjar-pricing/",
       "label": "Hotjar pricing explained"
     },

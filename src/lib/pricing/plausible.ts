@@ -9,8 +9,8 @@ const STARTER_TIERS = [
   { limit: 500_000, price: 49 },
   { limit: 1_000_000, price: 69 },
   { limit: 2_000_000, price: 89 },
-  { limit: 5_000_000, price: 109 },
-  { limit: 10_000_000, price: 149 },
+  { limit: 5_000_000, price: 129 },
+  { limit: 10_000_000, price: 169 },
 ];
 
 export function calculatePlausiblePricing(input: PricingInput): PricingResult {

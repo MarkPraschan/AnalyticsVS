@@ -8,7 +8,8 @@
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/website-heatmaps.webp",
-  "featuredImageAlt": "Pixel-art illustration of a team inspecting a giant website heatmap labeled Website Heatmaps, with click, movement, and scroll hotspots, plus Hotjar and Matomo workstations.",
+  "featuredImageAlt": "Pixel-art illustration of a shopkeeper wearing thermal goggles that reveal heatmap hotspots on a Buy now button and a glowing footprint trail through a store, under a Hotjar sign.",
+  "ogImage": "/learn/website-heatmaps-og.jpg",
   "quickAnswer": "A website heatmap is an aggregate picture of clicks, scrolls, and mouse movement on one URL. It is not a traffic report, and Google Analytics 4 does not include a native click map. Use Microsoft Clarity if you only need a free heatmap tool; use Hotjar when you want surveys next to click maps, and keep a separate tag such as Fathom for channels.",
   "keyTakeaways": [
     "Click maps, scroll maps, and move maps answer layout questions on a page you already know matters. They do not tell you which ad or email sent the visit.",

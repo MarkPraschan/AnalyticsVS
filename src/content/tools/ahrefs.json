@@ -53,6 +53,24 @@
     "open_source": false,
     "revenue_tracking": false
   },
+  "relatedLinks": [
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/ga4-alternatives-gdpr/",
+      "label": "GA4 alternatives for GDPR"
+    },
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics"
+    },
+    {
+      "href": "/tools/plausible/",
+      "label": "Plausible Analytics"
+    }
+  ],
   "seoTitle": "Ahrefs Web Analytics Review 2026: Free, Cookieless, Pricing",
   "seoDescription": "Ahrefs Web Analytics reviewed: free up to 1M events a month per project, no cookies, AI traffic and Search Console data, plus how it stacks up to GA4.",
   "fallbackRelated": [

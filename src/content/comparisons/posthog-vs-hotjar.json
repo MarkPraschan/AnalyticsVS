@@ -39,7 +39,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Both advertise session replay, but the surrounding product differs. PostHog replay is meant to sit next to product events, funnels, and flags. Hotjar replay sits next to heatmaps and surveys for page-level UX.\n\nIf you only need to watch users on the pricing page, Hotjar is usually the shorter path. If you need to watch users who failed activation after signup, PostHog’s event-linked workflow wins.\n\nIf you are leaving Hotjar for reasons other than product analytics (price, surveys, or a free heatmap tool), see [Hotjar alternatives](/learn/hotjar-alternatives/). Dollar-for-dollar recording volume lives on [session replay pricing](/learn/session-replay-pricing/). Plan names live on [Hotjar pricing](/learn/hotjar-pricing/)."
+      "content": "Both advertise session replay, but the surrounding product differs. [PostHog](/tools/posthog/) replay is meant to sit next to product events, funnels, and flags. [Hotjar](/tools/hotjar/) replay sits next to heatmaps and surveys for page-level UX.\n\nIf you only need to watch users on the pricing page, Hotjar is usually the shorter path. If you need to watch users who failed activation after signup, PostHog’s event-linked workflow wins.\n\nIf you are leaving Hotjar for reasons other than product analytics (price, surveys, or a free heatmap tool), see [Hotjar alternatives](/learn/hotjar-alternatives/). Dollar-for-dollar recording volume lives on [session replay pricing](/learn/session-replay-pricing/). Plan names live on [Hotjar pricing](/learn/hotjar-pricing/)."
     },
     {
       "title": "Pricing",
@@ -63,6 +63,14 @@
     {
       "href": "/learn/hotjar-pricing/",
       "label": "Hotjar (Contentsquare) plan prices"
+    },
+    {
+      "href": "/tools/hotjar/",
+      "label": "Hotjar profile"
+    },
+    {
+      "href": "/tools/posthog/",
+      "label": "PostHog profile"
     }
   ],
   "seoTitle": "PostHog vs Hotjar 2026: Session Replay, Heatmaps & Pricing",

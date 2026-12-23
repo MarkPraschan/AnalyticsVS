@@ -49,8 +49,16 @@
       "label": "Umami Cloud plans and pricing"
     },
     {
+      "href": "/tools/google-analytics-4/",
+      "label": "Google Analytics 4 profile"
+    },
+    {
       "href": "/learn/self-hosted-web-analytics/",
       "label": "Self-hosted web analytics"
+    },
+    {
+      "href": "/learn/ga4-alternatives-gdpr/",
+      "label": "GA4 alternatives for GDPR"
     }
   ],
   "seoTitle": "Umami vs Google Analytics 4 (2026): Privacy, Cost, Features",

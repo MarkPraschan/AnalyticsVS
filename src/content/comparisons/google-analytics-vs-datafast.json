@@ -39,6 +39,10 @@
       "label": "DataFast pricing: plans, event tiers, and trial"
     },
     {
+      "href": "/tools/datafast/",
+      "label": "DataFast profile"
+    },
+    {
       "href": "/learn/stripe-revenue-attribution/",
       "label": "Stripe revenue attribution primer"
     },
@@ -58,7 +62,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} Event bands, yearly billing, and overage are on [DataFast pricing](/learn/datafast-pricing/).\n\nIf you only need cookieless pages, referrers, and goals, use [Fathom](/tools/fathom/) instead. Hosted Fathom starts at $15/month for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf explorations are sampled or BigQuery export is truncated, get a 360 quote or a warehouse tool. DataFast will not raise those ceilings."
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want to see which marketing channels bring in paying customers, [DataFast](/tools/datafast/) is the simpler choice. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} Event bands, yearly billing, and overage are on [DataFast pricing](/learn/datafast-pricing/).\n\nIf you only need cookieless pages, referrers, and goals, use [Fathom](/tools/fathom/) instead. Hosted Fathom starts at $15/month for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf explorations are sampled or BigQuery export is truncated, get a 360 quote or a warehouse tool. DataFast will not raise those ceilings."
     },
     {
       "title": "Instrumentation tax",

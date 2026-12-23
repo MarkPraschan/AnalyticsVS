@@ -73,6 +73,14 @@
     {
       "href": "/compare/plausible-vs-fathom/",
       "label": "Plausible vs Fathom"
+    },
+    {
+      "href": "/compare/fathom-vs-matomo/",
+      "label": "Matomo vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-umami/",
+      "label": "Google Analytics vs Umami"
     }
   ],
   "toolShortlistHeading": "Directory tools to shortlist",
@@ -128,7 +136,7 @@
     {
       "id": "matomo",
       "title": "Matomo",
-      "content": "[Matomo](/tools/matomo/) is best when you need GA-like depth and will accept cookies or operational work. Matomo Cloud stores data in Frankfurt.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 30th, 2026.}} Matomo Cloud publishes a 50,000-hit Cloud plan at **€22/month excl. tax** ($26).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}} On-Premise Team starts at **€230/month** and bundles Heatmaps and Session Recording.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}}\n\nUse Plausible or Fathom instead if you only wanted a light cookieless tag. Matomo uses cookies by default. Optional cookieless mode hurts unique-visitor and delayed-conversion accuracy.{{cite:Based on [Matomo](https://matomo.org/faq/general/faq_156/)'s documentation as of November 30th, 2026.}} Compare [Google Analytics vs Matomo](/compare/google-analytics-vs-matomo/) and [Matomo vs Plausible](/compare/matomo-vs-plausible/).",
+      "content": "[Matomo](/tools/matomo/) is best when you need GA-like depth and will accept cookies or operational work. Matomo Cloud stores data in Frankfurt.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of November 30th, 2026.}} Matomo Cloud publishes a 50,000-hit Cloud plan at **€22/month excl. tax** ($26).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}} On-Premise Team starts at **€230/month** and bundles Heatmaps and Session Recording.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}}\n\nUse Plausible or Fathom instead if you only wanted a light cookieless tag. Matomo uses cookies by default. Optional cookieless mode hurts unique-visitor and delayed-conversion accuracy.{{cite:Based on [Matomo](https://matomo.org/faq/general/faq_156/)'s documentation as of November 30th, 2026.}} Compare [Google Analytics vs Matomo](/compare/google-analytics-vs-matomo/), [Matomo vs Fathom](/compare/fathom-vs-matomo/), and [Matomo vs Plausible](/compare/matomo-vs-plausible/).",
       "inToc": true
     },
     {

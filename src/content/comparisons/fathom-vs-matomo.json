@@ -35,7 +35,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "This is not two skins of the same dashboard. Fathom is a lightweight hosted privacy analytics product. Matomo is a full web analytics suite you can run yourself or buy as Cloud.\n\nIf the weekly question is which pages and channels brought traffic, Fathom is enough. If the weekly question is ecommerce, custom dimensions, heatmaps, or data that never leaves your servers, look at Matomo.\n\nFor another hosted privacy peer, see [Plausible vs Fathom](/compare/plausible-vs-fathom/). For Matomo against a lighter privacy SaaS, see [Matomo vs Plausible](/compare/matomo-vs-plausible/). Ops cost for On-Premise is covered in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "content": "This is not two skins of the same dashboard. [Fathom](/tools/fathom/) is a lightweight hosted privacy analytics product. [Matomo](/tools/matomo/) is a full web analytics suite you can run yourself or buy as Cloud.\n\nIf the weekly question is which pages and channels brought traffic, Fathom is enough. If the weekly question is ecommerce, custom dimensions, heatmaps, or data that never leaves your servers, look at Matomo.\n\nFor another hosted privacy peer, see [Plausible vs Fathom](/compare/plausible-vs-fathom/). For Matomo against a lighter privacy SaaS, see [Matomo vs Plausible](/compare/matomo-vs-plausible/). Ops cost for On-Premise is covered in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
       "title": "Pricing",
@@ -82,6 +82,14 @@
     {
       "href": "/learn/ga4-alternatives-gdpr/",
       "label": "GA4 alternatives when GDPR is the pain"
+    },
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
+    },
+    {
+      "href": "/tools/matomo/",
+      "label": "Matomo profile"
     }
   ],
   "seoTitle": "Matomo vs Fathom (2026): Privacy, Hosting, Price",

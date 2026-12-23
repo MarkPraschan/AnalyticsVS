@@ -54,6 +54,10 @@
     {
       "href": "/learn/hotjar-alternatives/",
       "label": "Hotjar alternatives"
+    },
+    {
+      "href": "/compare/fathom-vs-posthog/",
+      "label": "Fathom vs PostHog"
     }
   ],
   "toolShortlistHeading": "Directory tools to shortlist",
@@ -89,7 +93,7 @@
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you mainly need marketing-site referrers and a signup goal on a homepage, docs, and pricing page, Plausible or Fathom is the simpler choice. If the $9 entry at 10,000 pageviews matters, Plausible is the cheaper start. If you run several domains on one bill, Fathom is the simpler choice at $15 for 100,000 pageviews.\n\nIf you need Google Ads or Search attribution every week, keep GA4 on the marketing property. Still add a light tag if GA4's noise blocks decisions.\n\nIf people already sign in and you need fewer than ten named events such as signup completed, project created, or invite sent, add PostHog in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you put the product SDK on the marketing homepage.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice. DataFast is not a replacement for in-app funnels. See [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a specific URL has traffic and a layout problem, add Hotjar or PostHog replay beside the traffic tag, not instead of it.",
+      "content": "If you mainly need marketing-site referrers and a signup goal on a homepage, docs, and pricing page, Plausible or Fathom is the simpler choice. If the $9 entry at 10,000 pageviews matters, Plausible is the cheaper start. If you run several domains on one bill, Fathom is the simpler choice at $15 for 100,000 pageviews.\n\nIf you need Google Ads or Search attribution every week, keep GA4 on the marketing property. Still add a light tag if GA4's noise blocks decisions.\n\nIf people already sign in and you need fewer than ten named events such as signup completed, project created, or invite sent, add PostHog in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you put the product SDK on the marketing homepage. If the marketing site is cookieless Fathom and the app is PostHog, see [Fathom vs PostHog](/compare/fathom-vs-posthog/).\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice. DataFast is not a replacement for in-app funnels. See [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a specific URL has traffic and a layout problem, add Hotjar or PostHog replay beside the traffic tag, not instead of it.",
       "inToc": true
     },
     {

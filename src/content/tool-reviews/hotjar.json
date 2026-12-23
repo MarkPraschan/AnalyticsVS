@@ -19,7 +19,7 @@
       "id": "heatmaps-recordings",
       "title": "Heatmaps & recordings",
       "dimension": "product-capabilities",
-      "content": "Hotjar is best when you need click, move, and scroll [website heatmaps](/learn/website-heatmaps/) plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. High-traffic sites need higher tiers or filters to stay within quota. Mask sensitive fields in forms and exclude admin areas before going live.\n\nHotjar complements analytics. It rarely replaces them. Most teams keep a traffic tool and add Hotjar for UX diagnosis. If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
+      "content": "Hotjar is best when you need click, move, and scroll [website heatmaps](/learn/website-heatmaps/) plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. High-traffic sites need higher tiers or filters to stay within quota. Mask sensitive fields in forms and exclude admin areas before going live.\n\nHotjar complements analytics. It rarely replaces them. Most teams keep a traffic tool and add Hotjar for UX diagnosis. If you already run GA4 for channels and want heatmaps on a known URL, see [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/). If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
     },
     {
       "id": "feedback-tools",
@@ -50,7 +50,7 @@
     },
     {
       "question": "Do I still need Google Analytics with Hotjar?",
-      "answer": "Usually yes. Hotjar explains behavior on pages. GA4 or Plausible still tells you traffic volume and acquisition channels. A cheaper pairing is Fathom or DataFast plus Hotjar Free, instead of scaling Hotjar session packs to count visits."
+      "answer": "Usually yes. Hotjar explains behavior on pages. [GA4](/tools/google-analytics-4/) or Plausible still tells you traffic volume and acquisition channels. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/). A cheaper pairing is [Fathom](/tools/fathom/) or DataFast plus Hotjar Free, instead of scaling Hotjar session packs to count visits."
     },
     {
       "question": "Is Hotjar GDPR-compliant?",

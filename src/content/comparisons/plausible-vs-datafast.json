@@ -58,7 +58,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Plausible answers where traffic came from and which pages convert to goals. DataFast answers that plus which channel led to **paid** customers.\n\nIf you do not have online payments, DataFast’s differentiator is unused. Pick Plausible or Fathom instead. See [Fathom vs DataFast](/compare/fathom-vs-datafast/) if you want Fathom’s hosted shape, and [Stripe revenue attribution](/learn/stripe-revenue-attribution/) if the join itself is the job."
+      "content": "[Plausible](/tools/plausible/) answers where traffic came from and which pages convert to goals. [DataFast](/tools/datafast/) answers that plus which channel led to **paid** customers.\n\nIf you do not have online payments, DataFast’s differentiator is unused. Pick Plausible or [Fathom](/tools/fathom/) instead. See [Fathom vs DataFast](/compare/fathom-vs-datafast/) if you want Fathom’s hosted shape, and [Stripe revenue attribution](/learn/stripe-revenue-attribution/) if the join itself is the job."
     },
     {
       "title": "Pricing and privacy",

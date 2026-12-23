@@ -43,6 +43,28 @@
     }
   ],
   "afterVerdict": "If the weekly question is pages and referrers without Google’s dashboard, [Plausible](https://plausible.io/) and [Fathom](https://usefathom.com/ref/U4V5UE) are the two hosted cookieless options we would look at first. Compare them on [Plausible vs Fathom](/compare/plausible-vs-fathom/). Stay on GA4 when Ads or BigQuery is weekly work. Limits and hidden costs are in [Is Google Analytics free?](/learn/google-analytics-cost/).",
+  "relatedLinks": [
+    {
+      "href": "/learn/google-analytics-cost/",
+      "label": "Is Google Analytics free? Cost and limits"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web vs product analytics"
+    },
+    {
+      "href": "/compare/plausible-vs-fathom/",
+      "label": "Plausible vs Fathom"
+    },
+    {
+      "href": "/compare/fathom-vs-posthog/",
+      "label": "Fathom vs PostHog"
+    }
+  ],
   "seoTitle": "Plausible vs Google Analytics 4 (2026): Privacy, Cost, Speed",
   "seoDescription": "Plausible vs Google Analytics 4 compared: privacy and consent, pricing, script speed benchmarks and reporting depth. See which one fits your website."
 }

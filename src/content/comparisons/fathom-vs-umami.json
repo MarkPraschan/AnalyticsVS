@@ -35,7 +35,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "We already publish [Plausible vs Fathom](/compare/plausible-vs-fathom/) and [Plausible vs Umami](/compare/plausible-vs-umami/). This page closes the third side: managed polish versus open-source ownership.\n\nFathom is best when you want a hosted cookieless dashboard and support, with at least 50 sites on the entry plan. Use Umami if you want MIT-licensed self-hosting, or Umami Cloud Hobby when a **$0** hosted start is enough. Many teams still land on Plausible as the default compromise.\n\n[Fathom Lite](https://usefathom.com/pricing/lite) is a separate free self-hosted download with fewer features and no vendor support. It is not hosted Fathom in a container. Ops cost for self-hosting is in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+      "content": "We already publish [Plausible vs Fathom](/compare/plausible-vs-fathom/) and [Plausible vs Umami](/compare/plausible-vs-umami/). This page closes the third side: managed polish versus open-source ownership.\n\n[Fathom](/tools/fathom/) is best when you want a hosted cookieless dashboard and support, with at least 50 sites on the entry plan. Use [Umami](/tools/umami/) if you want MIT-licensed self-hosting, or Umami Cloud Hobby when a **$0** hosted start is enough. Many teams still land on Plausible as the default compromise.\n\n[Fathom Lite](https://usefathom.com/pricing/lite) is a separate free self-hosted download with fewer features and no vendor support. It is not hosted Fathom in a container. Ops cost for self-hosting is in [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
     },
     {
       "title": "Pricing",
@@ -48,8 +48,16 @@
   ],
   "relatedLinks": [
     {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
+    },
+    {
       "href": "/tools/umami/",
       "label": "Umami Cloud plans and pricing"
+    },
+    {
+      "href": "/compare/google-analytics-vs-umami/",
+      "label": "Google Analytics vs Umami"
     },
     {
       "href": "/learn/self-hosted-web-analytics/",

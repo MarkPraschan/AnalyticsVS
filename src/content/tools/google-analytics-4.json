@@ -39,6 +39,38 @@
     {
       "href": "/tools/google-analytics-360/",
       "label": "Google Analytics 360 pricing"
+    },
+    {
+      "href": "/compare/google-analytics-vs-plausible/",
+      "label": "Google Analytics vs Plausible"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog"
+    },
+    {
+      "href": "/compare/google-analytics-vs-matomo/",
+      "label": "Google Analytics vs Matomo"
+    },
+    {
+      "href": "/compare/google-analytics-vs-umami/",
+      "label": "Google Analytics vs Umami"
+    },
+    {
+      "href": "/compare/google-analytics-vs-datafast/",
+      "label": "Google Analytics vs DataFast"
+    },
+    {
+      "href": "/compare/google-analytics-vs-hotjar/",
+      "label": "Google Analytics vs Hotjar"
+    },
+    {
+      "href": "/compare/google-analytics-4-vs-google-analytics-360/",
+      "label": "Google Analytics 4 vs Google Analytics 360"
     }
   ],
   "seoTitle": "Google Analytics 4 Review 2026: Features, Ads Fit",

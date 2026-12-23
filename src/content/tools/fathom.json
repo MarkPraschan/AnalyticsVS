@@ -58,7 +58,7 @@
       }
     ],
     "hasFreeTrial": true,
-    "notes": "Vendor pricing checked 3 Dec 2026 (https://usefathom.com/pricing). Custom events count toward the pageview allowance. Extra sites in packs of 50 for $10/month or $100/year. Published hosted bands continue through 25M pageviews; above that is custom. Plan-by-plan walkthrough: /learn/fathom-pricing/.",
+    "notes": "Vendor pricing checked 3 Dec 2026 (https://usefathom.com/pricing). Custom events count toward the pageview allowance. Extra sites in packs of 50 for $10/month or $100/year. Published hosted bands continue through 25M pageviews; above that is custom. Plan-by-plan walkthrough: [Fathom pricing](/learn/fathom-pricing/).",
     "projectLimits": {
       "included": 50,
       "billingModel": "tiered",

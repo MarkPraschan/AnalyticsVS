@@ -19,13 +19,13 @@
       "id": "product-analytics",
       "title": "Product analytics",
       "dimension": "product-capabilities",
-      "content": "PostHog is best when the weekly questions are activation, feature adoption, and churn signals inside a product. Core reports include funnels, retention, paths, trends, and user-level profiles when people are identified. Autocapture can track clicks and pageviews on web with minimal code. Serious teams still define named events for trustworthy metrics.\n\nUnlike GA4, PostHog is built for SaaS product questions, not just marketing landing pages. SQL insights extend power users.\n\nEvent volume drives cost on Cloud. Disciplined instrumentation keeps bills predictable. Our [PostHog events primer](/learn/setup-events-posthog/) covers autocapture versus named events."
+      "content": "PostHog is best when the weekly questions are activation, feature adoption, and churn signals inside a product. Core reports include funnels, retention, paths, trends, and user-level profiles when people are identified. Autocapture can track clicks and pageviews on web with minimal code. Serious teams still define named events for trustworthy metrics.\n\nUnlike GA4, PostHog is built for SaaS product questions, not just marketing landing pages. SQL insights extend power users. For cookieless marketing traffic instead of in-app events, see [Fathom vs PostHog](/compare/fathom-vs-posthog/).\n\nEvent volume drives cost on Cloud. Disciplined instrumentation keeps bills predictable. Our [PostHog events primer](/learn/setup-events-posthog/) covers autocapture versus named events."
     },
     {
       "id": "flags-replay-experiments",
       "title": "Flags, replay, experiments",
       "dimension": "product-capabilities",
-      "content": "PostHog is best when you want feature flags, session replay, and experiments in one stack instead of stitching Hotjar, LaunchDarkly, and Optimizely. For early-stage teams, consolidation reduces integration tax.\n\nSession replay helps debug UX friction. Flags enable gradual rollouts. Experiments tie metrics to variants. Each capability adds script weight and a privacy-review surface. Disclose replay to users where required.\n\nNot every team needs all modules on day one. PostHog lets you enable capabilities incrementally. Cloud includes **5,000 web recordings** free per month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}"
+      "content": "PostHog is best when you want feature flags, session replay, and experiments in one stack instead of stitching [Hotjar](/tools/hotjar/), LaunchDarkly, and Optimizely. For early-stage teams, consolidation reduces integration tax. If heatmaps and surveys are the job, not product events, see [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nSession replay helps debug UX friction. Flags enable gradual rollouts. Experiments tie metrics to variants. Each capability adds script weight and a privacy-review surface. Disclose replay to users where required.\n\nNot every team needs all modules on day one. PostHog lets you enable capabilities incrementally. Cloud includes **5,000 web recordings** free per month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}"
     },
     {
       "id": "deployment",
@@ -59,7 +59,7 @@
     },
     {
       "question": "PostHog vs Hotjar?",
-      "answer": "Hotjar leads on heatmaps and qualitative UX for marketers, with surveys next to recordings. PostHog leads on product analytics, flags, and engineering-centric experimentation in one stack."
+      "answer": "[Hotjar](/tools/hotjar/) leads on heatmaps and qualitative UX for marketers, with surveys next to recordings. PostHog leads on product analytics, flags, and engineering-centric experimentation in one stack. Full pair write-up: [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
     }
   ],
   "sources": [

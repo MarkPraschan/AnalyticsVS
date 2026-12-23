@@ -35,11 +35,33 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Founders often search PostHog vs Plausible when deciding whether a simple analytics tool is enough. If your questions are product questions, Plausible will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy and noisy.\n\nPlausible is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Plausible on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/) if you prefer Fathom’s hosted shape."
+      "content": "Founders often search PostHog vs Plausible when deciding whether a simple analytics tool is enough. If your questions are product questions, [Plausible](/tools/plausible/) will feel empty quickly. If your questions are traffic questions, [PostHog](/tools/posthog/) will feel heavy and noisy.\n\nPlausible is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Plausible on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/) if you prefer Fathom’s hosted shape."
     },
     {
       "title": "Pricing and self-hosting",
       "content": "Plausible Cloud Starter is **$9/month** at 10,000 pageviews.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} PostHog Cloud includes 1 million analytics events and **5,000** session recordings free every month, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nBoth offer self-hosted paths. Plausible Community Edition is a lighter ops footprint than full PostHog. Most startups should start on each vendor’s cloud and revisit self-hosting for compliance or cost later. Ops primer: [self-hosted web analytics](/learn/self-hosted-web-analytics/)."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/learn/google-analytics-cost/",
+      "label": "Is Google Analytics free? Cost and limits"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web vs product analytics"
+    },
+    {
+      "href": "/compare/fathom-vs-posthog/",
+      "label": "Fathom vs PostHog"
+    },
+    {
+      "href": "/compare/plausible-vs-fathom/",
+      "label": "Plausible vs Fathom"
     }
   ],
   "seoTitle": "PostHog vs Plausible 2026: Product vs Privacy Analytics",

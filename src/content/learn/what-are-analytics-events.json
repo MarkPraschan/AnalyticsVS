@@ -44,6 +44,10 @@
       "label": "Web vs product analytics"
     },
     {
+      "href": "/learn/setup-events-posthog/",
+      "label": "Set up events in PostHog"
+    },
+    {
       "href": "/calculators/pricing/",
       "label": "Pricing calculator"
     }
@@ -95,7 +99,7 @@
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you mainly want traffic and a few conversion goals on a blog or marketing site, Plausible or Fathom is the simpler choice.\n\nIf you mainly want multi-step journeys inside a logged-in app, PostHog or a mature GA4 property is the better fit.\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice.\n\nIf you are unsure which side you are on, read [pageviews vs events](/learn/pageviews-vs-events/) and [web vs product analytics](/learn/web-vs-product-analytics/) before you pick a vendor.",
+      "content": "If you mainly want traffic and a few conversion goals on a blog or marketing site, Plausible or Fathom is the simpler choice.\n\nIf you mainly want multi-step journeys inside a logged-in app, PostHog or a mature GA4 property is the better fit. Practical setup is in [set up events in PostHog](/learn/setup-events-posthog/).\n\nIf you mainly want to see which marketing channels bring in paying customers, DataFast is the simpler choice.\n\nIf you are unsure which side you are on, read [pageviews vs events](/learn/pageviews-vs-events/) and [web vs product analytics](/learn/web-vs-product-analytics/) before you pick a vendor.",
       "inToc": true
     },
     {

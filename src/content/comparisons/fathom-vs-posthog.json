@@ -39,7 +39,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Founders often search Fathom vs PostHog when deciding whether a simple analytics tool is enough. If your questions are product questions (activation, retention, flags), Fathom will feel empty quickly. If your questions are traffic questions, PostHog will feel heavy.\n\nFathom is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Fathom on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/)."
+      "content": "Founders often search Fathom vs PostHog when deciding whether a simple analytics tool is enough. If your questions are product questions (activation, retention, flags), [Fathom](/tools/fathom/) will feel empty quickly. If your questions are traffic questions, [PostHog](/tools/posthog/) will feel heavy.\n\nFathom is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Fathom on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) if Google Ads still sits on the marketing site."
     },
     {
       "title": "Pricing",
@@ -90,6 +90,18 @@
     {
       "href": "/learn/web-vs-product-analytics/",
       "label": "Web analytics versus product analytics"
+    },
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
+    },
+    {
+      "href": "/tools/posthog/",
+      "label": "PostHog profile"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
     },
     {
       "href": "/tools/hotjar/",

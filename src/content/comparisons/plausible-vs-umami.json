@@ -34,7 +34,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Both are strong privacy-first alternatives to GA4 with lightweight scripts. Plausible is a polished managed cloud product plus an AGPLv3 Community Edition. Umami is MIT-licensed, developer-led, and often cheapest if you self-host, with Umami Cloud as a managed option.\n\nPlausible Cloud is best for a non-technical team that wants cookieless traffic stats without a server. Use Umami if you already ship Docker and want the database on your metal. Use Umami Cloud Hobby if you want the Umami UI at **$0** up to 100,000 events. See [self-hosted web analytics](/learn/self-hosted-web-analytics/) for the ops split, and [Fathom vs Umami](/compare/fathom-vs-umami/) if you want hosted polish without Plausible’s brand."
+      "content": "Both are strong privacy-first alternatives to GA4 with lightweight scripts. Plausible is a polished managed cloud product plus an AGPLv3 Community Edition. Umami is MIT-licensed, developer-led, and often cheapest if you self-host, with Umami Cloud as a managed option.\n\n[Plausible](/tools/plausible/) Cloud is best for a non-technical team that wants cookieless traffic stats without a server. Use [Umami](/tools/umami/) if you already ship Docker and want the database on your metal. Use Umami Cloud Hobby if you want the Umami UI at **$0** up to 100,000 events. See [self-hosted web analytics](/learn/self-hosted-web-analytics/) for the ops split, and [Fathom vs Umami](/compare/fathom-vs-umami/) if you want hosted polish without Plausible’s brand."
     },
     {
       "title": "Pricing",

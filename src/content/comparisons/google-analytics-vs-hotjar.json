@@ -31,7 +31,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "If you need to know which channel or page lost traffic, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you already know the URL and need to see where people hesitate, add [Hotjar](https://invite.contentsquare.com/analyticsvs). Public Growth pricing starts at **$39/month** billed annually ($49/month billed monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nIf you only need free heatmaps and recordings, look at Microsoft Clarity on our [Hotjar alternatives](/learn/hotjar-alternatives/) list instead of paying for Growth packs.\n\nIf replay must follow product events and feature flags, use [PostHog](/tools/posthog/) rather than Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
+      "content": "If you need to know which channel or page lost traffic, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you already know the URL and need to see where people hesitate, add [Hotjar](/tools/hotjar/). Public Growth pricing starts at **$39/month** billed annually ($49/month billed monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nIf you only need free heatmaps and recordings, look at Microsoft Clarity on our [Hotjar alternatives](/learn/hotjar-alternatives/) list instead of paying for Growth packs.\n\nIf replay must follow product events and feature flags, use [PostHog](/tools/posthog/) rather than Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
     },
     {
       "title": "Use them for different jobs",
@@ -47,6 +47,22 @@
     {
       "href": "/learn/hotjar-alternatives/",
       "label": "Hotjar alternatives if you need recordings without Hotjar"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
+    },
+    {
+      "href": "/learn/session-replay-pricing/",
+      "label": "Session replay pricing"
+    },
+    {
+      "href": "/tools/hotjar/",
+      "label": "Hotjar profile"
+    },
+    {
+      "href": "/tools/google-analytics-4/",
+      "label": "Google Analytics 4 profile"
     }
   ],
   "seoTitle": "Google Analytics vs Hotjar (2026): Traffic vs Behavior",

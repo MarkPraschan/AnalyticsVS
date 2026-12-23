@@ -35,7 +35,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf cookie banners are why you are shopping, switch to Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies.\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. See our [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) comparison."
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, [Fathom](/tools/fathom/) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf cookie banners are why you are shopping, switch to Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies.\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. See our [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) comparison."
     },
     {
       "title": "Privacy vs Google’s stack",
@@ -51,6 +51,10 @@
     {
       "href": "/learn/switch-google-analytics-to-fathom/",
       "label": "How to migrate Google Analytics to Fathom"
+    },
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
     },
     {
       "href": "/compare/fathom-vs-datafast/",

@@ -68,6 +68,10 @@
       "label": "What are analytics events"
     },
     {
+      "href": "/learn/setup-events-posthog/",
+      "label": "Set up events in PostHog"
+    },
+    {
       "href": "/learn/analytics-script-performance/",
       "label": "Analytics script performance"
     },
@@ -128,7 +132,7 @@
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "List the three analytics decisions you make every week. Match those decisions to a lane before you buy software.\n\nIf the decisions are about traffic, referrers, campaigns, or top pages, a web-first tool such as Plausible, Fathom, or DataFast (for revenue by channel) is the simpler choice.\n\nIf the decisions are about activation, retention, funnels, feature flags, or experiments inside a logged-in app, PostHog or mature GA4 explorations is the better fit. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/).\n\nIf you need both, use two tools on purpose: a light tag on the marketing site and a heavier SDK in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you paste PostHog on a brochure homepage.\n\nIf you only need session replay and heatmaps on a few URLs, that is a third lane. Start with [Hotjar alternatives](/learn/hotjar-alternatives/).",
+      "content": "List the three analytics decisions you make every week. Match those decisions to a lane before you buy software.\n\nIf the decisions are about traffic, referrers, campaigns, or top pages, a web-first tool such as Plausible, Fathom, or DataFast (for revenue by channel) is the simpler choice.\n\nIf the decisions are about activation, retention, funnels, feature flags, or experiments inside a logged-in app, PostHog or mature GA4 explorations is the better fit. See [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/). Named-event setup is in [set up events in PostHog](/learn/setup-events-posthog/).\n\nIf you need both, use two tools on purpose: a light tag on the marketing site and a heavier SDK in the app. Read [PostHog vs Plausible](/compare/posthog-vs-plausible/) before you paste PostHog on a brochure homepage.\n\nIf you only need session replay and heatmaps on a few URLs, that is a third lane. Start with [Hotjar alternatives](/learn/hotjar-alternatives/).",
       "inToc": true
     }
   ]

@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { renderReviewMarkdown } from '../lib/markdown';
 import { formatCurrency } from '../lib/site';
 
 interface Props {
@@ -43,5 +44,10 @@ const { pricing } = tool.data;
       </p>
     )
   }
-  {pricing.notes && <p class="border-t border-border px-4 py-3 font-mono text-xs text-muted">{pricing.notes}</p>}
+  {pricing.notes && (
+    <div
+      class="prose-content review-prose border-t border-border px-4 py-3 font-mono text-xs text-muted [&_p]:m-0"
+      set:html={renderReviewMarkdown(pricing.notes)}
+    />
+  )}
 </div>

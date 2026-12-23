@@ -16,31 +16,40 @@
     "currency": "USD",
     "tiers": [
       {
-        "limit": 35,
+        "limit": 200000,
         "price": 0,
-        "label": "Free (35 daily sessions)"
+        "label": "Experience Analytics Free"
       },
       {
-        "limit": 100,
+        "limit": 7000,
         "price": 39,
-        "label": "Plus"
+        "label": "Experience Analytics Growth (from 7k sessions, annual)"
       },
       {
-        "limit": 500,
-        "price": 99,
-        "label": "Business"
-      },
-      {
-        "limit": 2000,
-        "price": 213,
-        "label": "Business scale"
+        "limit": 1000000,
+        "price": null,
+        "label": "Experience Platform Pro"
       }
     ],
-    "notes": "Based on daily session recordings. Pricing as of Aug 2026 — verify on vendor site.",
+    "notes": "Hotjar is sold as Contentsquare Experience Analytics. Limits are monthly sessions, account-wide in one region (not per site). Free is $0 with up to 200,000 sessions. Growth starts at $39/month billed annually ($49/month monthly) for the 7,000 session pack. Pro and Enterprise are custom quotes. Snapshot December 23rd, 2026.",
     "projectLimits": {
       "included": 1,
-      "billingModel": "per_site",
-      "notes": "Hotjar plans are generally scoped per site or domain."
+      "billingModel": "tiered",
+      "plans": [
+        {
+          "name": "Free",
+          "maxProjects": 1
+        },
+        {
+          "name": "Growth",
+          "maxProjects": 3
+        },
+        {
+          "name": "Pro",
+          "maxProjects": 6
+        }
+      ],
+      "notes": "Prices are per account in one geographic region, not per site. Free includes 1 project. Growth includes 3. Session allowances are shared across projects."
     }
   },
   "features": {
@@ -57,12 +66,8 @@
   },
   "relatedLinks": [
     {
-      "href": "/learn/website-heatmaps/",
-      "label": "Website heatmaps (click, scroll, move maps)"
-    },
-    {
       "href": "/learn/hotjar-pricing/",
-      "label": "Hotjar pricing explained"
+      "label": "Hotjar pricing"
     },
     {
       "href": "/learn/session-replay-pricing/",
@@ -73,14 +78,18 @@
       "label": "Hotjar alternatives"
     },
     {
-      "href": "/compare/posthog-vs-hotjar/",
-      "label": "PostHog vs Hotjar"
+      "href": "/learn/website-heatmaps/",
+      "label": "Website heatmaps (click, scroll, move maps)"
     },
     {
       "href": "/compare/google-analytics-vs-hotjar/",
       "label": "Google Analytics vs Hotjar"
+    },
+    {
+      "href": "/compare/posthog-vs-hotjar/",
+      "label": "PostHog vs Hotjar"
     }
   ],
-  "seoTitle": "Hotjar Review 2026: Heatmaps, Recordings & When to Use It",
-  "seoDescription": "Hotjar reviewed: heatmaps, session recordings, and surveys for UX. See limits, when PostHog fits, and a dedicated Hotjar pricing explainer for current plans."
+  "seoTitle": "Hotjar Review 2026: Heatmaps, Recordings, Who It's For",
+  "seoDescription": "Hotjar (by Contentsquare) review: heatmaps, session recordings, and surveys. Strengths, limits, who should use it, and when PostHog or Clarity is a better fit."
 }

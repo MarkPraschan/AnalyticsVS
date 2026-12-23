@@ -1,7 +1,7 @@
 {
   "tool": "datafast",
   "reviewStatus": "reviewed",
-  "quickAnswer": "DataFast is best when you run a small SaaS or indie product on Stripe or a similar processor and need to know which marketing channels drive revenue, not just traffic. The Starter plan is $9/month for up to 10,000 events, with a 14-day trial and no card required. Use PostHog or GA4 instead if you need session replay, warehouse export, or deep in-product behavior.",
+  "quickAnswer": "DataFast is best when you run a small SaaS or indie product on Stripe or a similar processor and need to know which marketing channels drive revenue, not just traffic. The Starter plan is $9/month for up to 10,000 events, with a 14-day trial and no card required. Use PostHog or GA4 instead if you need warehouse export or deep in-product behavior. Session replay is on Growth only, with 7-day retention and no heatmaps.",
   "bestFor": [
     "Indie founders shipping on Stripe, Lemon Squeezy, Polar, Paddle, Shopify, or WooCommerce who want revenue next to referrers.",
     "Teams optimizing paid and organic channels against revenue per visitor rather than pageviews alone.",
@@ -10,7 +10,7 @@
   ],
   "notFor": [
     "Enterprises that need SSO, audit logs, warehouse export, or advanced access controls.",
-    "Product teams that need session replay, heatmaps, or feature-flag experiments. Use PostHog or Hotjar.",
+    "Product teams that need heatmaps, feature-flag experiments, or long-retention replay. DataFast Growth replay is 7 days and has no heatmaps. Use PostHog or Hotjar.",
     "Content sites with no payment flow. Plausible or Fathom cover traffic analytics more simply.",
     "Teams that cannot add payment-metadata wiring in Stripe Checkout or a Payment API call."
   ],
@@ -32,7 +32,7 @@
       "id": "web-analytics",
       "title": "Web analytics & funnels",
       "dimension": "analytics-scope",
-      "content": "Beyond revenue, DataFast covers standard web analytics: pageviews, referrers, devices, countries, and realtime visitors. You can define goals and funnels to see where visitors drop off before payment.{{cite:Based on [DataFast](https://datafa.st/docs/conversion-funnels)'s documentation as of November 11th, 2026.}}\n\nCompared with GA4, reporting depth is narrower. There is no BigQuery export and no native Google Ads link. Compared with Plausible, you get revenue-aware channel reports that privacy-first tools do not offer out of the box.\n\nIf your question is how power users navigate the app, look at product analytics instead. DataFast does not include heatmaps or session replay. For click maps on a checkout URL, keep DataFast for revenue and read [what Hotjar pricing looks like as traffic grows](/learn/hotjar-pricing/) so heatmap sessions stay a separate bill."
+      "content": "Beyond revenue, DataFast covers standard web analytics: pageviews, referrers, devices, countries, and realtime visitors. You can define goals and funnels to see where visitors drop off before payment.{{cite:Based on [DataFast](https://datafa.st/docs/conversion-funnels)'s documentation as of November 11th, 2026.}}\n\nCompared with GA4, reporting depth is narrower. There is no BigQuery export and no native Google Ads link. Compared with Plausible, you get revenue-aware channel reports that privacy-first tools do not offer out of the box.\n\nIf your question is how power users navigate the app, look at product analytics instead. DataFast does not include heatmaps. Session replay is on Growth, off by default, kept for 7 days, and it does not draw a heatmap.{{cite:Based on [DataFast](https://datafa.st/docs/session-replay)'s documentation as of December 23rd, 2026.}} For click maps on a checkout URL, keep DataFast for revenue and read [what Hotjar pricing looks like as traffic grows](/learn/hotjar-pricing/) so heatmap sessions stay a separate bill. The vendor list is on [Hotjar alternatives](/learn/hotjar-alternatives/)."
     },
     {
       "id": "privacy-compliance",
@@ -62,7 +62,7 @@
   "limitations": [
     "Revenue attribution is optional for traffic analytics, but connecting a payment provider and linking checkout metadata, or using Shopify or WooCommerce integrations, is required if you want channel-to-revenue reports.",
     "Cookieless mode weakens multi-day journeys and revenue attribution because visitor IDs rotate about every 24 hours, and it removes User and Journey tabs and related filters.",
-    "There is no session replay, heatmaps, or A/B testing. Pair with Hotjar or PostHog if you need behavior tooling.",
+    "There are no heatmaps or A/B tests. Session replay is Growth-only, off by default, and kept for 7 days. Pair with Hotjar or PostHog if you need click maps or longer replay.",
     "DataFast is cloud-only. There is no self-hosted deployment."
   ],
   "faq": [

@@ -13,7 +13,7 @@
   "faq": [
     {
       "question": "Can DataFast replace PostHog?",
-      "answer": "No for product teams. DataFast does not offer session replay, feature flags, or deep in-app path analysis. It replaces the revenue-attribution slice of what you might otherwise hack together in GA4 or spreadsheets, not PostHog’s product analytics core."
+      "answer": "No for product teams. DataFast Growth can record sessions (7-day retention, no heatmaps), but it does not offer feature flags or PostHog-style in-app path analysis. It replaces the revenue-attribution slice of what you might otherwise hack together in GA4 or spreadsheets, not PostHog’s product analytics core."
     },
     {
       "question": "Can PostHog replace DataFast?",
@@ -41,6 +41,10 @@
     {
       "href": "/learn/setup-events-datafast/",
       "label": "How to set up DataFast events and revenue"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "editorialNotes": [

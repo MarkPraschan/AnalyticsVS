@@ -26,7 +26,7 @@
         "label": "Growth"
       }
     ],
-    "notes": "Starter is $9/month and Growth is $19/month at 10,000 events (https://datafa.st/#pricing), checked 15 Dec 2026. Full event bands: /learn/datafast-pricing/.",
+    "notes": "Starter is $9/month and Growth is $19/month at 10,000 events (https://datafa.st/#pricing), checked 23 Dec 2026. Session replay is Growth-only (https://datafa.st/docs/session-replay). Heatmaps remain false. Full event bands: /learn/datafast-pricing/.",
     "hasFreeTrial": true,
     "projectLimits": {
       "included": 1,
@@ -46,7 +46,7 @@
     "custom_events": true,
     "funnels": true,
     "heatmaps": false,
-    "session_recordings": false,
+    "session_recordings": true,
     "ab_testing": false,
     "product_analytics": true,
     "self_hosted": false,
@@ -80,6 +80,10 @@
     {
       "href": "/learn/hotjar-pricing/",
       "label": "Hotjar pricing (heatmaps beside DataFast)"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "seoTitle": "DataFast Review 2026: Stripe Revenue Analytics",

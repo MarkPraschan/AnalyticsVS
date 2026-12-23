@@ -50,6 +50,10 @@
     {
       "href": "/calculators/pricing/",
       "label": "Pricing calculator"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "toolShortlistHeading": "Directory tools to shortlist",
@@ -109,7 +113,7 @@
     {
       "id": "default-stack",
       "title": "A default stack",
-      "content": "For the marketing site, use Plausible or Fathom. For the product app, add PostHog once people sign in. For revenue, use DataFast or GA4 ecommerce when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings (Hotjar, or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
+      "content": "For the marketing site, use Plausible or Fathom. For the product app, add PostHog once people sign in. For revenue, use DataFast or GA4 ecommerce when payments are the metric that matters.\n\nSkip the third tool until the first two leave a question you cannot answer. Heatmaps and recordings ([Hotjar alternatives](/learn/hotjar-alternatives/), or PostHog replay) come after a specific page is failing, not on day one.\n\nIf the company is EU-facing and the blocker is GA4 consent, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) before you standardize on Google for ads-only use.",
       "inToc": true
     }
   ],

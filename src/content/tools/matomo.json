@@ -34,6 +34,10 @@
     {
       "href": "/learn/self-hosted-web-analytics/",
       "label": "Self-hosted web analytics (Matomo, Umami, Plausible CE)"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "pricing": {

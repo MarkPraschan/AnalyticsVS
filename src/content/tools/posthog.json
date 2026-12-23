@@ -29,6 +29,10 @@
     {
       "href": "/compare/posthog-vs-hotjar/",
       "label": "PostHog vs Hotjar"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "pricing": {

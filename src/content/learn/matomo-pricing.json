@@ -102,6 +102,10 @@
     {
       "href": "/learn/website-heatmaps/",
       "label": "Website heatmaps primer"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "toolShortlist": [
@@ -140,7 +144,7 @@
     {
       "id": "paid-plugins-heatmaps",
       "title": "Paid plugins",
-      "content": "Cloud is best when you want heatmaps, session recording, funnels, and A/B tests without shopping the marketplace. Use Community plus one plugin if you only need that extra. Use a bundle if you would buy several plugins and need email support.\n\nHeatmaps and session recording are included in Matomo Cloud. On-Premise Community does not include them. The [Heatmap & Session Recording](https://plugins.matomo.org/HeatmapSessionRecording) plugin is a 30-day trial with no credit card, then a paid On-Premise license. Matomo’s pricing-for-AI table lists it from **€219/year**.{{cite:Based on [Matomo](https://matomo.org/pricingforai/)'s website as of December 1st, 2026.}} Team is the lowest published On-Premise bundle that includes heatmaps and session recording, along with funnels, custom reports, form analytics, media analytics, and related Team plugins.{{cite:Based on [Matomo](https://plugins.matomo.org/special-offers)'s website as of December 1st, 2026.}}\n\nA/B testing sits on Enterprise (and VIP), not on Team. You can still buy plugins separately instead of a bundle. If the weekly job is only click maps and recordings, a dedicated heatmap tool may be cheaper than a Matomo bundle. See [website heatmaps](/learn/website-heatmaps/).",
+      "content": "Cloud is best when you want heatmaps, session recording, funnels, and A/B tests without shopping the marketplace. Use Community plus one plugin if you only need that extra. Use a bundle if you would buy several plugins and need email support.\n\nHeatmaps and session recording are included in Matomo Cloud. On-Premise Community does not include them. The [Heatmap & Session Recording](https://plugins.matomo.org/HeatmapSessionRecording) plugin is a 30-day trial with no credit card, then a paid On-Premise license. Matomo’s pricing-for-AI table lists it from **€219/year**.{{cite:Based on [Matomo](https://matomo.org/pricingforai/)'s website as of December 1st, 2026.}} Team is the lowest published On-Premise bundle that includes heatmaps and session recording, along with funnels, custom reports, form analytics, media analytics, and related Team plugins.{{cite:Based on [Matomo](https://plugins.matomo.org/special-offers)'s website as of December 1st, 2026.}}\n\nA/B testing sits on Enterprise (and VIP), not on Team. You can still buy plugins separately instead of a bundle. If the weekly job is only click maps and recordings, a dedicated heatmap tool may be cheaper than a Matomo bundle. See [website heatmaps](/learn/website-heatmaps/) and [Hotjar alternatives](/learn/hotjar-alternatives/).",
       "inToc": true
     },
     {

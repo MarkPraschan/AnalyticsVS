@@ -30,8 +30,8 @@
     "product_analytics": true,
     "self_hosted": false
   },
-  "seoTitle": "Google Analytics 360 Pricing (2026)",
-  "seoDescription": "Google Analytics 360 pricing (GA 360, GA4 360, Premium) has no public list price. See event billing, reseller quotes, and what you get over free GA4.",
+  "seoTitle": "Google Analytics 360 Pricing & Cost (2026)",
+  "seoDescription": "Google Analytics 360 pricing, cost, and GA 360 suite pricing: no public list. Event billing, reseller quotes, BigQuery export, and what you get over free GA4.",
   "fallbackRelated": ["google-analytics-4", "posthog", "matomo"],
   "alsoConsider": [
     {
@@ -63,6 +63,18 @@
     {
       "href": "/calculators/pricing/",
       "label": "Analytics pricing calculator"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-datafast/",
+      "label": "Google Analytics vs DataFast"
+    },
+    {
+      "href": "/learn/ga4-alternatives-gdpr/",
+      "label": "GA4 alternatives for GDPR"
     }
   ]
 }

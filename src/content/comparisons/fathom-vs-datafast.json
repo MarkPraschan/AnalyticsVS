@@ -9,7 +9,7 @@
   "winner": null,
   "verdict": "Fathom is best when you want cookieless page, referrer, and goal stats, and you are willing to send a purchase as an event with a value. Use DataFast if the weekly question is which marketing channel produced Stripe (or similar) revenue, and you can connect a payment provider plus checkout metadata.",
   "quickAnswer": "Fathom vs DataFast is a traffic-versus-revenue choice, not two skins of the same dashboard. Fathom is best when you need cookieless pageviews, referrers, and valued events without connecting Stripe. Use DataFast if you need channel-to-revenue reports from a payment processor and can pass visitor IDs into checkout.",
-  "bottomLine": "Pick Fathom for a cookieless marketing dashboard. Hosted plans start at $15/month for 100,000 pageviews, every plan includes the same features and at least 50 sites, and the trial is 7 days with a card required. Pick DataFast when which landing page made money is the job: Starter is $9/month at 10,000 events, you connect Stripe, then you pass datafast_visitor_id and datafast_session_id into Checkout metadata. Content sites with no checkout should default to Fathom. Paid indie SaaS with a short online path should start with DataFast. Neither tool does heatmaps or session replay.",
+  "bottomLine": "Pick Fathom for a cookieless marketing dashboard. Hosted plans start at $15/month for 100,000 pageviews, every plan includes the same features and at least 50 sites, and the trial is 7 days with a card required. Pick DataFast when which landing page made money is the job: Starter is $9/month at 10,000 events, you connect Stripe, then you pass datafast_visitor_id and datafast_session_id into Checkout metadata. Content sites with no checkout should default to Fathom. Paid indie SaaS with a short online path should start with DataFast. Neither tool does heatmaps. DataFast Growth can record sessions; Fathom cannot.",
   "faq": [
     {
       "question": "Fathom vs DataFast: which should I pick?",
@@ -29,18 +29,18 @@
     },
     {
       "question": "Do Fathom or DataFast have heatmaps or session replay?",
-      "answer": "No. Both directory profiles list heatmaps and session recordings as false, and neither vendor’s feature docs describe those products. Add Hotjar (now Contentsquare) or another behavior tool if a specific URL needs a click map or recording."
+      "answer": "Fathom has neither. DataFast still has no heatmaps. DataFast Growth includes session replay (off by default, 7-day retention) and Starter does not. Add Hotjar or another heatmap tool if a specific URL needs a click map. See Hotjar alternatives."
     },
     {
       "question": "Can I self-host Fathom or DataFast?",
       "answer": "Hosted Fathom Analytics is cloud-only. Fathom Lite is a separate free self-hosted product with fewer features and no vendor support. DataFast is cloud-only SaaS with no self-hosted edition."
     }
   ],
-  "afterVerdict": "If the real question is Stripe attribution, payment record plus the visit that produced it, read [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Try [Fathom](https://usefathom.com/ref/U4V5UE) for cookieless traffic plus event values, or [DataFast](https://datafa.st/?via=analyticsvs) for processor-native channel revenue. Neither records heatmaps or session replay; for that, [Hotjar](https://invite.contentsquare.com/analyticsvs) (now Contentsquare) is the directory behavior tool. Affiliate visit links use our partner URLs; see [disclosure](/disclosure/).",
+  "afterVerdict": "If the real question is Stripe attribution, payment record plus the visit that produced it, read [Stripe attribution: which traffic sources make money](/learn/stripe-revenue-attribution/). Try [Fathom](https://usefathom.com/ref/U4V5UE) for cookieless traffic plus event values, or [DataFast](https://datafa.st/?via=analyticsvs) for processor-native channel revenue. Neither records heatmaps. For click maps and the broader UX vendor list, see [Hotjar alternatives](/learn/hotjar-alternatives/) and [Hotjar](https://invite.contentsquare.com/analyticsvs) (now Contentsquare). Affiliate visit links use our partner URLs; see [disclosure](/disclosure/).",
   "alsoConsider": [
     {
       "toolId": "hotjar",
-      "note": "Neither Fathom nor DataFast ships heatmaps or session replay. Hotjar (Contentsquare) is the directory tool for click maps and recordings on a known URL. That is a different job from traffic or Stripe channel reports.",
+      "note": "Neither Fathom nor DataFast ships heatmaps. DataFast Growth can record sessions; Fathom cannot. Hotjar (Contentsquare) is the directory tool for click maps on a known URL. That is a different job from traffic or Stripe channel reports.",
       "compareHref": "/learn/website-heatmaps/",
       "compareLabel": "When you need a heatmap, not a traffic tag"
     }
@@ -85,6 +85,10 @@
     {
       "href": "/learn/hotjar-pricing/",
       "label": "Hotjar pricing"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
     }
   ],
   "editorialNotes": [
@@ -106,7 +110,7 @@
     },
     {
       "title": "What both skip",
-      "content": "Fathom’s [Does Fathom have X?](https://usefathom.com/docs/troubleshooting/features) page says if a feature is not on the website or in the help centre, it does not exist. The [features list](https://usefathom.com/features) covers cookieless tracking, events with values, UTMs, API, email reports, GA import, and Search Console. It does not cover heatmaps, session replay, or a funnel builder.{{cite:Based on [Fathom](https://usefathom.com/features)'s website as of November 11th, 2026.}}\n\nDataFast documents [conversion funnels](https://datafa.st/docs/conversion-funnels) (including revenue at funnel steps) and [custom goals](https://datafa.st/docs/custom-goals). It still does not list heatmaps or session recordings. Our directory flags match: heatmaps and session recordings are false for both tools.\n\nIf the unsolved problem is why people abandoned this URL, that is a [website heatmap](/learn/website-heatmaps/) job. [Hotjar](/tools/hotjar/) (now Contentsquare) is the affiliate behavior tool on AnalyticsVS for heatmaps and recordings. [Hotjar pricing versus Fathom or DataFast](/learn/hotjar-pricing/) walks Free and Growth session packs so you do not scale a traffic plan to buy click maps. Mixing Fathom or DataFast with Hotjar is two privacy reviews, not one."
+      "content": "Fathom’s [Does Fathom have X?](https://usefathom.com/docs/troubleshooting/features) page says if a feature is not on the website or in the help centre, it does not exist. The [features list](https://usefathom.com/features) covers cookieless tracking, events with values, UTMs, API, email reports, GA import, and Search Console. It does not cover heatmaps, session replay, or a funnel builder.{{cite:Based on [Fathom](https://usefathom.com/features)'s website as of November 11th, 2026.}}\n\nDataFast documents [conversion funnels](https://datafa.st/docs/conversion-funnels) (including revenue at funnel steps) and [custom goals](https://datafa.st/docs/custom-goals). It still does not list heatmaps. [Session replay](https://datafa.st/docs/session-replay) is on Growth, off by default, kept for 7 days, and it does not draw a heatmap.{{cite:Based on [DataFast](https://datafa.st/docs/session-replay)'s documentation as of December 23rd, 2026.}} Fathom has neither heatmaps nor replay.\n\nIf the unsolved problem is why people abandoned this URL, that is a [website heatmap](/learn/website-heatmaps/) job. The vendor list is on [Hotjar alternatives](/learn/hotjar-alternatives/). [Hotjar](/tools/hotjar/) (now Contentsquare) is the affiliate behavior tool on AnalyticsVS for heatmaps and recordings. [Hotjar pricing versus Fathom or DataFast](/learn/hotjar-pricing/) walks Free and Growth session packs so you do not scale a traffic plan to buy click maps. Mixing Fathom or DataFast with Hotjar is two privacy reviews, not one."
     },
     {
       "title": "Affiliate disclosure",

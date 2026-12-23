@@ -83,6 +83,10 @@
       "label": "PostHog vs Hotjar"
     },
     {
+      "href": "/compare/google-analytics-vs-hotjar/",
+      "label": "Hotjar vs Google Analytics"
+    },
+    {
       "href": "/tools/hotjar/",
       "label": "Hotjar tool profile"
     },
@@ -151,7 +155,7 @@
     {
       "id": "traffic-pairing",
       "title": "Traffic pairing",
-      "content": "Replay invoices get large when teams treat Hotjar or PostHog as channel analytics. Heatmaps do not answer which campaign sent a visit.\n\n[Fathom](https://usefathom.com/ref/U4V5UE) and [DataFast](https://datafa.st/?via=analyticsvs) are the lightweight pairings. Neither includes heatmaps or session replay in our directory feature flags.\n\nHosted Fathom starts at **$15/month** for 100,000 monthly pageviews. Yearly billing is 10 times monthly. Every hosted plan includes the same features and at least 50 sites. The trial is 7 days (card required). There is no free plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nThe DataFast Starter plan is **$9/month** for up to 10,000 events.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}}\n\nA common cheaper stack is Fathom or DataFast plus Hotjar Free or Clarity on a few URLs, not a 100k Hotjar Growth pack used as GA4.",
+      "content": "Replay invoices get large when teams treat Hotjar or PostHog as channel analytics. Heatmaps do not answer which campaign sent a visit.\n\n[Fathom](https://usefathom.com/ref/U4V5UE) and [DataFast](https://datafa.st/?via=analyticsvs) are the lightweight pairings. Neither includes heatmaps or session replay in our directory feature flags.\n\nHosted Fathom starts at **$15/month** for 100,000 monthly pageviews. Yearly billing is 10 times monthly. Every hosted plan includes the same features and at least 50 sites. The trial is 7 days (card required). There is no free plan.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nThe DataFast Starter plan is **$9/month** for up to 10,000 events.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}}\n\nA common cheaper stack is Fathom or DataFast plus Hotjar Free or Clarity on a few URLs, not a 100k Hotjar Growth pack used as GA4. If the question is heatmaps versus channel reports, see [Hotjar vs Google Analytics](/compare/google-analytics-vs-hotjar/).",
       "inToc": false
     }
   ]

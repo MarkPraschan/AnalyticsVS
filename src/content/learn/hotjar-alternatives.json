@@ -8,7 +8,8 @@
   "category": "primers",
   "status": "published",
   "featuredImage": "/learn/hotjar-alternatives.webp",
-  "featuredImageAlt": "Pixel-art workshop with a giant website heatmap in the center, session-replay filmstrip along the bottom, and labeled desks for Microsoft Clarity, Mouseflow, Lucky Orange, FullStory, PostHog, Crazy Egg, Contentsquare, and Hotjar still in use.",
+  "featuredImageAlt": "Pixel-art train station where visitors walk from a Hotjar kiosk toward three turnstiles showing session replay, a Free heatmap screen, and a traffic chart, with colored path trails on the floor.",
+  "ogImage": "/learn/hotjar-alternatives-og.jpg",
   "quickAnswer": "Hotjar alternatives are heatmap and session-recording products. They do not replace traffic reports from Fathom, DataFast, or Google Analytics. If you only need a free heatmap and recording tool, start with Microsoft Clarity. If recordings should sit next to product events, PostHog Cloud includes 5,000 web recordings per month. Stay on Hotjar when you still want surveys next to marketing heatmaps.",
   "keyTakeaways": [
     "Microsoft Clarity is free, but it is not a cookieless traffic tag. The FAQ still lists a 100,000 sessions-per-project-per-day recording ceiling and 30-day replay retention.",

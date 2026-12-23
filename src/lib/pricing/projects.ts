@@ -27,7 +27,10 @@ export const TOOL_PROJECT_CONFIGS: Record<string, ToolProjectConfig> = {
   },
   hotjar: {
     includedProjects: 1,
-    perSiteMultiplier: true,
+    plans: [
+      { name: 'Growth', maxProjects: 3 },
+      { name: 'Pro', maxProjects: 6 },
+    ],
   },
   posthog: {
     includedProjects: 1,

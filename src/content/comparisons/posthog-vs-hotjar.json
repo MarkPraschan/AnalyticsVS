@@ -43,7 +43,7 @@
     },
     {
       "title": "Pricing",
-      "content": "PostHog Cloud includes 1 million analytics events and **5,000** web recordings free every month, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nHotjar is sold as Contentsquare Experience Analytics. Free is $0. Growth is **$39/month** billed annually, or $49/month billed monthly.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nRecorded PostHog script measurements are in What we measured on this page. Hotjar has no recorded AnalyticsVS fixture yet. Do not treat guessed script weight as a substitute. See [benchmarks](/benchmarks/)."
+      "content": "PostHog Cloud includes 1 million analytics events and **5,000** web recordings free every month, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 30th, 2026.}}\n\nHotjar is sold as Contentsquare Experience Analytics. Free is $0. Growth is **$39/month** billed annually, or $49/month billed monthly.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 23rd, 2026.}} Pack-by-pack dollars live on [Hotjar pricing](/learn/hotjar-pricing/).\n\nRecorded PostHog script measurements are in What we measured on this page. Hotjar has no recorded AnalyticsVS fixture yet. Do not treat guessed script weight as a substitute. See [benchmarks](/benchmarks/)."
     },
     {
       "title": "Affiliate disclosure",
@@ -71,6 +71,14 @@
     {
       "href": "/tools/posthog/",
       "label": "PostHog profile"
+    },
+    {
+      "href": "/compare/google-analytics-vs-hotjar/",
+      "label": "Google Analytics vs Hotjar"
+    },
+    {
+      "href": "/learn/session-replay-pricing/",
+      "label": "Session replay pricing"
     }
   ],
   "seoTitle": "PostHog vs Hotjar 2026: Session Replay, Heatmaps & Pricing",

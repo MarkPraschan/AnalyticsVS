@@ -3,17 +3,29 @@
   "name": "Matomo",
   "slug": "matomo",
   "category": "web-analytics",
-  "tagline": "Open-source web analytics with cloud or self-hosted deployment",
+  "tagline": "Open-source web analytics with Matomo Cloud hosting or On-Premise self-hosting",
   "website": "https://matomo.org",
   "brandColor": "#3450A3",
   "affiliate": {
     "enabled": false,
     "url": "https://matomo.org"
   },
+  "alsoConsider": [
+    {
+      "toolId": "fathom",
+      "note": "Hosted, cookieless traffic stats if Matomo Cloud or On-Premise is more suite and ops than you need. Referred customers get $10 off their first invoice.",
+      "compareHref": "/compare/fathom-vs-matomo/",
+      "compareLabel": "Fathom vs Matomo"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/learn/matomo-pricing/",
       "label": "Matomo pricing: Cloud vs On-Premise"
+    },
+    {
+      "href": "/compare/google-analytics-vs-matomo/",
+      "label": "Google Analytics vs Matomo"
     },
     {
       "href": "/compare/fathom-vs-matomo/",
@@ -24,20 +36,20 @@
       "label": "Matomo vs Plausible"
     },
     {
-      "href": "/compare/google-analytics-vs-matomo/",
-      "label": "Google Analytics vs Matomo"
-    },
-    {
-      "href": "/learn/best-privacy-first-analytics-tools/",
-      "label": "Best privacy-first web analytics tools"
-    },
-    {
       "href": "/learn/self-hosted-web-analytics/",
       "label": "Self-hosted web analytics (Matomo, Umami, Plausible CE)"
     },
     {
+      "href": "/learn/website-heatmaps/",
+      "label": "Website heatmaps (including Matomo Cloud extras)"
+    },
+    {
       "href": "/learn/hotjar-alternatives/",
-      "label": "Hotjar alternatives"
+      "label": "Hotjar alternatives when Matomo heatmaps are not enough"
+    },
+    {
+      "href": "/learn/best-privacy-first-analytics-tools/",
+      "label": "Best privacy-first web analytics tools"
     }
   ],
   "pricing": {
@@ -85,7 +97,7 @@
         "label": "Cloud · up to 10M hits"
       }
     ],
-    "notes": "Matomo Cloud EUR prices from matomo.org/pricing/ JSON-LD UnitPriceSpecification, checked 18 Dec 2026 (excl. tax): €22 at 50K hits (USD $26), then €38 / €75 / €118 / €172 / €334 / €822 / €1,600 through 10M hits. JSON-LD also lists 25M / 50M / 100M Cloud bands. On-Premise Community is €0; paid bundles start at Team €230/month billed annually.",
+    "notes": "Matomo Cloud EUR prices from matomo.org/pricing/ JSON-LD UnitPriceSpecification, checked 23 Dec 2026 (excl. tax): €22 at 50K hits (USD $26), then €38 / €75 / €118 / €172 / €334 / €822 / €1,600 through 10M hits. JSON-LD also lists 25M / 50M / 100M Cloud bands. On-Premise Community is €0; paid bundles start at Team €230/month billed annually.",
     "projectLimits": {
       "included": 30,
       "billingModel": "tiered",
@@ -105,6 +117,6 @@
     "self_hosted": true,
     "open_source": true
   },
-  "seoTitle": "Matomo Review 2026: Cloud vs On-Premise Features",
-  "seoDescription": "Matomo review: Cloud versus On-Premise features, GDPR and data ownership, backups, and when Fathom or Plausible is the simpler hosted alternative."
+  "seoTitle": "Matomo Hosting: Cloud vs On-Premise 2026",
+  "seoDescription": "Compare Matomo Cloud vs On-Premise hosting: data ownership, plugins, and ops. If self-hosting overhead is too high, hosted Fathom is the simpler alternative."
 }

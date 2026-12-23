@@ -1,12 +1,13 @@
 {
   "tool": "hotjar",
+  "reviewScope": "Covers Hotjar as sold today: Contentsquare Experience Analytics (heatmaps, session replay, surveys). Voice of Customer and Product Analytics are separate Contentsquare products.",
   "reviewStatus": "reviewed",
-  "quickAnswer": "Hotjar is best when you need heatmaps, session recordings, and on-site surveys to understand why users struggle, not just what they clicked. Experience Analytics Free is $0, and Growth starts at $39/month billed annually ($49/month monthly). Use Plausible or PostHog instead if you only need traffic counts or product analytics with feature flags.",
+  "quickAnswer": "Hotjar (now Contentsquare Experience Analytics) is best when you need heatmaps, session recordings, and on-site surveys to understand why users struggle, not just what they clicked. Experience Analytics Free is $0. Growth starts at $39/month billed annually. Use [PostHog](/tools/posthog/) if you need product analytics with feature flags, or pair Hotjar with [Fathom](/tools/fathom/) instead of using it as your only traffic tool.",
   "bestFor": [
     "Marketing and UX teams optimizing landing pages and checkout flows with heatmaps and recordings.",
     "Teams asking why conversion dropped, not only where traffic came from.",
     "Organizations running feedback polls and surveys on live pages.",
-    "Teams complementing GA4 or Plausible with qualitative behavior data."
+    "Teams complementing [Google Analytics 4](/tools/google-analytics-4/) or a lightweight traffic tool with qualitative behavior data."
   ],
   "notFor": [
     "Primary web analytics and channel attribution. Pair with GA4, Fathom, or Plausible.",
@@ -16,45 +17,58 @@
   ],
   "sections": [
     {
+      "id": "positioning",
+      "title": "Hotjar by Contentsquare",
+      "dimension": "product-capabilities",
+      "content": "Hotjar is best when you want marketing-friendly heatmaps, recordings, and surveys without building a product-analytics stack. Since **1 July 2025**, Hotjar Ltd. has been part of the Contentsquare Group. The product you buy on a self-serve plan is **Contentsquare Experience Analytics**. Heatmaps, recordings, and surveys still live there.{{cite:Based on [Contentsquare](https://support.contentsquare.com/hc/en-us/articles/37271913608721-Hotjar-is-now-part-of-Contentsquare-Plans-and-Pricing)'s documentation as of December 23rd, 2026.}}\n\n[hotjar.com/pricing](https://www.hotjar.com/pricing/) redirects to [contentsquare.com/pricing](https://www.contentsquare.com/pricing/). Public names are Free, Growth, Pro, and Enterprise, not the old Plus or Business daily-session plans.\n\nContentsquare also sells **Voice of Customer** (survey and feedback response packs) and **Product Analytics** as separate products. This review is about Experience Analytics, the Hotjar-shaped heatmap and recording tool. If you need event-based product analytics instead, start with [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
+    },
+    {
       "id": "heatmaps-recordings",
       "title": "Heatmaps & recordings",
       "dimension": "product-capabilities",
-      "content": "Hotjar is best when you need click, move, and scroll [website heatmaps](/learn/website-heatmaps/) plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. High-traffic sites need higher tiers or filters to stay within quota. Mask sensitive fields in forms and exclude admin areas before going live.\n\nHotjar complements analytics. It rarely replaces them. Most teams keep a traffic tool and add Hotjar for UX diagnosis. If you already run GA4 for channels and want heatmaps on a known URL, see [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/). If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
+      "content": "Hotjar is best when you need click, move, and scroll [website heatmaps](/learn/website-heatmaps/) plus session recordings that replay user journeys. These tools expose rage clicks, form abandonment, and confusing layouts that aggregate metrics miss.\n\nRecordings are sampled based on plan limits. Free captures **5%** of sessions as replays, **max 10,000** a month. The Growth feature table lists **15%** of sessions captured, with a **minimum of 20,000** replays. The Growth plan builder still shows matching replays on the 7,000 session pack. Filter to conversion URLs before you buy volume.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 23rd, 2026.}}\n\nMask sensitive fields in forms and exclude admin areas before going live. If the heatmap and recording script itself is the problem (price, a free heatmap, or product-event replay), start with [Hotjar alternatives](/learn/hotjar-alternatives/)."
     },
     {
       "id": "feedback-tools",
       "title": "Feedback & surveys",
       "dimension": "product-capabilities",
-      "content": "Hotjar is best when you want on-page surveys and feedback next to heatmaps. Targeting rules show prompts on specific URLs or behaviors.\n\nThis is valuable for marketing and CX teams without a dedicated research stack. It is not a full user-research repository. Export and synthesize insights in your workflow.\n\nSurvey fatigue is real. Use sparingly on high-intent pages. Survey and feedback response packs are a separate product from Experience Analytics session math. Details live in [Hotjar pricing explained](/learn/hotjar-pricing/)."
+      "content": "Hotjar is best when you want on-page surveys and feedback next to heatmaps. Targeting rules show prompts on specific URLs or behaviors.\n\nThis is valuable for marketing and CX teams without a dedicated research stack. It is not a full user-research repository. Export and synthesize insights in your workflow.\n\nSurvey fatigue is real. Use sparingly on high-intent pages. Survey and feedback response packs sit on Voice of Customer, a separate product from Experience Analytics session math. Details live in [Hotjar pricing](/learn/hotjar-pricing/)."
+    },
+    {
+      "id": "when-to-use",
+      "title": "Who should use it",
+      "dimension": "analytics-scope",
+      "content": "Keep a traffic tool for channels and counts. Add Hotjar when a known URL needs clicks, scroll depth, and watchable recordings.\n\nIf the weekly question is which campaign sent a visit, stay on [Google Analytics 4](/tools/google-analytics-4/) (or a cookieless pageview tool) and read [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/). A cheaper pairing than scaling Hotjar session packs is [Fathom](/tools/fathom/) plus Hotjar Free.\n\nIf replay must follow product events, flags, and experiments, use [PostHog](/tools/posthog/) rather than Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/). For Hotjar versus Microsoft Clarity versus PostHog at the same recording levels, see [session replay and heatmap pricing](/learn/session-replay-pricing/)."
     },
     {
       "id": "privacy-compliance",
       "title": "Privacy & compliance",
       "dimension": "privacy-compliance",
-      "content": "Session recording captures page content and interactions. Treat Hotjar as processing potentially personal data. Configure suppression, honor consent where required, and document processing in your privacy policy.{{cite:Based on [Hotjar](https://www.hotjar.com/legal/policies/privacy/)'s website as of August 27th, 2026.}}\n\nHotjar offers GDPR-oriented features and data processing terms, but recording tools generally face stricter scrutiny than cookie-light pageview analytics. Legal review before enabling recordings on logged-in areas is prudent.\n\nIt is not a fit for high-security environments where client-side recording is prohibited."
+      "content": "Session recording captures page content and interactions. Treat Hotjar as processing potentially personal data. Configure suppression, honor consent where required, and document processing in your privacy policy.{{cite:Based on [Contentsquare](https://www.contentsquare.com/privacy-center/privacy-policy/)'s website as of December 23rd, 2026.}}\n\nHotjar and Contentsquare offer GDPR-oriented features and data processing terms, but recording tools generally face stricter scrutiny than cookie-light pageview analytics. Legal review before enabling recordings on logged-in areas is prudent.\n\nIt is not a fit for high-security environments where client-side recording is prohibited."
     }
   ],
-  "setupNotes": "Typical setup:\n\n1. Create a Hotjar site and install the tracking snippet, often via Google Tag Manager.\n2. Configure heatmap and recording targets for key URLs.\n3. Set up field suppression for passwords, payment fields, and other personal data.\n4. Define surveys or feedback widgets with targeting rules.\n5. Review sample recordings weekly with your UX or growth team.\n\nOngoing value comes from ritual review, not one-time setup.\n\nCommon pitfalls include recording internal traffic, unmasked sensitive inputs, and paying for sessions you never watch.",
-  "pricingNotes": "Public self-serve Hotjar pricing is Contentsquare Experience Analytics. Free is $0. Growth starts at **$39/month** billed annually ($49/month monthly) at 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}} [hotjar.com/pricing](https://www.hotjar.com/pricing/) redirects there. Pro and Enterprise are custom quotes with no public list price.\n\nFree includes up to 200,000 monthly sessions, with replay sampled at 5% (max 10,000) and 1 month of analytics data access. Growth’s entry pack is fewer sessions than Free. You pay for 13-month data access, more projects, zone-based heatmaps, and a higher replay share. Sessions and recordings are different meters.\n\nPlan-by-plan session packs, replay caps, and cheaper Fathom or DataFast pairings live in [Hotjar pricing explained](/learn/hotjar-pricing/). For Hotjar versus Microsoft Clarity versus PostHog at the same recording levels, see [session replay and heatmap pricing](/learn/session-replay-pricing/). Shopping for a different heatmap and recording product, start with [Hotjar alternatives](/learn/hotjar-alternatives/).\n\nUse the [pricing calculator](/calculators/pricing/) to compare Fathom, DataFast, and other directory tools. Use the Learn article for current Hotjar dollars.",
+  "setupNotes": "Typical setup today uses the Contentsquare tag (the Hotjar heatmap and recording script):\n\n1. Create a project and copy the tracking snippet, or install it with Google Tag Manager.\n2. Paste the tag in the head of every page you want to analyze, then verify installation in settings.\n3. Configure heatmap and recording targets for key URLs.\n4. Set up field suppression for passwords, payment fields, and other personal data.\n5. Define surveys or feedback widgets with targeting rules.\n6. Review sample recordings weekly with your UX or growth team.\n\nOngoing value comes from ritual review, not one-time setup.\n\nCommon pitfalls include recording internal traffic, unmasked sensitive inputs, and paying for sessions you never watch.",
+  "pricingNotes": "Public self-serve Hotjar pricing is Contentsquare Experience Analytics. Free is **$0**. Growth starts at **$39/month** billed annually ($49/month monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 23rd, 2026.}} [hotjar.com/pricing](https://www.hotjar.com/pricing/) redirects there. Pro and Enterprise are custom quotes.\n\nFree includes up to **200,000** monthly sessions, with replay sampled at 5% (max 10,000) and 1 month of analytics data access. Growth’s entry pack is fewer sessions than Free. You pay for 13-month data access, 3 projects, zone-based heatmaps, and a higher replay share. Prices are per account in one region, not per site.\n\nPlan-by-plan session packs, replay caps, and cheaper Fathom or [DataFast](/tools/datafast/) pairings live in [Hotjar pricing](/learn/hotjar-pricing/). Use the [pricing calculator](/calculators/pricing/) to compare Fathom, DataFast, and other directory tools.",
+  "pricingSummary": "Hotjar is sold as Contentsquare Experience Analytics. Free is **$0**. Growth starts at **$39/month** billed annually ($49/month monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 23rd, 2026.}} Plan packs live in [Hotjar pricing](/learn/hotjar-pricing/).",
   "limitations": [
     "Hotjar is not a replacement for web analytics or product analytics baselines.",
     "Session recording has privacy, consent, and performance implications.",
-    "High-traffic sites hit session caps quickly on lower tiers if they try to record every visit.",
+    "Free replay is a 5% sample (max 10,000). High-traffic sites that try to watch every visit will hit caps or Growth pack prices fast.",
     "There is limited value on non-visual or heavily native app experiences without a web UI.",
     "Script weight benchmark is pending on AnalyticsVS. We have no recorded Hotjar fixture."
   ],
   "faq": [
     {
       "question": "Hotjar vs PostHog session replay?",
-      "answer": "Hotjar optimizes for marketing and UX teams with heatmaps and surveys. PostHog ties replay to product events, flags, and funnels for engineering-led teams. PostHog Cloud includes 5,000 web recordings free per month."
+      "answer": "Hotjar optimizes for marketing and UX teams with heatmaps and surveys. PostHog ties replay to product events, flags, and funnels for engineering-led teams. PostHog Cloud includes 5,000 web recordings free per month. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
     },
     {
       "question": "Do I still need Google Analytics with Hotjar?",
-      "answer": "Usually yes. Hotjar explains behavior on pages. [GA4](/tools/google-analytics-4/) or Plausible still tells you traffic volume and acquisition channels. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/). A cheaper pairing is [Fathom](/tools/fathom/) or DataFast plus Hotjar Free, instead of scaling Hotjar session packs to count visits."
+      "answer": "Usually yes. Hotjar explains behavior on pages. [Google Analytics 4](/tools/google-analytics-4/) still tells you traffic volume and acquisition channels. A cheaper pairing is [Fathom](/tools/fathom/) plus Hotjar Free, instead of scaling Hotjar session packs to count visits. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/)."
     },
     {
       "question": "Is Hotjar GDPR-compliant?",
-      "answer": "Hotjar provides compliance tooling, but session recording typically requires consent and careful configuration in EU contexts. Involve legal counsel."
+      "answer": "Hotjar and Contentsquare provide compliance tooling, but session recording typically requires consent and careful configuration in EU contexts. Involve legal counsel."
     },
     {
       "question": "Can Hotjar slow my site?",
@@ -62,14 +76,15 @@
     },
     {
       "question": "How much does Hotjar cost?",
-      "answer": "Public self-serve pricing is Contentsquare Experience Analytics. Free is $0. Growth starts at $39/month billed annually, or $49/month billed monthly, for 7,000 sessions. Pro and Enterprise are custom quotes."
+      "answer": "Public self-serve pricing is Contentsquare Experience Analytics. Free is $0. Growth starts at $39/month billed annually, or $49/month billed monthly, for 7,000 sessions. Pro and Enterprise are custom quotes. The full pack table is on [Hotjar pricing](/learn/hotjar-pricing/)."
     }
   ],
   "sources": [
-    { "label": "Hotjar pricing (redirects to Contentsquare)", "url": "https://www.hotjar.com/pricing/", "checkedOn": "2026-12-16" },
-    { "label": "Contentsquare pricing", "url": "https://www.contentsquare.com/pricing/", "checkedOn": "2026-12-16" },
-    { "label": "Contentsquare heatmap types", "url": "https://support.contentsquare.com/hc/en-us/articles/37271834111633-Types-of-Heatmaps", "checkedOn": "2026-12-16" },
-    { "label": "Hotjar privacy", "url": "https://www.hotjar.com/legal/policies/privacy/", "checkedOn": "2026-08-27" },
-    { "label": "Hotjar installation docs", "url": "https://help.hotjar.com/hc/en-us/articles/115009336727", "checkedOn": "2026-08-27" }
+    { "label": "Hotjar pricing (redirects to Contentsquare)", "url": "https://www.hotjar.com/pricing/", "checkedOn": "2026-12-23" },
+    { "label": "Contentsquare pricing", "url": "https://www.contentsquare.com/pricing/", "checkedOn": "2026-12-23" },
+    { "label": "Hotjar is now part of Contentsquare (plans and pricing)", "url": "https://support.contentsquare.com/hc/en-us/articles/37271913608721-Hotjar-is-now-part-of-Contentsquare-Plans-and-Pricing", "checkedOn": "2026-12-23" },
+    { "label": "Contentsquare heatmap types", "url": "https://support.contentsquare.com/hc/en-us/articles/37271834111633-Types-of-Heatmaps", "checkedOn": "2026-12-23" },
+    { "label": "How to install the Contentsquare tag", "url": "https://support.contentsquare.com/hc/en-us/articles/37271848593297-How-do-I-install-the-Contentsquare-tag", "checkedOn": "2026-12-23" },
+    { "label": "Contentsquare privacy center", "url": "https://www.contentsquare.com/privacy-center/privacy-policy/", "checkedOn": "2026-12-23" }
   ]
 }

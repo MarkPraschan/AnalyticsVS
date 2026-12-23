@@ -45,7 +45,7 @@ function renderListItem(item: string) {
         {review.faq.map((item) => (
           <div class="card">
             <dt class="font-heading font-semibold text-fg">{item.question}</dt>
-            <dd class="mt-2 leading-relaxed text-muted">{item.answer}</dd>
+            <dd class="mt-2 leading-relaxed text-muted" set:html={renderListItem(item.answer)} />
           </div>
         ))}
       </dl>

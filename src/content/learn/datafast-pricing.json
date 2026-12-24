@@ -107,6 +107,10 @@
       "label": "Analytics pricing calculator"
     },
     {
+      "href": "/learn/web-analytics-pricing/",
+      "label": "Web analytics pricing (2026 cost guide)"
+    },
+    {
       "href": "/learn/cookieless-analytics/",
       "label": "Cookieless analytics primer"
     },
@@ -138,7 +142,7 @@
       "id": "what-it-costs",
       "title": "What it costs",
       "inToc": true,
-      "content": "[DataFast](https://datafa.st/?via=analyticsvs) is best when you sell online and the weekly question is which marketing channel produced a paying customer. Product fit lives on the [DataFast profile](/tools/datafast/). You pick Starter or Growth, then a monthly event band.\n\nThe published entry plan is **$9/month** for up to **10,000 monthly events** on Starter, or **$90/year**. Growth at that same 10,000-event band is **$19/month**, or **$190/year**.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} There is no free plan. The trial is 14 days and no card is required. The cards say $0.00 due today.\n\nPrices are USD. Yearly prices are 10 times the monthly price. Events are pageviews, payments, and goals you track, counted across all websites on the account.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nConnecting Stripe (or a similar processor) is a separate setup step, not a higher plan. The join itself is on [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Use [Fathom vs DataFast](/compare/fathom-vs-datafast/) if the question is traffic stats versus payment revenue. [Is Google Analytics free?](/learn/google-analytics-cost/) covers staying on GA4 instead."
+      "content": "[DataFast](https://datafa.st/?via=analyticsvs) is best when you sell online and the weekly question is which marketing channel produced a paying customer. Product fit lives on the [DataFast profile](/tools/datafast/). You pick Starter or Growth, then a monthly event band.\n\nThe published entry plan is **$9/month** for up to **10,000 monthly events** on Starter, or **$90/year**. Growth at that same 10,000-event band is **$19/month**, or **$190/year**.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}} There is no free plan. The trial is 14 days and no card is required. The cards say $0.00 due today.\n\nPrices are USD. Yearly prices are 10 times the monthly price. Events are pageviews, payments, and goals you track, counted across all websites on the account.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 15th, 2026.}}\n\nConnecting Stripe (or a similar processor) is a separate setup step, not a higher plan. The join itself is on [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Use [Fathom vs DataFast](/compare/fathom-vs-datafast/) if the question is traffic stats versus payment revenue. [Is Google Analytics free?](/learn/google-analytics-cost/) covers staying on GA4 instead. How DataFast sits next to Fathom, Plausible, and GA4 at 10k, 100k, and 1M pageviews is on [web analytics pricing](/learn/web-analytics-pricing/)."
     },
     {
       "id": "how-to-choose",

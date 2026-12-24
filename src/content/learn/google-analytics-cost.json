@@ -88,6 +88,10 @@
       "label": "Analytics pricing calculator"
     },
     {
+      "href": "/learn/web-analytics-pricing/",
+      "label": "Web analytics pricing (2026 cost guide)"
+    },
+    {
       "href": "/compare/google-analytics-vs-fathom/",
       "label": "Google Analytics vs Fathom"
     },
@@ -128,7 +132,7 @@
     {
       "id": "how-much-does-google-analytics-cost",
       "title": "How much it costs",
-      "content": "How much Google Analytics costs depends on which line you mean.\n\nThe Google Analytics software line is **$0** on a standard GA4 property. There is no self-serve paid plan that sits between that property and 360. Google does not publish a pageview cap that starts charging you for standard GA4.\n\nThe operating line is not $0. A usable property needs a data stream, a tag, key events, filters, and DebugView QA. That is a project, not a one-line script. Our [GA4 events primer](/learn/setup-events-ga4/) walks through the setup.\n\nIf you already live in Google Ads or Search Console every week, that $0 line is usually the right bill. If you mainly want pages and referrers, a published SaaS invoice can be cheaper than free-plus-consent. Plug traffic into the [pricing calculator](/calculators/pricing/) to compare published prices. Treat the GA4 row there as a planning aid, not a Google invoice.",
+      "content": "How much Google Analytics costs depends on which line you mean.\n\nThe Google Analytics software line is **$0** on a standard GA4 property. There is no self-serve paid plan that sits between that property and 360. Google does not publish a pageview cap that starts charging you for standard GA4.\n\nThe operating line is not $0. A usable property needs a data stream, a tag, key events, filters, and DebugView QA. That is a project, not a one-line script. Our [GA4 events primer](/learn/setup-events-ga4/) walks through the setup.\n\nIf you already live in Google Ads or Search Console every week, that $0 line is usually the right bill. If you mainly want pages and referrers, a published SaaS invoice can be cheaper than free-plus-consent. Plug traffic into the [pricing calculator](/calculators/pricing/) to compare published prices. Treat the GA4 row there as a planning aid, not a Google invoice. Side-by-side bills at 10k, 100k, and 1M pageviews across more vendors are on [web analytics pricing](/learn/web-analytics-pricing/).",
       "inToc": true
     },
     {

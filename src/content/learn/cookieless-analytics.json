@@ -78,6 +78,10 @@
       "label": "GA4 alternatives for GDPR"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
       "href": "/compare/matomo-vs-plausible/",
       "label": "Plausible vs Matomo"
     },
@@ -124,7 +128,7 @@
     {
       "id": "what-cookieless-means",
       "title": "What cookieless means",
-      "content": "Cookieless web analytics means the vendor avoids a **long-lived first-party analytics cookie** used to stitch visits over time. Measurement may use short-lived identifiers, hashed fingerprints, or other designs that weaken cross-day identity on purpose.\n\nIt does not automatically remove GDPR, ePrivacy, or privacy-policy obligations. Many EU teams still run consent review for any tracker that processes personal data. Fathom states its hosted product often needs no cookie banner for its own tag. Confirm that with counsel for your full site stack.\n\nCookieless is a data-model choice, not a legal shield. You still need retention rules, honest dashboards about returning visitors, and a privacy policy. For switching off Google’s tag in GDPR regions, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/). For who runs the server, read [self-hosted web analytics](/learn/self-hosted-web-analytics/).",
+      "content": "Cookieless web analytics means the vendor avoids a **long-lived first-party analytics cookie** used to stitch visits over time. Measurement may use short-lived identifiers, hashed fingerprints, or other designs that weaken cross-day identity on purpose.\n\nIt does not automatically remove GDPR, ePrivacy, or privacy-policy obligations. Many EU teams still run consent review for any tracker that processes personal data. Fathom states its hosted product often needs no cookie banner for its own tag. Confirm that with counsel for your full site stack.\n\nCookieless is a data-model choice, not a legal shield. You still need retention rules, honest dashboards about returning visitors, and a privacy policy. For when a cookie banner is actually required versus when a cookieless tag is enough, read [analytics cookie consent](/learn/analytics-cookie-consent/). For switching off Google’s tag in GDPR regions, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/). For who runs the server, read [self-hosted web analytics](/learn/self-hosted-web-analytics/).",
       "inToc": true
     },
     {

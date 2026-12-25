@@ -73,6 +73,10 @@
       "label": "Hotjar pricing explained"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
       "href": "/learn/hotjar-alternatives/",
       "label": "Hotjar alternatives"
     },
@@ -170,7 +174,7 @@
     {
       "id": "privacy-and-performance",
       "title": "Privacy and performance",
-      "content": "Recordings capture page content and interactions. Treat them as personal-data processing. Configure field suppression, exclude admin URLs, and honor consent where required. Our Hotjar review is explicit: recording tools face stricter scrutiny than cookie-light pageview tags.\n\nMixing Fathom (cookieless traffic) with Hotjar or Clarity (behavior) is a common stack. It is two privacy reviews, not one. See [cookieless analytics](/learn/cookieless-analytics/) before you assume the Fathom install makes the heatmap script compliant. Clarity’s FAQ still says you need to inform users of the cookie it uses, and that explicit consent is required in the EEA, UK, and Switzerland before placing cookies.{{cite:Based on [Microsoft](https://learn.microsoft.com/en-us/clarity/faq)'s documentation as of December 16th, 2026.}}\n\nScript cost: we have a recorded [PostHog script benchmark](/learn/analytics-script-performance/). Hotjar and Clarity script weights are not recorded on AnalyticsVS yet. Measure Core Web Vitals after install.",
+      "content": "Recordings capture page content and interactions. Treat them as personal-data processing. Configure field suppression, exclude admin URLs, and honor consent where required. Our Hotjar review is explicit: recording tools face stricter scrutiny than cookie-light pageview tags.\n\nMixing Fathom (cookieless traffic) with Hotjar or Clarity (behavior) is a common stack. It is two privacy reviews, not one. See [cookieless analytics](/learn/cookieless-analytics/) and [analytics cookie consent](/learn/analytics-cookie-consent/) before you assume the Fathom install makes the heatmap script compliant. Clarity’s FAQ still says you need to inform users of the cookie it uses, and that explicit consent is required in the EEA, UK, and Switzerland before placing cookies.{{cite:Based on [Microsoft](https://learn.microsoft.com/en-us/clarity/faq)'s documentation as of December 16th, 2026.}}\n\nScript cost: we have a recorded [PostHog script benchmark](/learn/analytics-script-performance/). Hotjar and Clarity script weights are not recorded on AnalyticsVS yet. Measure Core Web Vitals after install.",
       "inToc": false
     }
   ]

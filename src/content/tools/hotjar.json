@@ -70,6 +70,10 @@
       "label": "Hotjar pricing"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
       "href": "/learn/session-replay-pricing/",
       "label": "Session replay pricing: Hotjar vs Clarity vs PostHog"
     },

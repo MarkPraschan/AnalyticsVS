@@ -66,6 +66,10 @@
       "label": "Cookieless analytics primer"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
       "href": "/compare/plausible-vs-fathom/",
       "label": "Plausible vs Fathom"
     },
@@ -121,7 +125,7 @@
     {
       "id": "what-privacy-first-means",
       "title": "What privacy-first means",
-      "content": "Privacy-first web analytics measures aggregate site usage such as pages, referrers, campaigns, and simple goals without building an ad-tech identity graph. Website analytics without cookies is the implementation most buyers mean. Privacy-friendly analytics is the broader marketing phrase. It can mean cookieless by default on Fathom, Plausible, Umami, and Ahrefs Web Analytics, or a lighter product that still uses first-party cookies unless you opt out, as with DataFast's default script.\n\nThat is different from GDPR-compliant GA4. A privacy-first stack often reduces consent-banner friction because you collect less persistent identity. It does not replace a privacy policy, a DPA, or legal review. Read [cookieless analytics](/learn/cookieless-analytics/). For EU transfers or banners as the reason you leave Google Analytics, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/).\n\nVendor copy that says no cookie banner required is not legal advice. Other scripts on the same page can still set cookies. Fathom's embed does not use cookies or similar for analytics.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of November 30th, 2026.}}",
+      "content": "Privacy-first web analytics measures aggregate site usage such as pages, referrers, campaigns, and simple goals without building an ad-tech identity graph. Website analytics without cookies is the implementation most buyers mean. Privacy-friendly analytics is the broader marketing phrase. It can mean cookieless by default on Fathom, Plausible, Umami, and Ahrefs Web Analytics, or a lighter product that still uses first-party cookies unless you opt out, as with DataFast's default script.\n\nThat is different from GDPR-compliant GA4. A privacy-first stack often reduces consent-banner friction because you collect less persistent identity. It does not replace a privacy policy, a DPA, or legal review. Read [cookieless analytics](/learn/cookieless-analytics/) and [analytics cookie consent](/learn/analytics-cookie-consent/). For EU transfers or banners as the reason you leave Google Analytics, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/).\n\nVendor copy that says no cookie banner required is not legal advice. Other scripts on the same page can still set cookies. Fathom's embed does not use cookies or similar for analytics.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of November 30th, 2026.}}",
       "inToc": true
     },
     {

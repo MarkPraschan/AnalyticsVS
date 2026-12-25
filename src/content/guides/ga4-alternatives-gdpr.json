@@ -25,7 +25,7 @@
     },
     {
       "question": "Do I still need a cookie banner after I leave GA4?",
-      "answer": "A privacy-first analytics tag can reduce analytics-specific banner pressure, but it does not replace a privacy policy, a DPA, or legal review. Other scripts on the page may still set cookies. Fathom and Plausible document cookieless collection; Matomo uses cookies unless you configure cookieless mode with known accuracy loss. This is not legal advice."
+      "answer": "A privacy-first analytics tag can reduce analytics-specific banner pressure, but it does not replace a privacy policy, a DPA, or legal review. Other scripts on the page may still set cookies. Fathom and Plausible document cookieless collection; Matomo uses cookies unless you configure cookieless mode with known accuracy loss. The decision map is [analytics cookie consent](/learn/analytics-cookie-consent/). This is not legal advice."
     },
     {
       "question": "Can I keep GA4 and add a privacy-first tool?",
@@ -71,6 +71,10 @@
       "label": "Cookieless analytics primer"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
       "href": "/compare/plausible-vs-fathom/",
       "label": "Plausible vs Fathom"
     },
@@ -106,7 +110,7 @@
     {
       "id": "why-teams-leave",
       "title": "Why teams look past GA4",
-      "content": "GA4 is free and deep, and it is tied to Google's advertising stack. Teams leave when they want fewer consent prompts, data stored outside Google, or a dashboard someone will actually open.\n\nThis page is a shortlist, not legal advice. Confirm the setup with counsel for your visitors and your contracts. For the wider cookie and pricing matrix, read [privacy-first web analytics](/learn/best-privacy-first-analytics-tools/). Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}",
+      "content": "GA4 is free and deep, and it is tied to Google's advertising stack. Teams leave when they want fewer consent prompts, data stored outside Google, or a dashboard someone will actually open.\n\nThis page is a shortlist, not legal advice. Confirm the setup with counsel for your visitors and your contracts. For when a cookie banner is required versus a cookieless tag, read [analytics cookie consent](/learn/analytics-cookie-consent/). For the wider cookie and pricing matrix, read [privacy-first web analytics](/learn/best-privacy-first-analytics-tools/). Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}",
       "inToc": true
     },
     {

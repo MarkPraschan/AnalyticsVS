@@ -1,0 +1,164 @@
+{
+  "title": "Analytics Cookie Consent: When You Need a Banner (and Cookieless Alternatives)",
+  "slug": "analytics-cookie-consent",
+  "description": "Analytics cookie consent: when cookie banner analytics is required, when cookieless tools skip the banner, Consent Mode v2, and Fathom vs Hotjar.",
+  "seoTitle": "Analytics Cookie Consent: When You Need a Banner (2026)",
+  "answerUnderTitle": "You need an analytics cookie banner when a tag stores non-essential cookies or similar storage on the visitor’s device. This page is practical product guidance, not legal advice: it maps cookie-based tags, cookieless alternatives, and Google Consent Mode v2 so you can pick a stack before you talk to counsel.",
+  "publishedOn": "2026-12-25",
+  "category": "primers",
+  "status": "published",
+  "quickAnswer": "Cookie-based analytics such as Google Analytics 4, Hotjar, and default DataFast or Matomo typically need prior opt-in consent in the EU and UK before they write analytics cookies. Cookieless tools such as Fathom, Plausible, Umami, DataFast’s cookieless script, and Matomo cookieless mode are designed so you often skip an analytics-only banner, but ads pixels, chat widgets, and heatmap scripts on the same page can still force one. Google Consent Mode v2 does not remove the banner for GA4: when visitors deny analytics_storage, GA4 stops writing analytics cookies and sends cookieless pings that Google uses for modeling instead of full measurement.",
+  "keyTakeaways": [
+    "Hosted Fathom starts at $15/month for 100,000 pageviews, documents cookie-free analytics, and requires a card for a 7-day trial.",
+    "DataFast’s default script uses cookies for returning visitors. The cookieless script’s identifiers rotate about every 24 hours. Starter is $9/month at 10,000 events.",
+    "Hotjar is sold as Contentsquare Experience Analytics. The _cs_id cookie lasts 13 months. Contentsquare tells you to obtain consent with a banner where the law requires it.",
+    "US CCPA/CPRA is an opt-out of sale or sharing (including Global Privacy Control), not EU-style prior opt-in for analytics cookies.",
+    "On our recorded Slow 4G fixtures, the Fathom script transferred 2,757 bytes versus 174,602 bytes for GA4."
+  ],
+  "heroCta": {
+    "toolId": "fathom",
+    "headline": "Want cookieless traffic stats without an analytics-only banner?",
+    "note": "Fathom’s embed does not use cookies or similar technologies. Hosted plans start at $15/month for 100,000 pageviews. Use DataFast’s cookieless script if you need Stripe revenue without cookies, or keep a CMP if you run Hotjar or ads.",
+    "label": "Try Fathom",
+    "afterSection": "how-to-choose"
+  },
+  "faq": [
+    {
+      "question": "Do I need a cookie banner for Google Analytics?",
+      "answer": "In the EU and UK, a standard GA4 install that writes analytics cookies is treated as non-essential storage, so you typically need prior opt-in consent before those cookies are set. Google Consent Mode v2 tells Google tags how to behave after that choice. It does not replace the banner. This is not legal advice."
+    },
+    {
+      "question": "Can I skip a cookie banner with cookieless analytics?",
+      "answer": "Fathom, Plausible, and Umami document no analytics cookies, and DataFast plus Matomo offer cookieless modes. Vendors say you typically do not need an analytics-only banner for those tags. Other scripts on the page can still require one, and you still need a privacy policy. Confirm with counsel."
+    },
+    {
+      "question": "What is Google Consent Mode v2?",
+      "answer": "Consent Mode v2 is Google’s API for passing consent states into Google tags. For EEA traffic it adds ad_user_data and ad_personalization on top of ad_storage and analytics_storage. When analytics_storage is denied, GA4 does not read or write analytics cookies and sends cookieless pings used for modeling."
+    },
+    {
+      "question": "Does Hotjar require cookie consent?",
+      "answer": "Yes in typical EU and UK setups. Hotjar (Contentsquare Experience Analytics) uses first-party cookies such as _cs_id for 13 months. Contentsquare says you may need a cookie banner before activating collection, and session replay can require a separate opt-in. Pair it with a cookieless traffic tag if you still want pageview counts from visitors who decline recordings."
+    },
+    {
+      "question": "Is US cookie consent the same as GDPR?",
+      "answer": "No. California’s CCPA, as amended by the CPRA, gives residents a right to opt out of the sale or sharing of personal information, including via Global Privacy Control. That is not the EU ePrivacy rule of prior opt-in before non-essential cookies. Other US state laws vary. This is not legal advice."
+    }
+  ],
+  "relatedBenchmarks": [
+    "fathom-script-2026-10",
+    "plausible-script-2026-10",
+    "datafast-cookieless-script-2026-09",
+    "google-analytics-4-script-2026-09"
+  ],
+  "relatedComparisons": [
+    "google-analytics-vs-fathom",
+    "fathom-vs-datafast",
+    "google-analytics-vs-hotjar"
+  ],
+  "relatedTools": [
+    "fathom",
+    "datafast",
+    "hotjar",
+    "google-analytics-4",
+    "plausible",
+    "umami",
+    "matomo"
+  ],
+  "relatedGuides": [
+    "ga4-alternatives-gdpr",
+    "best-privacy-first-analytics-tools"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/ga4-alternatives-gdpr/",
+      "label": "GA4 alternatives for GDPR"
+    },
+    {
+      "href": "/learn/web-analytics-pricing/",
+      "label": "Web analytics pricing"
+    },
+    {
+      "href": "/learn/switch-google-analytics-to-fathom/",
+      "label": "How to migrate Google Analytics to Fathom"
+    },
+    {
+      "href": "/learn/website-heatmaps/",
+      "label": "Website heatmaps and session recordings"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/fathom-vs-datafast/",
+      "label": "Fathom vs DataFast"
+    },
+    {
+      "href": "/compare/google-analytics-vs-hotjar/",
+      "label": "Google Analytics vs Hotjar"
+    }
+  ],
+  "toolShortlistHeading": "Tools for this decision",
+  "toolShortlist": [
+    {
+      "toolId": "fathom",
+      "bestFor": "Hosted cookieless pages, referrers, and goals when you want to skip an analytics-only banner. $15/month at 100,000 pageviews; 50 sites included."
+    },
+    {
+      "toolId": "datafast",
+      "bestFor": "SaaS that wants Stripe revenue by channel. Use the cookieless script to avoid DataFast cookies; keep the default script if multi-day attribution is the KPI."
+    },
+    {
+      "toolId": "hotjar",
+      "bestFor": "Heatmaps and recordings when you will run a CMP. Experience Analytics Free is $0; Growth starts at $39/month billed annually. Not a traffic replacement."
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-you-need-a-banner",
+      "title": "When you need a banner",
+      "inToc": true,
+      "content": "You need an analytics cookie banner when a script stores or reads non-essential cookies or similar storage on the visitor’s device. [Google Analytics 4](/tools/google-analytics-4/), [Hotjar](/tools/hotjar/) (Contentsquare Experience Analytics), default [DataFast](/tools/datafast/), and default [Matomo](/tools/matomo/) all do that for identity, sessions, or recordings.\n\nYou can often skip an **analytics-only** banner when the tag is cookieless by design. [Fathom](/tools/fathom/), [Plausible](/tools/plausible/), and [Umami](/tools/umami/) document no analytics cookies. DataFast and Matomo offer optional cookieless modes with weaker unique-visitor accuracy. How those modes work is in [cookieless analytics](/learn/cookieless-analytics/).\n\nA cookieless analytics tag does not cancel a banner if ads pixels, chat widgets, or a heatmap and recording script still write cookies. It also does not replace a privacy policy, a data processing agreement, or counsel review. This page is product guidance, not legal advice."
+    },
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you only need pages, referrers, UTMs, and goals on a marketing or content site, use a cookieless tag and skip an analytics-only consent-management platform. Fathom is the usual hosted pick when you run many sites. Plausible is the simpler $9 floor at 10,000 pageviews on one site.\n\nIf you need Stripe (or similar) revenue by channel and can accept weaker multi-day identity, use DataFast’s cookieless script. If delayed conversions are the weekly KPI, keep DataFast’s default cookies and plan a banner.\n\nIf you need click maps and session recordings, use Hotjar and treat the heatmap and recording script as a consent project. Pair it with cookieless traffic stats instead of using Hotjar as your only analytics. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nIf Google Ads remarketing or Consent Mode is weekly work, keep GA4, implement a CMP, and accept modeled data when visitors reject the banner. For an exit that drops the Google tag, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) and [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/). Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nPrice the SaaS line separately in [web analytics pricing](/learn/web-analytics-pricing/)."
+    },
+    {
+      "id": "snapshot",
+      "title": "Comparison snapshot",
+      "inToc": true,
+      "content": "Use this as a stack decision, not a legal certificate. Confirm the rest of the page (ads, chat, A/B tests) before you delete a banner.\n\n| Situation | Analytics banner? | First tool to look at |\n|---|---|---|\n| Marketing site: pages, referrers, goals | Often no, if the tag is cookieless and nothing else writes cookies | Fathom |\n| Small site under 10k pageviews | Often no, same caveat | Plausible Cloud Starter |\n| SaaS: channel to Stripe revenue, weaker multi-day IDs OK | Often no for DataFast if you load the cookieless script | DataFast cookieless |\n| SaaS: multi-week journeys and delayed conversions | Usually yes in the EU/UK for DataFast’s default cookies | DataFast default |\n| Heatmaps and session recordings | Yes in typical EU/UK setups | Hotjar plus a cookieless traffic tag |\n| Google Ads remarketing, Google Signals, or native Ads attribution | Yes: CMP plus Consent Mode v2 | GA4 |\n| Self-hosted, cookieless dashboard | Often no for the analytics tag | Umami |\n| GA-like reports, cookies on by default | Usually yes unless you configure cookieless mode and accept accuracy loss | Matomo |\n\nVendor cookie claims: Fathom documents no cookies or similar in the embed.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of December 25th, 2026.}} Plausible documents no cookies and no persistent identifiers.{{cite:Based on [Plausible](https://plausible.io/privacy-focused-web-analytics)'s website as of December 25th, 2026.}} Umami documents no cookies and says you can run it without a cookie consent banner.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 25th, 2026.}} DataFast’s default script uses cookies; the cookieless script does not use cookies for visitor identification.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of December 25th, 2026.}} Matomo uses cookies unless you call `disableCookies()` or the browser blocks them, which hurts unique-visitor accuracy.{{cite:Based on [Matomo](https://matomo.org/faq/general/faq_156/)'s documentation as of December 25th, 2026.}} Contentsquare writes first-party cookies such as `_cs_id` for 13 months unless cookieless tracking is enabled on the project.{{cite:Based on [Contentsquare](https://docs.contentsquare.com/en/web/cookies/)'s documentation as of December 25th, 2026.}}"
+    },
+    {
+      "id": "eu-uk-us-rules",
+      "title": "EU, UK, and US rules",
+      "inToc": true,
+      "content": "Treat this as a map of public regulator pages, not a memo from counsel.\n\n### EU: ePrivacy plus GDPR\n\nEU sites usually have two layers. The ePrivacy Directive (implemented in national cookie laws) requires prior consent before you store or access information on a device, unless the storage is strictly necessary for a service the visitor asked for. GDPR then governs personal data you process after that, including IP addresses some analytics tools still see. Analytics cookies are not “strictly necessary” in the usual reading, so cookie-based GA4, Hotjar, and default DataFast need opt-in before they write those cookies.\n\nFrance’s CNIL allows a narrow exemption for audience-measurement trackers that stay limited to the publisher’s own statistics, produce anonymous stats, do not follow people across sites, and do not send non-anonymous data to third parties.{{cite:Based on [CNIL](https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience)'s guidance as of December 25th, 2026.}} CNIL also recommends telling users in the privacy policy, a tracker lifetime around 13 months that is not auto-renewed on every visit, and retention of at most 25 months. GA4 with ads features, Hotjar recordings, and any tool that reuses data for its own purposes sit outside that exemption.\n\n### UK: PECR and the ICO\n\nUK PECR still requires consent for most non-essential cookies. The ICO’s April 2026 storage-and-access guidance adds a **statistical purposes** exception: aggregate stats used only to improve your own service, with clear information and a simple free way to object, and no identifying, tracking, or advertising use.{{cite:Based on [ICO](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/)'s guidance as of December 25th, 2026.}} Session replay, retargeting, and cross-site IDs do not fit that exception.\n\n### US: CCPA/CPRA is opt-out, not EU opt-in\n\nCalifornia’s CCPA, as amended by the CPRA, gives residents a right to opt out of the **sale or sharing** of personal information, including via Global Privacy Control.{{cite:Based on the [California Attorney General](https://oag.ca.gov/privacy/ccpa)'s CCPA page as of December 25th, 2026.}} That is not the EU rule of prior opt-in before analytics cookies. A US-only marketing site may still show a “Do not sell or share” link without an EU-style rejectable analytics banner. If you have EU or UK visitors, design for the stricter regime. Other US state privacy laws vary.\n\nCookieless collection can still be personal data under GDPR. Fathom states it processes IP address and user-agent on your behalf.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of December 25th, 2026.}} DataFast’s cookieless docs tell you to keep a privacy notice and honour access and deletion requests.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of December 25th, 2026.}}"
+    },
+    {
+      "id": "consent-mode",
+      "title": "Google Consent Mode",
+      "inToc": true,
+      "content": "[Google Analytics 4](/tools/google-analytics-4/) is best when Ads, Search Console, or BigQuery is weekly work and you will run a consent banner. Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 25th, 2026.}} Consent Mode is how Google tags read that banner. It is not a cookieless analytics product and it does not remove the legal duty to obtain consent.\n\nConsent Mode v2, required for EEA setups that already used Consent Mode, adds `ad_user_data` and `ad_personalization` next to `ad_storage` and `analytics_storage`.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of December 25th, 2026.}} Google’s EU user consent policy still requires legally valid consent for cookies or other local storage where the law requires it, and for using personal data to personalize ads, for end users in the EEA, the UK, and Switzerland.{{cite:Based on [Google](https://www.google.com/about/company/user-consent-policy.html)'s EU user consent policy as of December 25th, 2026.}}\n\n### Basic versus advanced\n\n**Basic** Consent Mode blocks Google tags until the visitor interacts with the banner. If they never grant consent, no data goes to Google, not even a consent ping. Ads conversion modeling then uses a general model.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/concepts/consent-mode)'s documentation as of December 25th, 2026.}}\n\n**Advanced** Consent Mode loads the Google tag with defaults usually set to denied. While denied, tags send measurements without cookies. After a grant, cookies are written and full measurement resumes. Google says this yields advertiser-specific modeling instead of a general model. Advanced mode still sends cookieless pings (user agent, screen resolution, IP address can travel with ordinary HTTP) while storage is denied.{{cite:Based on [Google](https://support.google.com/analytics/answer/13802165)'s documentation as of December 25th, 2026.}}\n\nWhen `analytics_storage` is denied, GA4 does not read or write first-party analytics cookies. Cookieless pings go to Google Analytics for modeling. Unique users, returning visitors, and session stitching on that traffic are modeled, not observed. When `ad_storage` or `ad_personalization` is denied, remarketing and personalized ads features do not get that traffic.\n\nThe main limitation is honesty in the dashboard. High reject rates mean a large share of GA4 numbers is modeled or missing. If you need every visit counted without a banner, a cookieless tag is the simpler product choice. If you need Google Ads bidding on GA4 key events, stay on GA4 plus a CMP and budget for the gap. Script weight is a separate cost: on our recorded Slow 4G fixtures the GA4 tag transferred **174,602 bytes** with **1,159 ms** load overhead, versus **2,757 bytes** and **251 ms** for Fathom.{{cite:Based on [our own benchmark](/benchmarks/) as of October 12th, 2026.}}"
+    },
+    {
+      "id": "cookieless-tools",
+      "title": "Cookieless tools",
+      "inToc": true,
+      "content": "If the weekly job is traffic without an analytics-only banner, these are the tools we would look at first. They will not replace Google Ads attribution or Hotjar recordings.\n\n### Fathom\n\n[Fathom](/tools/fathom/) is best when you want hosted cookieless pages, referrers, UTMs, and goals for marketers and content sites. Fathom documents that the embed does not use cookies or similar technologies.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of December 25th, 2026.}} Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 25th, 2026.}} Every plan includes cookie-free analytics, at least 50 sites, and the same features. Custom events count toward the pageview allowance. There is no free hosted plan. The trial requires a card.\n\nUse DataFast instead if you need payment revenue by channel. Stay on GA4 if Google Ads is weekly work. See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/). The main limitation is depth: no heatmaps, no session replay, no product funnels. Other scripts on the page can still force a banner. Cutover steps are in [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/).\n\n### DataFast\n\n[DataFast](/tools/datafast/) is best when indie SaaS needs traffic plus Stripe-linked revenue and may run without a DataFast cookie banner. Starter is **$9/month** for up to 10,000 events, with a 14-day trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 25th, 2026.}} The default script uses cookies for returning visitors and long-term journeys. The cookieless script (`script.cookieless.js`) does not use cookies for visitor identification; identifiers rotate about every 24 hours, which weakens multi-day revenue attribution.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of December 25th, 2026.}}\n\nUse Fathom instead if you only need cookieless traffic stats. Keep default DataFast cookies if delayed conversions are the point, and plan EU consent. See [Fathom vs DataFast](/compare/fathom-vs-datafast/). Session replay on DataFast is Growth-only and is a separate privacy review from the cookieless pageview script.\n\n### Plausible and Umami\n\n[Plausible](/tools/plausible/) is best when you want EU-hosted Cloud and a **$9/month** Starter floor at 10,000 pageviews. Growth is **$14/month** and Business is **$19/month** at the same 10k band, with a 30-day trial and no card.{{cite:Based on [Plausible](https://plausible.io)'s website as of December 25th, 2026.}} Plausible documents no cookies, no persistent identifiers, and no consent banner required for its own tag.{{cite:Based on [Plausible](https://plausible.io/privacy-focused-web-analytics)'s website as of December 25th, 2026.}}\n\n[Umami](/tools/umami/) is best when you want MIT-licensed cookieless analytics you can self-host or start free on Cloud. Hobby is **$0** for 100,000 events, one website, and six-month retention.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of December 25th, 2026.}} Pro is **$20/month**. Business is **$200/month** and adds heatmaps plus 5,000 session replays. Umami markets no cookie banner required for the analytics product. If you enable Business heatmaps and recordings, treat that as a consent review, not a free pass.\n\n### Matomo cookieless mode\n\n[Matomo](/tools/matomo/) is best when you need GA-like reports and will accept cookies or a documented accuracy hit. Matomo Cloud at 50,000 hits is **$26/month** excluding tax, with data stored in Europe.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of December 25th, 2026.}} Cookies are on by default. Cookieless tracking (including `disableCookies()`) makes unique visitors, new versus returning, and delayed goal attribution inaccurate.{{cite:Based on [Matomo](https://matomo.org/faq/general/faq_156/)'s documentation as of December 25th, 2026.}} Use Fathom or Plausible if you only wanted a light cookieless tag."
+    },
+    {
+      "id": "heatmaps-and-ads",
+      "title": "Heatmaps, ads, and CMPs",
+      "inToc": true,
+      "content": "[Hotjar](/tools/hotjar/) is best when you need click maps, recordings, and on-page surveys on URLs you already know matter. It is sold as Contentsquare Experience Analytics. Free is **$0** with up to 200,000 monthly sessions. Growth starts at **$39/month** billed annually (**$49/month** billed monthly) for 7,000 sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 25th, 2026.}}\n\nContentsquare uses first-party cookies such as `_cs_id` (13 months) and `_cs_s` (30 minutes).{{cite:Based on [Contentsquare](https://docs.contentsquare.com/en/web/cookies/)'s documentation as of December 25th, 2026.}} As the controller, you decide the legal basis. Contentsquare says that if consent is required, a cookie banner should be set up before activating collection.{{cite:Based on [Contentsquare](https://support.contentsquare.com/hc/en-us/articles/51845223877777-Your-responsibilities-for-personal-data-collection-with-Contentsquare)'s documentation as of December 25th, 2026.}} Session Replay consent opt-in can wait for explicit consent before recordings start, without stopping all behavioral collection, but Contentsquare does not ship a CMP.{{cite:Based on [Contentsquare](https://support.contentsquare.com/hc/en-us/articles/48500684601233-Set-up-Session-replay-consent-opt-in)'s documentation as of December 25th, 2026.}}\n\nThe main limitation is the rest of the stack. A cookieless Fathom tag plus Hotjar is two reviews, not one. Visitors who reject the banner will not appear in recordings. Keep Fathom or Plausible firing for traffic counts if that is allowed in your design. Layout questions live on [website heatmaps](/learn/website-heatmaps/).\n\nAd retargeting, Meta or LinkedIn pixels, and Google Ads remarketing need a CMP in the EU regardless of your analytics tag. Google tags that support Consent Mode still require you to collect consent and pass the four v2 signals. If ads are the job, do not switch to Fathom expecting the banner to disappear while the pixels stay.\n\nImplement a CMP when any of these is true: you run GA4 with ads features, you run Hotjar or another recording script, you run marketing pixels, or DataFast is on the default cookie script in the EU. Skip an analytics-only CMP when the only measurement tag is a documented cookieless product and a cookie scan shows nothing else writing storage. Re-scan after every new script. Then confirm the design with counsel."
+    }
+  ]
+}

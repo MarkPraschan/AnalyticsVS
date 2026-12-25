@@ -7,6 +7,9 @@
   "publishedOn": "2026-12-25",
   "category": "primers",
   "status": "published",
+  "featuredImage": "/learn/analytics-cookie-consent.webp",
+  "featuredImageAlt": "16-bit pixel art of a sunlit botanical garden entrance comparing two paths: on the left, visitors wait behind giant 'ACCEPT COOKIES?' consent popups and a huge chocolate-chip cookie; on the right, visitors walk freely through a flower-draped 'COOKIELESS / NO BANNER' arch toward a glass conservatory.",
+  "ogImage": "/learn/analytics-cookie-consent-og.jpg",
   "quickAnswer": "Cookie-based analytics such as Google Analytics 4, Hotjar, and default DataFast or Matomo typically need prior opt-in consent in the EU and UK before they write analytics cookies. Cookieless tools such as Fathom, Plausible, Umami, DataFast’s cookieless script, and Matomo cookieless mode are designed so you often skip an analytics-only banner, but ads pixels, chat widgets, and heatmap scripts on the same page can still force one. Google Consent Mode v2 does not remove the banner for GA4: when visitors deny analytics_storage, GA4 stops writing analytics cookies and sends cookieless pings that Google uses for modeling instead of full measurement.",
   "keyTakeaways": [
     "Hosted Fathom starts at $15/month for 100,000 pageviews, documents cookie-free analytics, and requires a card for a 7-day trial.",

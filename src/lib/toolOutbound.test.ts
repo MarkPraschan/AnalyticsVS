@@ -131,5 +131,9 @@ describe('classifyToolOutboundClick', () => {
       classifyToolOutboundClick({ ...base, href: 'https://www.betterlaunch.co/product/analyticsvs' }),
       null,
     );
+    assert.equal(
+      classifyToolOutboundClick({ ...base, href: 'https://peerpush.com/p/analyticsvs' }),
+      null,
+    );
   });
 });

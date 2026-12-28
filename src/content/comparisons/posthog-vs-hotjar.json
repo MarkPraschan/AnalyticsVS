@@ -77,6 +77,10 @@
       "label": "Google Analytics vs Hotjar"
     },
     {
+      "href": "/learn/fathom-and-hotjar/",
+      "label": "Fathom and Hotjar complementary stack"
+    },
+    {
       "href": "/learn/session-replay-pricing/",
       "label": "Session replay pricing"
     }

@@ -7,9 +7,9 @@
   "publishedOn": "2026-12-28",
   "category": "primers",
   "status": "published",
-  "featuredImage": "/learn/fathom-and-hotjar.webp",
-  "featuredImageAlt": "Illustration of a sunlit stone terrace where an analyst stands between a dark-charcoal Fathom visitor counter reading 1,420 on the left and a glass Hotjar heatmap console displaying glowing orange-red plaza hotspots on the right",
-  "ogImage": "/learn/fathom-and-hotjar-og.jpg",
+  "featuredImage": "/images/learn/fathom-and-hotjar.webp",
+  "featuredImageAlt": "Editorial illustration of a sunlit stone terrace where a person stands between a Fathom visitor-counter kiosk showing 1,420 and a glass-hooded Hotjar floor-plan heatmap kiosk showing visitor hotspots.",
+  "ogImage": "/images/learn/fathom-and-hotjar-og.jpg",
   "quickAnswer": "Fathom and Hotjar work as a complementary stack: Fathom counts cookieless pageviews, referrers, and goals; Hotjar (Contentsquare Experience Analytics) adds heatmaps, session recordings, and on-page surveys. You need both when a landing page already has traffic but conversion is stuck, and you still want channel reports without making Hotjar your analytics. Combining them does not cancel cookie consent for Hotjar: Fathom’s embed does not use cookies, but Contentsquare writes first-party cookies such as _cs_id for 13 months, so typical EU and UK setups still need a banner before recordings start.",
   "keyTakeaways": [
     "Hosted Fathom starts at $15/month for 100,000 pageviews. The 7-day trial requires a card, and there is no free hosted plan.",

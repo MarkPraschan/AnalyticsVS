@@ -1,0 +1,186 @@
+{
+  "title": "Fathom and Hotjar: cookieless analytics with heatmaps",
+  "slug": "fathom-and-hotjar",
+  "description": "Fathom Hotjar is a complementary stack: cookieless Fathom traffic plus Hotjar heatmaps. Consent, script weight, and when a SaaS founder adds DataFast.",
+  "seoTitle": "Fathom and Hotjar: cookieless analytics plus heatmaps",
+  "answerUnderTitle": "Fathom and Hotjar cover two jobs, not one. Use Fathom for cookieless traffic and conversions, then add Hotjar heatmaps, session recordings, and surveys only on pages you already know matter.",
+  "publishedOn": "2026-12-28",
+  "category": "primers",
+  "status": "published",
+  "featuredImage": "/images/learn/fathom-and-hotjar.webp",
+  "featuredImageAlt": "Editorial illustration of a sunlit stone terrace where a person stands between a Fathom visitor-counter kiosk showing 1,420 and a glass-hooded Hotjar floor-plan heatmap kiosk showing visitor hotspots.",
+  "ogImage": "/images/learn/fathom-and-hotjar-og.jpg",
+  "quickAnswer": "Fathom and Hotjar work as a complementary stack: Fathom counts cookieless pageviews, referrers, and goals; Hotjar (Contentsquare Experience Analytics) adds heatmaps, session recordings, and on-page surveys. You need both when a landing page already has traffic but conversion is stuck, and you still want channel reports without making Hotjar your analytics. Combining them does not cancel cookie consent for Hotjar: Fathom’s embed does not use cookies, but Contentsquare writes first-party cookies such as _cs_id for 13 months, so typical EU and UK setups still need a banner before recordings start.",
+  "keyTakeaways": [
+    "Hosted Fathom starts at $15/month for 100,000 pageviews. The 7-day trial requires a card, and there is no free hosted plan.",
+    "Hotjar Experience Analytics Free is $0 with heatmaps on up to 200,000 monthly sessions. Growth starts at $39/month billed annually for 7,000 sessions.",
+    "On our recorded Slow 4G fixture the Fathom script transferred 2,757 bytes with 251 ms load overhead. We have no recorded Hotjar script weight.",
+    "DataFast Starter is $9/month at 10,000 events when Stripe revenue by channel is the weekly KPI. It has no heatmaps."
+  ],
+  "heroCta": {
+    "toolId": "fathom",
+    "headline": "Want cookieless traffic stats next to a heatmap tool?",
+    "note": "Fathom is the always-on cookieless tag: $15/month at 100,000 pageviews, 50 sites included. Referred customers get $10 off their first invoice. Add Hotjar Free or Growth on a few URLs instead of buying session packs just to count visits.",
+    "label": "Try Fathom",
+    "afterSection": "how-to-choose"
+  },
+  "faq": [
+    {
+      "question": "Can I use Fathom and Hotjar together?",
+      "answer": "Yes. They answer different questions. Fathom is cookieless web analytics for pages, referrers, UTMs, and goals. Hotjar is behavior analytics for heatmaps, session recordings, and surveys. Keep Fathom firing for traffic. Load Hotjar on URLs where a recording would change a design decision."
+    },
+    {
+      "question": "Does Fathom plus Hotjar still need a cookie banner?",
+      "answer": "Usually yes in the EU and UK, because Hotjar still writes first-party cookies such as _cs_id. Fathom’s embed does not use cookies or similar technologies, so it does not by itself remove a banner. Configure your consent tool so Hotjar waits for opt-in while Fathom can still count visits. Confirm the design with counsel. This is not legal advice."
+    },
+    {
+      "question": "Is Fathom a Hotjar alternative?",
+      "answer": "No. Fathom has no heatmaps or session recordings. If you want another heatmap product, start with Hotjar alternatives (Clarity, PostHog, paid UX tools). If you want cookieless traffic beside Hotjar, Fathom is the pairing, not the replacement."
+    },
+    {
+      "question": "When should a SaaS founder add DataFast instead of Fathom?",
+      "answer": "When the weekly question is which marketing channel produced a paying customer, not only which page converted. DataFast Starter is $9/month at 10,000 events and joins Stripe (or similar) payments to referrers. It has no heatmaps. You can swap Fathom for DataFast, or keep Hotjar for click maps on checkout URLs."
+    },
+    {
+      "question": "How heavy is Fathom plus Hotjar?",
+      "answer": "We recorded Fathom at 2,757 bytes transfer and 251 ms Slow 4G load overhead on an empty-page fixture. We have no recorded Hotjar, Clarity, or Contentsquare script weight. Treat the heatmap and recording script as extra payload you should measure on Core Web Vitals after install, not a number copied from a blog."
+    }
+  ],
+  "relatedBenchmarks": [
+    "fathom-script-2026-10"
+  ],
+  "relatedComparisons": [
+    "google-analytics-vs-fathom",
+    "google-analytics-vs-hotjar",
+    "posthog-vs-hotjar",
+    "fathom-vs-datafast"
+  ],
+  "relatedTools": [
+    "fathom",
+    "hotjar",
+    "datafast",
+    "google-analytics-4",
+    "posthog"
+  ],
+  "relatedGuides": [
+    "analytics-for-a-saas-startup",
+    "best-privacy-first-analytics-tools"
+  ],
+  "relatedLinks": [
+    {
+      "href": "/tools/fathom/",
+      "label": "Fathom Analytics profile"
+    },
+    {
+      "href": "/tools/hotjar/",
+      "label": "Hotjar profile"
+    },
+    {
+      "href": "/tools/datafast/",
+      "label": "DataFast profile"
+    },
+    {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
+      "href": "/learn/website-heatmaps/",
+      "label": "Website heatmaps primer"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
+    },
+    {
+      "href": "/learn/fathom-pricing/",
+      "label": "Fathom pricing"
+    },
+    {
+      "href": "/learn/analytics-script-performance/",
+      "label": "Analytics script performance"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-hotjar/",
+      "label": "Google Analytics vs Hotjar"
+    },
+    {
+      "href": "/compare/posthog-vs-hotjar/",
+      "label": "PostHog vs Hotjar"
+    },
+    {
+      "href": "/learn/hotjar-alternatives/",
+      "label": "Hotjar alternatives"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    }
+  ],
+  "toolShortlistHeading": "The complementary stack",
+  "toolShortlist": [
+    {
+      "toolId": "fathom",
+      "bestFor": "Always-on cookieless pages, referrers, UTMs, and goals. $15/month at 100,000 pageviews. Not a heatmap tool."
+    },
+    {
+      "toolId": "hotjar",
+      "bestFor": "On-demand heatmaps, sampled recordings, and surveys on URLs that already have traffic. Free is $0; Growth starts at $39/month billed annually."
+    },
+    {
+      "toolId": "datafast",
+      "bestFor": "SaaS founders who need Stripe revenue by channel more than cookieless uniqueness. Starter is $9/month at 10,000 events. No heatmaps."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-choose",
+      "title": "How to choose",
+      "inToc": true,
+      "content": "If you only need pages, referrers, UTMs, and a few goals, use [Fathom](/tools/fathom/) alone. Hosted plans start at **$15/month** for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 28th, 2026.}} You do not need Hotjar to count traffic.\n\nIf a known URL already gets visits but conversion is stuck, add [Hotjar](/tools/hotjar/) on that page. Experience Analytics **Free** is **$0** with heatmaps on up to 200,000 monthly sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}} Keep Fathom for channels.\n\nIf you only need free click and scroll maps and will review them weekly, [Microsoft Clarity](https://clarity.microsoft.com/) is the simpler heatmap tool. Pair it with Fathom the same way. The vendor list is [Hotjar alternatives](/learn/hotjar-alternatives/).\n\nIf replay must follow product events, flags, and experiments, use [PostHog](/tools/posthog/) instead of Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nIf the weekly KPI is which channel produced a paying customer, use [DataFast](/tools/datafast/) for traffic plus Stripe (or similar) revenue. Add Hotjar only on checkout URLs that need a heatmap. See [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nIf Google Ads, Search Console, or Looker Studio is weekly work, stay on [Google Analytics 4](/tools/google-analytics-4/) for traffic, or run GA4 for ads beside Fathom. Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nDo not buy Hotjar session packs just to replace a traffic dashboard. Do not expect Fathom to draw a click map. Layout questions live on [website heatmaps](/learn/website-heatmaps/)."
+    },
+    {
+      "id": "snapshot",
+      "title": "Snapshot",
+      "inToc": true,
+      "content": "Use this as a stack decision. Session quotas and pageviews are not the same unit.\n\n| Job | Tool | Public start |\n|---|---|---|\n| Pages, referrers, UTMs, goals without analytics cookies | [Fathom](/tools/fathom/) | **$15/month** at 100,000 pageviews |\n| Click, scroll, and move maps; recordings; surveys | [Hotjar](/tools/hotjar/) | Free **$0** (200k sessions); Growth **$39/month** billed annually |\n| Channel to Stripe (or similar) revenue | [DataFast](/tools/datafast/) | Starter **$9/month** at 10,000 events |\n| Traffic plus Google Ads | [GA4](/tools/google-analytics-4/) | Standard **$0** |\n| Product events, flags, replay | [PostHog](/tools/posthog/) | 1M analytics events and 5,000 web recordings/month free |\n\nFathom hosted start, 50 sites, and the 7-day trial follow Fathom pricing.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 28th, 2026.}} Hotjar Free, Growth, and session packs follow Contentsquare Experience Analytics.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}} DataFast Starter dollars follow the vendor site.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 28th, 2026.}}\n\nPlan-by-plan Fathom bands live on [Fathom pricing](/learn/fathom-pricing/). Pack-by-pack Hotjar dollars live on [Hotjar pricing](/learn/hotjar-pricing/)."
+    },
+    {
+      "id": "fathom",
+      "title": "Fathom",
+      "inToc": true,
+      "content": "[Fathom](/tools/fathom/) is best when you want hosted, cookieless page, referrer, UTM, and goal stats that someone will actually open. It is the traffic half of a Fathom Hotjar stack.\n\nHosted Fathom starts at **$15/month** for up to 100,000 monthly pageviews. Yearly billing is 10 times the monthly price (**$150/year** at that band). Every plan includes the same features, at least **50** sites, unlimited team members, unlimited data retention, cookie-free analytics, events, and revenue tracking. Extra sites are packs of 50 for **$10/month**. Custom events count toward the pageview allowance. There is no free hosted plan. The 7-day trial requires a card.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 28th, 2026.}}\n\nFathom documents that the embed does not use cookies or similar technologies.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of December 28th, 2026.}} Visitor signatures use a salt that rotates at midnight UTC, so unique-visitor counts are not meant to follow someone from day to day.{{cite:Based on [Fathom](https://usefathom.com/data)'s website as of December 28th, 2026.}}\n\nConversions are named events via `fathom.trackEvent`, with an optional `_value` in cents. They share the pageview allowance.{{cite:Based on [Fathom](https://usefathom.com/docs/events/overview)'s documentation as of December 28th, 2026.}} That is goal tracking, not Stripe-joined revenue by channel.\n\nThe main limitation is depth. Fathom has no heatmaps, no session recordings, and no product funnels. Use [Hotjar](/tools/hotjar/) or [PostHog](/tools/posthog/) when the question is the page or the product. Use [DataFast](/tools/datafast/) when the question is which channel paid. Leaving GA4 is a cutover, not a toggle: [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/)."
+    },
+    {
+      "id": "hotjar",
+      "title": "Hotjar",
+      "inToc": true,
+      "content": "[Hotjar](/tools/hotjar/) is best when marketing or UX already knows the URL and needs click maps, scroll maps, recordings, and on-page surveys. It is sold as Contentsquare Experience Analytics. [hotjar.com/pricing](https://www.hotjar.com/pricing/) redirects there.\n\nExperience Analytics **Free** is **$0** forever with up to **200,000** monthly sessions, 1 project, 1 month of analytics data access, heatmaps, funnels, basic surveys, and session replay sampled at **5% of sessions (max 10,000)**. **Growth** starts at **$39/month** billed annually (**$49/month** billed monthly) for 7,000 sessions. Growth adds 13-month data access, 3 projects, zone-based heatmaps, journey analysis, and a higher replay share. New accounts get a **15-day** Growth trial with no payment details. Pro and Enterprise are custom quotes.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}}\n\nA Contentsquare session ends after **30 minutes** of inactivity. Hitting the session cap on Free or Growth stops new heatmap and funnel data until the next monthly reset. Prices are per account in one geographic region, not per site.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}}\n\nThe main limitation is that Hotjar is not traffic analytics. Heatmaps will not tell you which campaign sent the visit. Pair it with Fathom, DataFast, or GA4. Click-map types live on [website heatmaps](/learn/website-heatmaps/). Session packs live on [Hotjar pricing](/learn/hotjar-pricing/). If you are leaving Hotjar, use [Hotjar alternatives](/learn/hotjar-alternatives/)."
+    },
+    {
+      "id": "cookie-consent",
+      "title": "Cookie consent",
+      "inToc": true,
+      "content": "A cookieless traffic tag plus Hotjar is **two consent reviews**, not one. The practical primer is [analytics cookie consent](/learn/analytics-cookie-consent/). This is product guidance, not legal advice.\n\nFathom’s embed does not use cookies or similar technologies. Other scripts on the page can still set cookies.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of December 28th, 2026.}} Cookie-free does not automatically sit outside ePrivacy device-access rules. Fathom tells you to assess purpose, applicable law, and the rest of the stack.{{cite:Based on [Fathom](https://usefathom.com/legal/compliance/eprivacy-compliant-website-analytics)'s website as of December 28th, 2026.}}\n\nHotjar still writes first-party cookies. Contentsquare documents `_cs_id` for **13 months** (technical user data) and `_cs_s` for **30 minutes** (session data), among others. If cookieless tracking is enabled on a project, those names become browser storage items instead of cookies; Contentsquare notes that may still fall under cookie regulation.{{cite:Based on [Contentsquare](https://docs.contentsquare.com/en/web/cookies/)'s documentation as of December 28th, 2026.}}\n\nYou are the controller. Contentsquare says that if consent is required, a cookie banner should be set up before activating collection.{{cite:Based on [Contentsquare](https://support.contentsquare.com/hc/en-us/articles/51845223877777-Your-responsibilities-for-personal-data-collection-with-Contentsquare)'s documentation as of December 28th, 2026.}} Session replay can wait for a separate opt-in. Contentsquare does not ship a consent-management platform, and its tag does not inherit your existing CMP configuration. You have to add the `_cs*` cookies yourself.\n\nWhat that means in practice: keep Fathom as the traffic count that can still fire when someone declines recordings, if your counsel agrees that design. Gate Hotjar (and any ads pixels) behind opt-in in the EU and UK. Do not treat Fathom’s cookieless claim as a shield for Hotjar. Re-scan the page after every new script. US CCPA/CPRA is opt-out of sale or sharing, not EU-style prior opt-in for analytics cookies. Details are on the consent primer."
+    },
+    {
+      "id": "script-weight",
+      "title": "Script weight",
+      "inToc": true,
+      "content": "Fathom is a light pageview tag. Hotjar is a heatmap and recording script. Those are different payloads.\n\nOn our recorded Slow 4G fixtures, the Fathom script transferred **2,757 bytes**, decoded to **6,981 bytes**, added **251 ms** of page-load overhead versus a blank baseline, and showed **0 ms** of main-thread blocking. The install used `defer` and was not render-blocking.{{cite:Based on [our own benchmark](/benchmarks/fathom-script-2026-10/) as of October 12th, 2026.}}\n\nWe have **no recorded Hotjar or Contentsquare script weight**. Do not invent one, and do not copy a blog kilobyte figure into a performance budget. Recording and heatmap scripts typically download more than a pageview beacon because they reconstruct the page. Measure Core Web Vitals on the real URLs after you enable Hotjar, especially if you also run ads pixels or chat.\n\nA practical load pattern is Fathom on every page, Hotjar only on the few URLs where someone will watch recordings this month. That is an editorial choice, not a Google Tag Manager recipe. The recorded matrix for other traffic tags is [analytics script performance](/learn/analytics-script-performance/)."
+    },
+    {
+      "id": "datafast",
+      "title": "DataFast",
+      "inToc": true,
+      "content": "[DataFast](/tools/datafast/) is best when a SaaS founder’s weekly question is which marketing channel produced a paying customer. That is the usual reason to add DataFast next to Hotjar, or to swap Fathom for DataFast.\n\nStarter is **$9/month** for up to 10,000 monthly events, with a 14-day trial and no card required. Growth is **$19/month** at that same 10,000-event band. Starter is 1 website, 1 team member, and 3 years of retention. Growth is 30 websites, 30 team members, and 5+ years of retention.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 28th, 2026.}}\n\nThe default script uses cookies for returning visitors and long-term journeys. The cookieless script does not use cookies for visitor identification; identifiers rotate about every 24 hours, which weakens multi-day revenue attribution.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 28th, 2026.}}\n\nDataFast has **no heatmaps**. Session replay is Growth-only, off by default, kept for **7 days**, and it does not record visits in cookieless mode.{{cite:Based on [DataFast](https://datafa.st/docs/session-replay)'s documentation as of December 28th, 2026.}}\n\nIf you already like Fathom’s cookieless traffic dashboard and you do not need payment joins, stay on Fathom plus Hotjar. If Stripe (or similar) revenue by channel is the KPI, use DataFast for traffic and revenue, and keep Hotjar or Clarity for click maps. Do not run Fathom, DataFast, and Hotjar as three overlapping traffic tools. The payment join is [Stripe revenue attribution](/learn/stripe-revenue-attribution/). Plan bands are [DataFast pricing](/learn/datafast-pricing/)."
+    }
+  ]
+}

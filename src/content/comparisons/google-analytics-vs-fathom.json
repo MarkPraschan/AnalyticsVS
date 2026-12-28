@@ -39,7 +39,7 @@
     },
     {
       "title": "Privacy vs Google’s stack",
-      "content": "This is the classic GA escape. Fathom trades Google’s free depth for a readable, cookieless SaaS. If your growth engine is Google Ads, staying on GA4 (or running both during a cutover) is usually safer than a hard switch.\n\nGA4 is not cookieless. [Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of November 30th, 2026.}} Fathom states no cookie banners are required for the hosted product. That is the vendor’s claim, not a regulator letter. Confirm with counsel.\n\nReady to switch? Follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/), including Fathom’s GA4 data importer."
+      "content": "This is the classic GA escape. Fathom trades Google’s free depth for a readable, cookieless SaaS. If your growth engine is Google Ads, staying on GA4 (or running both during a cutover) is usually safer than a hard switch.\n\nGA4 is not cookieless. [Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of November 30th, 2026.}} Fathom states no cookie banners are required for the hosted product. That is the vendor’s claim, not a regulator letter. Confirm with counsel.\n\nReady to switch? Follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/), including Fathom’s GA4 data importer. If you still need heatmaps after dropping GA, see [Fathom and Hotjar](/learn/fathom-and-hotjar/)."
     },
     {
       "title": "Price and what you actually pay",
@@ -67,6 +67,10 @@
     {
       "href": "/learn/cookieless-analytics/",
       "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/fathom-and-hotjar/",
+      "label": "Fathom and Hotjar complementary stack"
     }
   ],
   "seoTitle": "Fathom vs Google Analytics 4 (2026): Privacy, Cost, Features",

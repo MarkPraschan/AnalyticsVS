@@ -110,6 +110,10 @@
     {
       "href": "/learn/website-heatmaps/",
       "label": "Website heatmaps primer"
+    },
+    {
+      "href": "/learn/fathom-and-hotjar/",
+      "label": "Fathom and Hotjar complementary stack"
     }
   ],
   "toolShortlist": [

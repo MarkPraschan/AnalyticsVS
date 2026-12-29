@@ -1,0 +1,104 @@
+{
+  "title": "Google Analytics 4 vs Ahrefs Web Analytics (2026)",
+  "description": "Ahrefs Web Analytics vs Google Analytics 4 compared. This page covers free cookieless tracking versus GA4’s ads stack, setup, reporting depth, and paid upgrades.",
+  "tools": [
+    "google-analytics-4",
+    "ahrefs"
+  ],
+  "category": "privacy-analytics",
+  "winner": null,
+  "verdict": "Google Analytics 4 is best when you want Ads, Search Console, Looker Studio, or BigQuery on a $0 standard property. Use Ahrefs Web Analytics if you want cookie-free traffic, AI referrals, and Search Console keywords inside Ahrefs, free up to 1 million events per verified project.",
+  "quickAnswer": "Google Analytics 4 is best when Google Ads, Search Console, or BigQuery is weekly work and a **$0** standard property is enough. Use Ahrefs Web Analytics if you want cookie-free pages, AI traffic, and funnels without Google’s dashboard. Ahrefs is **$0** up to **1 million events** per verified project per month.",
+  "bottomLine": "Stay on GA4 when paid search, app-and-web properties, or warehouse export are non-negotiable. Switch to Ahrefs Web Analytics when the job is cookieless traffic next to SEO and AI referrals, and the site is already in Ahrefs. Standard GA4 stays **$0**. Ahrefs stays **$0** until 1 million events per project. If you want a dedicated privacy dashboard without the Ahrefs workspace, look at Fathom. If you need Stripe revenue by channel, look at DataFast.",
+  "faq": [
+    {
+      "question": "Ahrefs Web Analytics vs Google Analytics: which should I use?",
+      "answer": "Use Google Analytics 4 if Ads, BigQuery, or app-and-web properties are weekly work. Use Ahrefs Web Analytics if you want cookie-free traffic, AI referrals, and Search Console keywords in the Ahrefs workspace. Many teams keep GA4 for ads and run Ahrefs for a readable marketing dashboard."
+    },
+    {
+      "question": "Is Ahrefs Web Analytics a GA4 replacement?",
+      "answer": "For many marketing sites, yes, if you mainly need pages, referrers, AI traffic, custom events, and funnels. It does not replace Google Ads attribution, BigQuery export, Explorations, or GA4’s web-plus-app properties. Ahrefs can import GA4 history if you switch."
+    },
+    {
+      "question": "Does Ahrefs Web Analytics need a cookie banner?",
+      "answer": "Ahrefs documents no cookies, no stored IP addresses with analytics data, and unique visitors counted with a daily hash that cannot stitch people across days. Site owners still remain responsible for GDPR. Confirm with counsel. GA4 commonly needs a consent setup in GDPR regions."
+    },
+    {
+      "question": "Is Google Analytics 4 free compared to Ahrefs Web Analytics?",
+      "answer": "Standard Google Analytics 4 has no subscription fee. Ahrefs Web Analytics is free up to 1 million events per verified project per month, with paid per-project add-ons above that. Consent tooling, Tag Manager time, and analyst work still sit on the GA4 side even when the invoice is zero."
+    },
+    {
+      "question": "Which script is lighter?",
+      "answer": "This page shows recorded Google Analytics 4 script measurements in What we measured. Ahrefs has no recorded AnalyticsVS fixture, so we do not invent its transfer size or load overhead. Ahrefs markets a 2 KB script on its product page; treat that as vendor copy, not our benchmark."
+    }
+  ],
+  "editorialNotes": [
+    {
+      "title": "How to choose",
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 29th, 2026.}}\n\nIf you mainly want cookie-free traffic, AI referrals, and Search Console keywords in the same workspace as SEO, [Ahrefs Web Analytics](/tools/ahrefs/) is the simpler free choice. It is **$0** up to **1 million events** per verified project per month.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}}\n\nIf you want a dedicated cookieless dashboard without an Ahrefs account, use [Fathom](/tools/fathom/) instead. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 29th, 2026.}}\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 29th, 2026.}} See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/).\n\nIf cookie banners are why you are shopping, switch to Ahrefs or Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies."
+    },
+    {
+      "title": "Privacy vs Google’s stack",
+      "content": "This is a free-vs-free fork. Ahrefs trades Google’s ads and warehouse depth for a cookie-free marketing dashboard. If your growth engine is Google Ads, staying on GA4 (or running both during a cutover) is usually safer than a hard switch.\n\nGA4 is not cookieless. [Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of December 29th, 2026.}} Google documents that visitors need to consent before the Google tag writes and reads cookies.{{cite:Based on [Google](https://support.google.com/analytics/answer/14009343)'s documentation as of December 29th, 2026.}}\n\nAhrefs Web Analytics uses no cookies, stores no IP addresses with analytics data, and does not track visitors across days. Unique visitors are a hash of IP address plus user agent with a salt that regenerates every 24 hours. Ahrefs states that you remain responsible for GDPR. That is the vendor’s claim, not a regulator letter. Confirm with counsel.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}}\n\nDaily visitor IDs mean returning-visitor counts will not match GA4. That is expected. Cookieless tools count people per day, not people across weeks. Read [cookieless analytics](/learn/cookieless-analytics/) if that tradeoff is new."
+    },
+    {
+      "title": "Price and what you actually pay",
+      "content": "Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 29th, 2026.}} Ahrefs Web Analytics is **$0** up to **1 million events** per verified project per month. A free Ahrefs account can add as many sites as you want.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}}\n\nAbove that, Ahrefs charges per project: **$99/month** up to 5 million events, **$299/month** up to 20 million, **$999/month** up to 100 million, then **$99/month** for each extra 10 million events. Prices are in USD and can vary by location. Page views, link clicks, form submissions, and custom events all count. Bot events do not.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}}\n\nGA4’s invoice can stay $0 while consent banners, Tag Manager, and optional BigQuery storage still add cost. Limits and hidden costs live in [Is Google Analytics free?](/learn/google-analytics-cost/).\n\nAhrefs will not replace Google Ads attribution, app-and-web properties, or warehouse-scale GA4. That is the point of the smaller dashboard."
+    },
+    {
+      "title": "Reporting depth",
+      "content": "GA4 is best when you need one event-based property for web and app, Explorations, audiences, and native Google links. You can [link Google Ads](https://support.google.com/analytics/answer/9379420) and [link Search Console](https://support.google.com/analytics/answer/10737381) from Admin, then optionally [export to BigQuery](https://support.google.com/analytics/answer/9358801).{{cite:Based on [Google](https://support.google.com/analytics/answer/9379420)'s documentation as of December 29th, 2026.}}\n\nAhrefs Web Analytics is best when the weekly questions are pages, referrers, devices, geography, custom events, funnels, UTMs, outbound clicks, and which AI tools sent traffic. Connecting Google Search Console is a headline feature for keyword-to-landing-page context. There is no native Google Ads or BigQuery export.{{cite:Based on [Ahrefs](https://ahrefs.com/web-analytics)'s website as of December 29th, 2026.}}\n\nAhrefs can import historical data from GA4. Run both briefly to validate metric differences before you switch reporting. Unique visitors, bounce rate, and session length will not match one-for-one.\n\nNeither tool is heatmaps or session replay. If click maps are the job, see [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/)."
+    }
+  ],
+  "afterVerdict": "If the job is cookieless pages and referrers without an Ahrefs account, try [Fathom](https://usefathom.com/ref/U4V5UE). Referred customers get $10 off their first invoice. Need payment revenue by channel instead? Try [DataFast](https://datafa.st/?via=analyticsvs). Stay on [GA4](/tools/google-analytics-4/) when Ads or BigQuery is weekly work. Limits and hidden costs are in [Is Google Analytics free?](/learn/google-analytics-cost/).",
+  "alsoConsider": [
+    {
+      "toolId": "fathom",
+      "note": "Fathom is best when you want a dedicated cookieless dashboard, many sites on one plan, and no Ahrefs account. Use Ahrefs if the site is already verified there and the free 1 million events cover you.",
+      "compareHref": "/compare/google-analytics-vs-fathom/",
+      "compareLabel": "Google Analytics vs Fathom"
+    },
+    {
+      "toolId": "datafast",
+      "note": "DataFast is best when the weekly question is which channel produced a paid customer. Neither GA4 nor Ahrefs is a Stripe revenue join out of the box.",
+      "compareHref": "/compare/google-analytics-vs-datafast/",
+      "compareLabel": "Google Analytics vs DataFast"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/tools/ahrefs/",
+      "label": "Ahrefs Web Analytics profile"
+    },
+    {
+      "href": "/tools/google-analytics-4/",
+      "label": "Google Analytics 4 profile"
+    },
+    {
+      "href": "/learn/google-analytics-cost/",
+      "label": "Is Google Analytics free? Cost and limits"
+    },
+    {
+      "href": "/learn/cookieless-analytics/",
+      "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/ga4-alternatives-gdpr/",
+      "label": "GA4 alternatives for GDPR"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-datafast/",
+      "label": "Google Analytics vs DataFast"
+    },
+    {
+      "href": "/learn/best-privacy-first-analytics-tools/",
+      "label": "Privacy-first web analytics tools"
+    }
+  ],
+  "seoTitle": "GA4 vs Ahrefs Web Analytics (2026): Privacy, Cost",
+  "seoDescription": "Ahrefs Web Analytics vs Google Analytics 4 compared: cookieless free tracking vs GA4 ads and BigQuery. Pricing, privacy, setup, and when Fathom or DataFast fit."
+}

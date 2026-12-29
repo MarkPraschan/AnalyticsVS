@@ -10,7 +10,7 @@
     "Hosted Fathom is $15/month at 100,000 pageviews with a 7-day trial, no free plan, and custom events that count as pageviews. Plausible Starter is $9/month at 10,000 pageviews with a 30-day trial and no card.",
     "Plausible and GA4 can auto-track outbound links. DataFast records external_link events. Fathom needs a small trackEvent listener for affiliate URLs.",
     "The DataFast Starter plan is $9/month at 10,000 events, with a 14-day trial and no card. Hotjar Experience Analytics Growth is $39/month billed yearly or $49/month billed monthly.",
-    "Ahrefs Web Analytics is free up to 1 million events per verified project per month. Paid add-on dollars are unpublished on the public product page."
+    "Ahrefs Web Analytics is free up to 1 million events per verified project per month. Paid add-ons start at $99/month up to 5 million events."
   ],
   "heroCta": {
     "toolId": "fathom",
@@ -50,7 +50,8 @@
     "fathom-vs-datafast",
     "plausible-vs-fathom",
     "google-analytics-vs-hotjar",
-    "google-analytics-vs-datafast"
+    "google-analytics-vs-datafast",
+    "google-analytics-vs-ahrefs"
   ],
   "relatedTools": [
     "fathom",
@@ -80,6 +81,10 @@
     {
       "href": "/compare/google-analytics-vs-fathom/",
       "label": "Google Analytics vs Fathom"
+    },
+    {
+      "href": "/compare/google-analytics-vs-ahrefs/",
+      "label": "Google Analytics vs Ahrefs Web Analytics"
     }
   ],
   "toolShortlistHeading": "Directory tools to shortlist",
@@ -117,13 +122,13 @@
     {
       "id": "price-at-blog-scale",
       "title": "Price at blog scale",
-      "content": "Run your pageviews through the [pricing calculator](/calculators/pricing/).\n\n| Tool | Public starting price | What the meter is | Blog note |\n|---|---|---|---|\n| Fathom | $15/month at 100k pageviews; 7-day trial, card required; no free plan{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} | Pageviews and custom events count together | Floor is high for a tiny blog; 50 sites included |\n| DataFast | Starter $9/month at 10k events; 14-day trial, no card{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} | Events = pageviews, payments, goals | Starter is 1 site and 1 member |\n| Plausible | Starter $9, Growth $14, Business $19 at 10k pageviews; 30-day trial, no card{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} | Pageviews and custom events | Cheaper entry than Fathom; outbound bills as events |\n| GA4 | $0 standard; 360 custom, no list price{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} | Not pageview-priced | Cost is consent and script weight |\n| Ahrefs Web Analytics | $0 up to 1M events/project/month{{cite:Based on [Ahrefs](https://ahrefs.com/web-analytics)'s website as of November 30th, 2026.}} | Events per verified project | Paid dollars unpublished |\n| Hotjar / Contentsquare | Free $0; Growth $39/month yearly or $49/month monthly{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}} | Sessions | Not a traffic-analytics price |\n\nFathom is expensive relative to Plausible under 100,000 pageviews and cheap relative to GA4 ops once you value cookieless collection plus 50 sites.",
+      "content": "Run your pageviews through the [pricing calculator](/calculators/pricing/).\n\n| Tool | Public starting price | What the meter is | Blog note |\n|---|---|---|---|\n| Fathom | $15/month at 100k pageviews; 7-day trial, card required; no free plan{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} | Pageviews and custom events count together | Floor is high for a tiny blog; 50 sites included |\n| DataFast | Starter $9/month at 10k events; 14-day trial, no card{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} | Events = pageviews, payments, goals | Starter is 1 site and 1 member |\n| Plausible | Starter $9, Growth $14, Business $19 at 10k pageviews; 30-day trial, no card{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} | Pageviews and custom events | Cheaper entry than Fathom; outbound bills as events |\n| GA4 | $0 standard; 360 custom, no list price{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} | Not pageview-priced | Cost is consent and script weight |\n| Ahrefs Web Analytics | $0 up to 1M events/project/month; $99/month at 5M{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}} | Events per verified project | Free on verified Ahrefs sites |\n| Hotjar / Contentsquare | Free $0; Growth $39/month yearly or $49/month monthly{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}} | Sessions | Not a traffic-analytics price |\n\nFathom is expensive relative to Plausible under 100,000 pageviews and cheap relative to GA4 ops once you value cookieless collection plus 50 sites.",
       "inToc": true
     },
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you mainly want cookieless traffic, top posts, and UTMs on several sites, Fathom is the simpler choice. See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf you mainly want automatic outbound-link tracking and the $9 entry at 10,000 pageviews, Plausible is the simpler choice. See [Plausible vs Fathom](/compare/plausible-vs-fathom/).\n\nIf you mainly want to see which posts bring paying customers, DataFast is the simpler choice. See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) and [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a high-traffic post has visits but the layout, sidebar, or CTA is the question, add Hotjar beside a traffic tag. See [website heatmaps](/learn/website-heatmaps/).\n\nIf Google Ads or Search Console is weekly work, keep GA4. Do not keep it as the only blog dashboard if you will not open the reports.\n\nIf the site is already verified in Ahrefs, Ahrefs Web Analytics is a free cookie-free option up to **1 million events** per project per month.{{cite:Based on [Ahrefs](https://ahrefs.com/web-analytics)'s website as of November 30th, 2026.}}",
+      "content": "If you mainly want cookieless traffic, top posts, and UTMs on several sites, Fathom is the simpler choice. See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf you mainly want automatic outbound-link tracking and the $9 entry at 10,000 pageviews, Plausible is the simpler choice. See [Plausible vs Fathom](/compare/plausible-vs-fathom/).\n\nIf you mainly want to see which posts bring paying customers, DataFast is the simpler choice. See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) and [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a high-traffic post has visits but the layout, sidebar, or CTA is the question, add Hotjar beside a traffic tag. See [website heatmaps](/learn/website-heatmaps/).\n\nIf Google Ads or Search Console is weekly work, keep GA4. Do not keep it as the only blog dashboard if you will not open the reports.\n\nIf the site is already verified in Ahrefs, Ahrefs Web Analytics is a free cookie-free option up to **1 million events** per project per month.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}} See [Google Analytics vs Ahrefs](/compare/google-analytics-vs-ahrefs/).",
       "inToc": true
     },
     {

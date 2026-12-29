@@ -32,7 +32,7 @@
       }
     ],
     "freeLimit": 1000000,
-    "notes": "Ahrefs docs describe the free limit as 1M page views in one place and 1M events in another, per verified project per month. Higher limits via per-project Web Analytics add-ons — verify on vendor site.",
+    "notes": "Free up to 1 million events per verified project per month. Per-project add-ons: $99 up to 5M, $299 up to 20M, $999 up to 100M, then $99 per extra 10M events above 100M (USD; location can change the displayed currency). Page views, link clicks, form submissions, and custom events count; bot events do not.",
     "projectLimits": {
       "included": 1,
       "billingModel": "per_site",
@@ -54,6 +54,10 @@
     "revenue_tracking": false
   },
   "relatedLinks": [
+    {
+      "href": "/compare/google-analytics-vs-ahrefs/",
+      "label": "Google Analytics 4 vs Ahrefs Web Analytics"
+    },
     {
       "href": "/learn/cookieless-analytics/",
       "label": "Cookieless analytics primer"

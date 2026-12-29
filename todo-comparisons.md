@@ -6,6 +6,7 @@
 
 - [x] Google Analytics vs Matomo — "GA4 GDPR alternative"
 - [x] Google Analytics vs Fathom — privacy-first GA4 escape
+- [x] Google Analytics vs Ahrefs — cookieless free-tier GA4 escape (`/compare/google-analytics-vs-ahrefs/`)
 - [x] Google Analytics vs Umami — open-source alternative angle
 - [x] PostHog vs Plausible — product analytics vs simple web analytics
 - [x] Plausible vs DataFast — privacy vs revenue attribution

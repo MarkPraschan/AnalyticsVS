@@ -48,7 +48,8 @@
     "google-analytics-vs-umami",
     "google-analytics-vs-matomo",
     "matomo-vs-plausible",
-    "plausible-vs-fathom"
+    "plausible-vs-fathom",
+    "google-analytics-vs-ahrefs"
   ],
   "relatedTools": [
     "plausible",
@@ -85,6 +86,10 @@
     {
       "href": "/compare/google-analytics-vs-umami/",
       "label": "Google Analytics vs Umami"
+    },
+    {
+      "href": "/compare/google-analytics-vs-ahrefs/",
+      "label": "Google Analytics vs Ahrefs Web Analytics"
     }
   ],
   "toolShortlistHeading": "Directory tools to shortlist",
@@ -116,7 +121,7 @@
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you mainly want the cheapest hosted exit and EU Cloud hosting, Plausible is the simpler choice. Starter is **$9/month** at 10,000 pageviews, Growth is **$14/month**, and Business is **$19/month** on the same volume tier, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\nIf you mainly want cookieless pageviews and many sites on one bill, Fathom is the simpler choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} There is no free hosted plan. A card is required for the trial. Custom events count as pageviews.\n\nIf the database must run on your servers and you want a simple dashboard, Umami is the simpler choice. Cloud Hobby is **$0** for 100,000 events, 6 months retention, and one website.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of November 30th, 2026.}}\n\nIf you still need GA-like funnels, ecommerce, or heatmaps in one brand, Matomo is the better fit. Matomo Cloud publishes a 50,000-hit Cloud plan at **€22/month excl. tax** ($26).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}} On-Premise Team starts at **€230/month**.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}}\n\nIf Google Ads attribution is still a weekly decision, keep GA4 for ads and add a privacy-first tag on the public site, or accept the consent work and stay on GA4 alone.\n\nBefore you migrate, read the matching comparison. Then estimate cost in the [pricing calculator](/calculators/pricing/). For a Fathom cutover, follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/).",
+      "content": "If you mainly want the cheapest hosted exit and EU Cloud hosting, Plausible is the simpler choice. Starter is **$9/month** at 10,000 pageviews, Growth is **$14/month**, and Business is **$19/month** on the same volume tier, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\nIf you mainly want cookieless pageviews and many sites on one bill, Fathom is the simpler choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} There is no free hosted plan. A card is required for the trial. Custom events count as pageviews.\n\nIf the database must run on your servers and you want a simple dashboard, Umami is the simpler choice. Cloud Hobby is **$0** for 100,000 events, 6 months retention, and one website.{{cite:Based on [Umami](https://umami.is/pricing)'s website as of November 30th, 2026.}}\n\nIf you still need GA-like funnels, ecommerce, or heatmaps in one brand, Matomo is the better fit. Matomo Cloud publishes a 50,000-hit Cloud plan at **€22/month excl. tax** ($26).{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}} On-Premise Team starts at **€230/month**.{{cite:Based on [Matomo](https://matomo.org/pricing/)'s website as of August 2026.}}\n\nIf Google Ads attribution is still a weekly decision, keep GA4 for ads and add a privacy-first tag on the public site, or accept the consent work and stay on GA4 alone.\n\nIf the site is already in Ahrefs and you want a free cookie-free dashboard, compare [Google Analytics vs Ahrefs](/compare/google-analytics-vs-ahrefs/).\n\nBefore you migrate, read the matching comparison. Then estimate cost in the [pricing calculator](/calculators/pricing/). For a Fathom cutover, follow [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/).",
       "inToc": true
     },
     {

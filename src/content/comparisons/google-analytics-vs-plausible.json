@@ -63,6 +63,10 @@
     {
       "href": "/compare/fathom-vs-posthog/",
       "label": "Fathom vs PostHog"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog for product analytics"
     }
   ],
   "seoTitle": "Plausible vs Google Analytics 4 (2026): Privacy, Cost, Speed",

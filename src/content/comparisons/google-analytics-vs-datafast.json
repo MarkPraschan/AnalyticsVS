@@ -61,6 +61,10 @@
     {
       "href": "/compare/google-analytics-vs-ahrefs/",
       "label": "Google Analytics vs Ahrefs Web Analytics"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog for product analytics"
     }
   ],
   "editorialNotes": [

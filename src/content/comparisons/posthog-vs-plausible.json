@@ -35,7 +35,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "Founders often search PostHog vs Plausible when deciding whether a simple analytics tool is enough. If your questions are product questions, [Plausible](/tools/plausible/) will feel empty quickly. If your questions are traffic questions, [PostHog](/tools/posthog/) will feel heavy and noisy.\n\nPlausible is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Plausible on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/) if you prefer Fathom’s hosted shape."
+      "content": "Founders often search PostHog vs Plausible when deciding whether a simple analytics tool is enough. If your questions are product questions, [Plausible](/tools/plausible/) will feel empty quickly. If your questions are traffic questions, [PostHog](/tools/posthog/) will feel heavy and noisy.\n\nPlausible is best when you want cookieless pages, referrers, and goals. Use PostHog if you need in-product funnels, replay, flags, and experiments. A common split is Plausible on the marketing site and PostHog in the app. See [web vs product analytics](/learn/web-vs-product-analytics/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/) if you prefer Fathom’s hosted shape. If Google Ads still sits on the marketing site, see [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/)."
     },
     {
       "title": "Pricing and self-hosting",
@@ -54,6 +54,10 @@
     {
       "href": "/learn/web-vs-product-analytics/",
       "label": "Web vs product analytics"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog if Ads still matters"
     },
     {
       "href": "/compare/fathom-vs-posthog/",

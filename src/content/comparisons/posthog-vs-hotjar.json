@@ -53,6 +53,10 @@
   "afterVerdict": "If you are leaving Hotjar for reasons other than product analytics (price, surveys, or a free heatmap tool), see [Hotjar alternatives](/learn/hotjar-alternatives/) (Clarity, Mouseflow, Lucky Orange, FullStory, Crazy Egg, Contentsquare). Affiliate visit links for Hotjar use our Contentsquare partner URL; see [disclosure](/disclosure/).",
   "relatedLinks": [
     {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog"
+    },
+    {
       "href": "/learn/website-heatmaps/",
       "label": "When heatmaps are the right tool"
     },

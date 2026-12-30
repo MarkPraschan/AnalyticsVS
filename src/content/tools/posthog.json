@@ -51,7 +51,7 @@
         "label": "Usage-based above free"
       }
     ],
-    "notes": "PostHog Cloud free monthly allowances checked 19 Nov 2026: 1M analytics events, 5K session recordings, 1M feature-flag requests, then usage-based pricing (https://posthog.com/pricing). Self-hosting available; paid-plan features are Cloud-only per PostHog self-host docs.",
+    "notes": "PostHog Cloud free monthly allowances checked 30 Dec 2026: 1M analytics events, 5K session recordings, 1M feature-flag requests, then usage-based pricing (https://posthog.com/pricing). Self-hosting available; paid-plan features are Cloud-only per PostHog self-host docs. Heatmaps: vendor page documents heatmap ingest; free plan covers up to 3 pages (https://posthog.com/heatmaps).",
     "projectLimits": {
       "included": 1,
       "billingModel": "tiered",
@@ -64,7 +64,7 @@
     "real_time": true,
     "custom_events": true,
     "funnels": true,
-    "heatmaps": false,
+    "heatmaps": true,
     "session_recordings": true,
     "ab_testing": true,
     "product_analytics": true,

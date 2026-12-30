@@ -25,18 +25,18 @@
       "id": "flags-replay-experiments",
       "title": "Flags, replay, experiments",
       "dimension": "product-capabilities",
-      "content": "PostHog is best when you want feature flags, session replay, and experiments in one stack instead of stitching [Hotjar](/tools/hotjar/), LaunchDarkly, and Optimizely. For early-stage teams, consolidation reduces integration tax. If heatmaps and surveys are the job, not product events, see [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nSession replay helps debug UX friction. Flags enable gradual rollouts. Experiments tie metrics to variants. Each capability adds script weight and a privacy-review surface. Disclose replay to users where required.\n\nNot every team needs all modules on day one. PostHog lets you enable capabilities incrementally. Cloud includes **5,000 web recordings** free per month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}"
+      "content": "PostHog is best when you want feature flags, session replay, and experiments in one stack instead of stitching [Hotjar](/tools/hotjar/), LaunchDarkly, and Optimizely. For early-stage teams, consolidation reduces integration tax. If heatmaps and surveys are the job, not product events, see [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nPostHog documents heatmaps, clickmaps, and scrollmaps. Heatmap ingest does not add to the bill. The free plan collects heatmap data for up to **3 pages**. Pay-as-you-go unlocks unlimited pages and toolbar viewing.{{cite:Based on [PostHog](https://posthog.com/heatmaps)'s website as of December 30th, 2026.}}\n\nSession replay helps debug UX friction. Flags enable gradual rollouts. Experiments tie metrics to variants. Each capability adds script weight and a privacy-review surface. Disclose replay to users where required.\n\nNot every team needs all modules on day one. PostHog lets you enable capabilities incrementally. Cloud includes **5,000 web recordings** free per month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of December 30th, 2026.}}"
     },
     {
       "id": "deployment",
       "title": "Cloud vs self-hosted",
       "dimension": "deployment",
-      "content": "PostHog Cloud is the fastest path. Sign up, install a snippet or SDK, and start capturing. Self-hosted open source suits teams with infra staff and strict data residency.{{cite:Based on [PostHog](https://posthog.com/docs/self-host)'s documentation as of November 19th, 2026.}}\n\nSelf-hosting PostHog is a real platform operation: upgrades, backups, and the supporting data stack. Budget engineering time, not just license savings.\n\nUse Cloud if you want product analytics without running the platform. Use self-host if residency forces you to own the stack and you can staff it."
+      "content": "PostHog Cloud is the fastest path. Sign up, install a snippet or SDK, and start capturing. Self-hosted open source suits teams with infra staff and strict data residency. PostHog’s docs say self-hosted deployments are unsupported and paid-plan features are Cloud-only.{{cite:Based on [PostHog](https://posthog.com/docs/self-host)'s documentation as of December 30th, 2026.}}\n\nSelf-hosting PostHog is a real platform operation: upgrades, backups, and the supporting data stack. Budget engineering time, not just license savings.\n\nUse Cloud if you want product analytics without running the platform. Use self-host if residency forces you to own the stack and you can staff it."
     }
   ],
   "setupNotes": "Typical setup for a web SaaS:\n\n1. Create a PostHog project and install the JavaScript snippet or framework SDK.\n2. Enable or disable autocapture based on noise tolerance.\n3. Define key events (signup, upgrade, core feature use) with stable names.\n4. Optionally enable session replay and feature flags for targeted users.\n5. Build funnels and dashboards, then set up experiments when traffic allows.\n\nCommon pitfalls include anonymous versus identified user merge issues, autocapture noise, enabling replay without performance testing, and unbounded custom properties.",
   "benchmarkNotes": "We recorded a PostHog script benchmark. Transfer size and Slow 4G load overhead are on this profile’s What we measured cards. We do not invent KiB or millisecond figures in this copy.",
-  "pricingNotes": "PostHog Cloud includes **1 million analytics events** and **5,000 web recordings** free per month, plus 1 million feature-flag requests, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}} Paid usage scales with events, replay recordings, and feature-flag requests. One project is free without billing. Additional projects require a payment method on file.\n\nSelf-hosted open source removes Cloud event billing but adds hosting cost. For marketing-only sites, PostHog is usually overkill versus Plausible or Fathom.\n\nUse our [pricing calculator](/calculators/pricing/) with events, not just pageviews, for realistic estimates.",
+  "pricingNotes": "PostHog Cloud includes **1 million analytics events** and **5,000 web recordings** free per month, plus 1 million feature-flag requests, then usage-based pricing.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of December 30th, 2026.}} Paid usage scales with events, replay recordings, and feature-flag requests. One project is free without billing. Additional projects require a payment method on file.\n\nSelf-hosted open source removes Cloud event billing but adds hosting cost. For marketing-only sites, PostHog is usually overkill versus Plausible or Fathom.\n\nUse our [pricing calculator](/calculators/pricing/) with events, not just pageviews, for realistic estimates.",
   "limitations": [
     "It is overkill for simple marketing analytics. Complexity and cost are higher than Plausible or Fathom.",
     "It requires engineering ownership for clean event schemas and identity rules.",
@@ -63,8 +63,9 @@
     }
   ],
   "sources": [
-    { "label": "PostHog pricing", "url": "https://posthog.com/pricing", "checkedOn": "2026-11-19" },
+    { "label": "PostHog pricing", "url": "https://posthog.com/pricing", "checkedOn": "2026-12-30" },
+    { "label": "PostHog heatmaps", "url": "https://posthog.com/heatmaps", "checkedOn": "2026-12-30" },
     { "label": "PostHog docs", "url": "https://posthog.com/docs", "checkedOn": "2026-08-27" },
-    { "label": "Self-host docs", "url": "https://posthog.com/docs/self-host", "checkedOn": "2026-11-19" }
+    { "label": "Self-host docs", "url": "https://posthog.com/docs/self-host", "checkedOn": "2026-12-30" }
   ]
 }

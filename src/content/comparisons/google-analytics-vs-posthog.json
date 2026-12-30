@@ -1,22 +1,22 @@
 {
-  "title": "PostHog vs Google Analytics 4",
-  "description": "PostHog vs Google Analytics 4. This page compares product analytics with funnels and replay versus free web analytics in the Google ecosystem.",
+  "title": "PostHog vs Google Analytics 4 (2026)",
+  "description": "PostHog vs Google Analytics 4 compared. This page covers who should pick GA4 for ads and traffic, who should pick PostHog for product analytics, 2026 pricing, and lighter tools.",
   "tools": [
     "posthog",
     "google-analytics-4"
   ],
   "category": "product-analytics",
   "winner": null,
-  "verdict": "Google Analytics 4 is best when you want free marketing-site reporting tied to Google Ads and Search Console. Use PostHog if you need product analytics: identified users, funnels, retention, session replay, and feature flags.",
-  "quickAnswer": "Google Analytics 4 is best when the job is marketing traffic, Google Ads, and a **$0** standard property. Use PostHog if users have accounts and you ship features weekly. PostHog Cloud includes **1 million** analytics events free every month.",
-  "bottomLine": "Do not pit these tools as clones unless you only need pageviews. For marketing analytics, GA4 (or a privacy-first web tool) wins on cost and ads linking. For product teams shipping weekly, PostHog is the more capable platform. Many SaaS teams run GA4 on the marketing site and PostHog in the app.",
+  "verdict": "Pick Google Analytics 4 if weekly work is marketing traffic, Google Ads, Search Console, or Looker Studio on a $0 standard property. Pick PostHog if people have accounts and you need identified users, funnels, retention, session replay, feature flags, or experiments. Skip both if you only need cookieless pageviews, Stripe revenue by channel, or heatmaps on a known URL.",
+  "quickAnswer": "Use Google Analytics 4 when the weekly job is marketing traffic, Google Ads, Search Console, or Looker Studio on a **$0** standard property. Use PostHog when users have accounts and you need product funnels, session replay, feature flags, or experiments. PostHog Cloud includes **1 million** analytics events and **5,000** session recordings free every month, with no card for the free tier.",
+  "bottomLine": "These are not clones. GA4 wins for free marketing analytics and native Google links. PostHog wins for product teams that ship weekly and want funnels, replay, and flags in one stack. Many SaaS teams run GA4 on the marketing site and PostHog in the app. If you do not need either full suite, use Fathom for cookieless traffic, DataFast for Stripe revenue by channel, or Hotjar for heatmaps and recordings only.",
   "faq": [
     {
       "question": "PostHog vs GA4: which should I use?",
-      "answer": "Use GA4 for marketing-site traffic, Google Ads attribution, and free reporting at scale. Use PostHog when you need product analytics: identified users, funnels, retention, session replay, and feature flags. Many SaaS teams run GA4 on the marketing site and PostHog in the app."
+      "answer": "Use GA4 for marketing-site traffic, Google Ads attribution, and free reporting at scale. Use PostHog when you need product analytics: identified users, funnels, retention, session replay, feature flags, and experiments. Many SaaS teams run GA4 on the marketing site and PostHog in the app."
     },
     {
-      "question": "PostHog vs Google Analytics: what’s the real difference?",
+      "question": "PostHog vs Google Analytics: what is the real difference?",
       "answer": "Google Analytics 4 is web and campaign analytics in Google’s ecosystem. PostHog is a product analytics suite. They overlap on pageviews, but PostHog is built for in-app behavior and experimentation, while Google Analytics is built for acquisition and media reporting."
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "question": "Is PostHog free?",
-      "answer": "PostHog Cloud includes 1 million analytics events per month free, plus 5,000 session recordings and 1 million feature-flag requests, then usage-based pricing. Standard GA4 has no subscription fee. Compare ongoing costs in the pricing calculator as event volume grows."
+      "answer": "PostHog Cloud includes 1 million analytics events per month free, plus 5,000 session recordings and 1 million feature-flag requests, then usage-based pricing. No card is required for the free tier. Standard GA4 has no subscription fee. Compare ongoing costs in the pricing calculator as event volume grows."
     },
     {
       "question": "Which is better for a SaaS product?",
@@ -33,7 +33,7 @@
     },
     {
       "question": "Can PostHog be self-hosted?",
-      "answer": "Yes. PostHog offers open-source self-hosting for teams that want full data control. Paid-plan features are Cloud-only per PostHog’s self-host docs. GA4 is cloud-only through Google."
+      "answer": "Yes. PostHog offers open-source self-hosting for teams that want full data control. PostHog’s docs say self-hosted deployments are unsupported and paid-plan features are Cloud-only. GA4 is cloud-only through Google."
     },
     {
       "question": "Which script is lighter?",
@@ -43,15 +43,63 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "If weekly questions are which blog posts and campaigns drove visits, stay on [GA4](/tools/google-analytics-4/) or a lighter web tool. Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf weekly questions are activation, retention, flags, or experiments, [PostHog](/tools/posthog/) is the better fit. PostHog Cloud includes **1 million analytics events** and 5,000 session recordings free every month.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}}\n\nIf you only need heatmaps and recordings on a known marketing URL, use [Hotjar](/tools/hotjar/) instead of a full product suite. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nIf you only need cookieless marketing traffic, use [Fathom](/tools/fathom/) or [Plausible](/tools/plausible/) on the brochure site and keep PostHog in the app. Framing for that split is [web analytics vs product analytics](/learn/web-vs-product-analytics/)."
+      "content": "If weekly questions are which blog posts and campaigns drove visits, stay on [Google Analytics 4](/tools/google-analytics-4/) or a lighter web tool. Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of December 30th, 2026.}}\n\nIf weekly questions are activation, retention, flags, or experiments, [PostHog](/tools/posthog/) is the better fit. PostHog Cloud includes **1 million analytics events** and **5,000** session recordings free every month, with no card for the free tier.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of December 30th, 2026.}}\n\nIf you only need cookieless marketing traffic, use [Fathom](/tools/fathom/) or [Plausible](/tools/plausible/) on the brochure site and keep PostHog in the app. Framing for that split is [web analytics vs product analytics](/learn/web-vs-product-analytics/).\n\nIf you only need heatmaps and recordings on a known marketing URL, use [Hotjar](/tools/hotjar/) instead of a full product suite. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nIf the weekly question is which channel produced a paying customer, use [DataFast](/tools/datafast/) rather than building that join in GA4. See [DataFast vs PostHog](/compare/datafast-vs-posthog/)."
+    },
+    {
+      "title": "2026 pricing",
+      "content": "Standard [Google Analytics 4](/tools/google-analytics-4/) is **$0**. Google describes Analytics as free of charge, and Marketing Platform billing lists billable hit volume as zero on a standard property.{{cite:Based on [Google](https://marketingplatform.google.com/about/analytics/)'s website as of December 30th, 2026.}} Consent banners, Tag Manager time, and optional BigQuery storage still sit on the ledger. Limits and hidden costs live in [Is Google Analytics free?](/learn/google-analytics-cost/).\n\n[PostHog](/tools/posthog/) Cloud is free until you pass the monthly allowances. Those allowances are **1 million** analytics events, **5,000** session recordings, and **1 million** feature-flag requests, then usage-based pricing. Experiments bill as feature-flag requests. No card is required for the free tier. One project is free without billing. Additional projects need a payment method, and paid plans include more projects.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of December 30th, 2026.}}\n\nSelf-hosting is available when you want the database on your infrastructure. PostHog’s docs say self-hosted deployments are unsupported and paid-plan features stay on Cloud.{{cite:Based on [PostHog](https://posthog.com/docs/self-host)'s documentation as of December 30th, 2026.}}\n\nRecorded script measurements for both tools sit in **What we measured** on this page.{{cite:Based on [our own benchmark](/benchmarks/) as of October 12th, 2026.}}"
     },
     {
       "title": "Two jobs, two tags",
-      "content": "For a marketing website or blog, GA4 or a privacy tool like Plausible is usually enough. For a SaaS product with user accounts, PostHog fits better. For content sites with ad attribution, GA4 wins. For feature flags and A/B tests, choose PostHog.\n\nPostHog Cloud’s free monthly allowances are **1 million** analytics events, **5,000** session recordings, and **1 million** feature-flag requests, then usage-based pricing. No card is required for the free tier.{{cite:Based on [PostHog](https://posthog.com/pricing)'s website as of November 19th, 2026.}} One project is free without billing. Additional projects require a payment method on file.\n\nSelf-hosting is available when you want the database on your infrastructure. Paid-plan features stay on Cloud per PostHog’s self-host docs.{{cite:Based on [PostHog](https://posthog.com/docs/self-host)'s documentation as of November 19th, 2026.}}"
+      "content": "For a marketing website or blog, GA4 or a privacy tool like [Plausible](/tools/plausible/) is usually enough. For a SaaS product with user accounts, PostHog fits better. For content sites with ad attribution, you can [link Google Ads](https://support.google.com/analytics/answer/9379420) and [link Search Console](https://support.google.com/analytics/answer/10737381) inside GA4.{{cite:Based on [Google](https://support.google.com/analytics/answer/9379420)'s documentation as of December 30th, 2026.}} For feature flags and A/B tests, choose PostHog.\n\nGA4 is not cookieless. [Consent Mode](https://developers.google.com/tag-platform/security/guides/consent) governs how tags behave when users grant or deny consent.{{cite:Based on [Google](https://developers.google.com/tag-platform/security/guides/consent)'s documentation as of December 30th, 2026.}} PostHog can be configured carefully and offers US and EU Cloud regions, but identified users and session replay expand what you collect.\n\nEvent setup primers: [set up events in GA4](/learn/setup-events-ga4/) and [set up events in PostHog](/learn/setup-events-posthog/)."
+    },
+    {
+      "title": "Lighter alternatives",
+      "content": "Skip the full product-analytics suite if the job is smaller than funnels, flags, and in-app retention.\n\n[Fathom](/tools/fathom/) is best when you want cookieless traffic, referrers, and goals. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial that requires a card.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 30th, 2026.}} See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Fathom vs PostHog](/compare/fathom-vs-posthog/).\n\n[DataFast](/tools/datafast/) is best when the weekly question is which marketing channel produced a paid customer. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of December 30th, 2026.}} See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) and [DataFast vs PostHog](/compare/datafast-vs-posthog/).\n\n[Hotjar](/tools/hotjar/) is best when you already know the URL and only need heatmaps, recordings, and surveys. Experience Analytics Free is **$0**. Growth starts at **$39/month** billed annually ($49/month billed monthly).{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 30th, 2026.}} See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/) and [PostHog vs Hotjar](/compare/posthog-vs-hotjar/)."
     }
   ],
-  "afterVerdict": "If you only need heatmaps and session recordings for page-level UX, not full product analytics, look at [Hotjar](https://invite.contentsquare.com/analyticsvs) and our [PostHog vs Hotjar](/compare/posthog-vs-hotjar/) comparison. For the marketing-versus-product split, read [web analytics vs product analytics](/learn/web-vs-product-analytics/).",
+  "afterVerdict": "Visit buttons for Fathom, DataFast, and Hotjar sit in Also consider. Those three programs are affiliate; PostHog and GA4 are not. See our [disclosure](/disclosure/). For the marketing-versus-product split, read [web analytics vs product analytics](/learn/web-vs-product-analytics/).",
+  "alsoConsider": [
+    {
+      "toolId": "fathom",
+      "note": "Fathom is best when you want cookieless pages, referrers, and goals without a product SDK. Use PostHog if you need in-app funnels, flags, or replay.",
+      "compareHref": "/compare/fathom-vs-posthog/",
+      "compareLabel": "Fathom vs PostHog"
+    },
+    {
+      "toolId": "datafast",
+      "note": "DataFast is best when the weekly question is which channel produced a paying customer. Neither GA4 nor PostHog is a Stripe revenue join out of the box.",
+      "compareHref": "/compare/datafast-vs-posthog/",
+      "compareLabel": "DataFast vs PostHog"
+    },
+    {
+      "toolId": "hotjar",
+      "note": "Hotjar is best when you only need heatmaps and recordings on a known URL. Use PostHog if replay must follow product events and flags.",
+      "compareHref": "/compare/posthog-vs-hotjar/",
+      "compareLabel": "PostHog vs Hotjar"
+    }
+  ],
   "relatedLinks": [
+    {
+      "href": "/tools/posthog/",
+      "label": "PostHog profile"
+    },
+    {
+      "href": "/tools/google-analytics-4/",
+      "label": "Google Analytics 4 profile"
+    },
+    {
+      "href": "/learn/google-analytics-cost/",
+      "label": "Is Google Analytics free? Cost and limits"
+    },
+    {
+      "href": "/learn/web-vs-product-analytics/",
+      "label": "Web analytics vs product analytics"
+    },
+    {
+      "href": "/learn/pageviews-vs-events/",
+      "label": "Pageviews vs events"
+    },
     {
       "href": "/compare/posthog-vs-hotjar/",
       "label": "PostHog vs Hotjar for recordings without a full product suite"
@@ -61,14 +109,18 @@
       "label": "PostHog vs Plausible if the site only needs cookieless traffic"
     },
     {
-      "href": "/learn/web-vs-product-analytics/",
-      "label": "Web analytics vs product analytics"
+      "href": "/compare/fathom-vs-posthog/",
+      "label": "Fathom vs PostHog"
     },
     {
-      "href": "/learn/pageviews-vs-events/",
-      "label": "Pageviews vs events"
+      "href": "/compare/datafast-vs-posthog/",
+      "label": "DataFast vs PostHog"
+    },
+    {
+      "href": "/compare/google-analytics-vs-fathom/",
+      "label": "Google Analytics vs Fathom"
     }
   ],
-  "seoTitle": "PostHog vs Google Analytics 4 (2026): Which Should You Use?",
-  "seoDescription": "PostHog vs Google Analytics 4 compared: product vs web analytics, funnels, session replay, pricing and privacy. See when each tool is the right choice."
+  "seoTitle": "PostHog vs Google Analytics (2026): Who Should Use Which?",
+  "seoDescription": "PostHog vs Google Analytics 4 (GA4): who should pick ads and traffic vs product funnels, replay, and flags. 2026 pricing, free tiers, and lighter tools."
 }

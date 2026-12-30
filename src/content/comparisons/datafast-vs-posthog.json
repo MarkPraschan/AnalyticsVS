@@ -53,6 +53,10 @@
     {
       "href": "/tools/posthog/",
       "label": "PostHog profile"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog"
     }
   ],
   "editorialNotes": [

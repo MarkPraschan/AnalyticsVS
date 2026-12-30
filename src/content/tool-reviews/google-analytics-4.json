@@ -130,7 +130,12 @@
     {
       "label": "Google Marketing Platform billing (360 event fees)",
       "url": "https://support.google.com/marketingplatform/answer/9013858",
-      "checkedOn": "2026-12-23"
+      "checkedOn": "2026-12-30"
+    },
+    {
+      "label": "Google Analytics product page",
+      "url": "https://marketingplatform.google.com/about/analytics/",
+      "checkedOn": "2026-12-30"
     }
   ]
 }

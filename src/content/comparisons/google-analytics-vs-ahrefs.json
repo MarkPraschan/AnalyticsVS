@@ -95,6 +95,10 @@
       "label": "Google Analytics vs DataFast"
     },
     {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog for product analytics"
+    },
+    {
       "href": "/learn/best-privacy-first-analytics-tools/",
       "label": "Privacy-first web analytics tools"
     }

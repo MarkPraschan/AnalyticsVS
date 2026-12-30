@@ -81,6 +81,10 @@
       "label": "PostHog vs Hotjar"
     },
     {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog"
+    },
+    {
       "href": "/tools/fathom/",
       "label": "Fathom Analytics profile"
     },

@@ -35,7 +35,7 @@
   "editorialNotes": [
     {
       "title": "How to choose",
-      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, [Fathom](/tools/fathom/) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf cookie banners are why you are shopping, switch to Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies.\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. See our [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) comparison."
+      "content": "If you already live in Google Ads, Search Console, or Looker Studio every week, stay on [GA4](/tools/google-analytics-4/). Standard properties are **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}}\n\nIf you mainly want pages, referrers, and goals without Google’s dashboard, [Fathom](/tools/fathom/) is the simpler paid choice. Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nIf cookie banners are why you are shopping, switch to Fathom rather than buying [Google Analytics 360](/tools/google-analytics-360/). 360 is still Google Analytics with cookies.\n\nIf you mainly want to see which marketing channels bring in paying customers, use [DataFast](/tools/datafast/) instead. See our [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) comparison.\n\nIf weekly questions are activation, retention, flags, or experiments, see [Google Analytics vs PostHog](/compare/google-analytics-vs-posthog/) instead of treating Fathom as a product suite."
     },
     {
       "title": "Privacy vs Google’s stack",
@@ -75,6 +75,10 @@
     {
       "href": "/compare/google-analytics-vs-ahrefs/",
       "label": "Google Analytics vs Ahrefs Web Analytics"
+    },
+    {
+      "href": "/compare/google-analytics-vs-posthog/",
+      "label": "Google Analytics vs PostHog for product analytics"
     }
   ],
   "seoTitle": "Fathom vs Google Analytics 4 (2026): Privacy, Cost, Features",

@@ -31,7 +31,7 @@
         "label": "Experience Platform Pro"
       }
     ],
-    "notes": "Hotjar is sold as Contentsquare Experience Analytics. Limits are monthly sessions, account-wide in one region (not per site). Free is $0 with up to 200,000 sessions. Growth starts at $39/month billed annually ($49/month monthly) for the 7,000 session pack. Pro and Enterprise are custom quotes. Snapshot December 23rd, 2026.",
+    "notes": "Hotjar is sold as Contentsquare Experience Analytics. Limits are monthly sessions, account-wide in one region (not per site). Free is $0 with up to 200,000 sessions. Growth starts at $39/month billed annually ($49/month monthly) for the 7,000 session pack. Pro and Enterprise are custom quotes. Snapshot December 31st, 2026.",
     "projectLimits": {
       "included": 1,
       "billingModel": "tiered",

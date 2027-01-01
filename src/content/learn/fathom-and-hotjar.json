@@ -64,7 +64,8 @@
   ],
   "relatedGuides": [
     "analytics-for-a-saas-startup",
-    "best-privacy-first-analytics-tools"
+    "best-privacy-first-analytics-tools",
+    "best-analytics-for-a-blog"
   ],
   "relatedLinks": [
     {
@@ -122,6 +123,10 @@
     {
       "href": "/learn/cookieless-analytics/",
       "label": "Cookieless analytics primer"
+    },
+    {
+      "href": "/learn/best-analytics-for-a-blog/",
+      "label": "Best analytics for a blog"
     }
   ],
   "toolShortlistHeading": "The complementary stack",
@@ -144,7 +149,7 @@
       "id": "how-to-choose",
       "title": "How to choose",
       "inToc": true,
-      "content": "If you only need pages, referrers, UTMs, and a few goals, use [Fathom](/tools/fathom/) alone. Hosted plans start at **$15/month** for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 28th, 2026.}} You do not need Hotjar to count traffic.\n\nIf a known URL already gets visits but conversion is stuck, add [Hotjar](/tools/hotjar/) on that page. Experience Analytics **Free** is **$0** with heatmaps on up to 200,000 monthly sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}} Keep Fathom for channels.\n\nIf you only need free click and scroll maps and will review them weekly, [Microsoft Clarity](https://clarity.microsoft.com/) is the simpler heatmap tool. Pair it with Fathom the same way. The vendor list is [Hotjar alternatives](/learn/hotjar-alternatives/).\n\nIf replay must follow product events, flags, and experiments, use [PostHog](/tools/posthog/) instead of Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nIf the weekly KPI is which channel produced a paying customer, use [DataFast](/tools/datafast/) for traffic plus Stripe (or similar) revenue. Add Hotjar only on checkout URLs that need a heatmap. See [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nIf Google Ads, Search Console, or Looker Studio is weekly work, stay on [Google Analytics 4](/tools/google-analytics-4/) for traffic, or run GA4 for ads beside Fathom. Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nDo not buy Hotjar session packs just to replace a traffic dashboard. Do not expect Fathom to draw a click map. Layout questions live on [website heatmaps](/learn/website-heatmaps/)."
+      "content": "If you only need pages, referrers, UTMs, and a few goals, use [Fathom](/tools/fathom/) alone. Hosted plans start at **$15/month** for 100,000 pageviews.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of December 28th, 2026.}} You do not need Hotjar to count traffic.\n\nIf a known URL already gets visits but conversion is stuck, add [Hotjar](/tools/hotjar/) on that page. Experience Analytics **Free** is **$0** with heatmaps on up to 200,000 monthly sessions.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of December 28th, 2026.}} Keep Fathom for channels.\n\nIf you only need free click and scroll maps and will review them weekly, [Microsoft Clarity](https://clarity.microsoft.com/) is the simpler heatmap tool. Pair it with Fathom the same way. The vendor list is [Hotjar alternatives](/learn/hotjar-alternatives/).\n\nIf replay must follow product events, flags, and experiments, use [PostHog](/tools/posthog/) instead of Hotjar. See [PostHog vs Hotjar](/compare/posthog-vs-hotjar/).\n\nIf the weekly KPI is which channel produced a paying customer, use [DataFast](/tools/datafast/) for traffic plus Stripe (or similar) revenue. Add Hotjar only on checkout URLs that need a heatmap. See [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nIf Google Ads, Search Console, or Looker Studio is weekly work, stay on [Google Analytics 4](/tools/google-analytics-4/) for traffic, or run GA4 for ads beside Fathom. Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nDo not buy Hotjar session packs just to replace a traffic dashboard. Do not expect Fathom to draw a click map. Layout questions live on [website heatmaps](/learn/website-heatmaps/). If you publish a content blog (posts, newsletter referrers, affiliate clicks) rather than a SaaS landing page, start with [best analytics for a blog](/learn/best-analytics-for-a-blog/) and add Hotjar only on URLs that already rank."
     },
     {
       "id": "snapshot",

@@ -70,7 +70,8 @@
     "google-analytics-4"
   ],
   "relatedGuides": [
-    "analytics-for-a-saas-startup"
+    "analytics-for-a-saas-startup",
+    "best-analytics-for-a-blog"
   ],
   "relatedLinks": [
     {
@@ -108,6 +109,10 @@
     {
       "href": "/learn/web-vs-product-analytics/",
       "label": "Web analytics vs product analytics"
+    },
+    {
+      "href": "/learn/best-analytics-for-a-blog/",
+      "label": "Best analytics for a blog"
     },
     {
       "href": "/calculators/pricing/",
@@ -151,7 +156,7 @@
       "id": "how-to-choose",
       "title": "How to choose",
       "inToc": true,
-      "content": "If you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. Connect Stripe, pass visitor IDs into checkout metadata, and QA one test payment. See [DataFast vs PostHog](/compare/datafast-vs-posthog/) if you also need replay and flags.\n\nIf you mainly want cookieless traffic stats plus a purchase value you send yourself, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Use [Plausible](/tools/plausible/) instead if you already live in that dashboard. Do not assume either tool connects a Stripe API key. Event setup is in [Plausible and Fathom events](/learn/setup-events-plausible-fathom/).\n\nIf Google Ads or BigQuery is the weekly ritual, keep [GA4](/tools/google-analytics-4/) and implement ecommerce `purchase` events. DataFast does not replace Ads linking. Compare [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/).\n\nIf Stripe metrics belong next to product funnels, use [PostHog](/tools/posthog/)’s Stripe warehouse source plus product events.\n\nIf there is no online checkout, skip revenue attribution. Use Fathom or Plausible for traffic. A SaaS choosing the first stack should read [analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/)."
+      "content": "If you mainly want to see which marketing channels bring in paying customers, [DataFast](https://datafa.st/?via=analyticsvs) is the simpler choice. Connect Stripe, pass visitor IDs into checkout metadata, and QA one test payment. See [DataFast vs PostHog](/compare/datafast-vs-posthog/) if you also need replay and flags.\n\nIf you mainly want cookieless traffic stats plus a purchase value you send yourself, [Fathom](https://usefathom.com/ref/U4V5UE) is the simpler paid choice. Use [Plausible](/tools/plausible/) instead if you already live in that dashboard. Do not assume either tool connects a Stripe API key. Event setup is in [Plausible and Fathom events](/learn/setup-events-plausible-fathom/).\n\nIf Google Ads or BigQuery is the weekly ritual, keep [GA4](/tools/google-analytics-4/) and implement ecommerce `purchase` events. DataFast does not replace Ads linking. Compare [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/).\n\nIf Stripe metrics belong next to product funnels, use [PostHog](/tools/posthog/)’s Stripe warehouse source plus product events.\n\nIf there is no online checkout, skip revenue attribution. Use Fathom or Plausible for traffic. A SaaS choosing the first stack should read [analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/). If the weekly question is blog traffic plus affiliate clicks, and you only sometimes sell a course, start with [best analytics for a blog](/learn/best-analytics-for-a-blog/) and add DataFast when Stripe (or similar) is actually the conversion."
     },
     {
       "id": "datafast",

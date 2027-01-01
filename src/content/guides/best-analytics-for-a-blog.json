@@ -1,36 +1,40 @@
 {
-  "title": "Best Analytics for a Blog",
+  "title": "Best Analytics for a Blog in 2027",
   "slug": "best-analytics-for-a-blog",
-  "description": "Best analytics for a blog in 2026: track traffic sources, top posts, and affiliate clicks. Compare Fathom, DataFast, Hotjar, GA4, and Plausible.",
-  "seoTitle": "Best Analytics for a Blog (2026)",
+  "description": "Best analytics for a blog in 2027: Fathom for cookieless traffic, DataFast for revenue, Hotjar for heatmaps. Picks by blogger type, plus free options.",
+  "seoTitle": "Best Analytics for a Blog in 2027 | Fathom, DataFast",
   "answerUnderTitle": "Pick a light analytics tag for a blog: traffic sources, top posts, newsletter campaigns, and affiliate clicks. You do not need GA4 as the only dashboard.",
-  "quickAnswer": "For most independent blogs, [Fathom](/tools/fathom/) or [Plausible](/tools/plausible/) is the default hosted traffic tag. Pick Plausible when automatic outbound-link tracking and $9/month at 10,000 pageviews matter. Pick Fathom when you run several sites and will add a small snippet for affiliate clicks. Add [DataFast](/tools/datafast/) when the blog sells through Stripe, and add [Hotjar](/tools/hotjar/) only for layout on a post that already has traffic.",
+  "quickAnswer": "For most independent blogs, [Fathom](/tools/fathom/) is the cookieless traffic tag for pages, referrers, UTMs, and several sites on one bill; pick [Plausible](/tools/plausible/) instead when automatic outbound-link tracking and the $9 floor at 10,000 pageviews matter more. Add [DataFast](/tools/datafast/) when the blog sells through Stripe (or similar), and add [Hotjar](/tools/hotjar/) only on a post that already has traffic and a layout question. Keep [GA4](/tools/google-analytics-4/) if Search Console or Google Ads is weekly work, or [Ahrefs](/tools/ahrefs/) Web Analytics if the site is already verified there.",
   "keyTakeaways": [
-    "A blog needs sources, top URLs, campaign referrers, and outbound clicks. Heatmaps answer a different question.",
-    "Hosted Fathom is $15/month at 100,000 pageviews with a 7-day trial, no free plan, and custom events that count as pageviews. Plausible Starter is $9/month at 10,000 pageviews with a 30-day trial and no card.",
-    "Plausible and GA4 can auto-track outbound links. DataFast records external_link events. Fathom needs a small trackEvent listener for affiliate URLs.",
-    "The DataFast Starter plan is $9/month at 10,000 events, with a 14-day trial and no card. Hotjar Experience Analytics Growth is $39/month billed yearly or $49/month billed monthly.",
-    "Ahrefs Web Analytics is free up to 1 million events per verified project per month. Paid add-ons start at $99/month up to 5 million events."
+    "Hosted Fathom is $15/month at 100,000 pageviews, with a 7-day trial (card required), no free hosted plan, 50 sites included, and custom events that count as pageviews.",
+    "DataFast Starter is $9/month at 10,000 events, with a 14-day trial and no card. Starter is 1 site, 1 member, and 3 years of retention.",
+    "Hotjar Experience Analytics Free is $0 with heatmaps on up to 200,000 monthly sessions. Growth is $39/month billed yearly or $49/month billed monthly.",
+    "Ahrefs Web Analytics is free up to 1 million events per verified project per month. Paid add-ons start at $99/month up to 5 million events.",
+    "Plausible, DataFast, and GA4 can auto-track outbound clicks. Fathom needs a small trackEvent listener for affiliate URLs."
   ],
   "heroCta": {
     "toolId": "fathom",
-    "headline": "Want cookieless traffic without a 170 KB tag?",
-    "note": "Fathom fits most writers who want pages, referrers, UTMs, and many sites on one bill. Referred Fathom customers get $10 off their first invoice. Add Plausible when outbound clicks should be automatic at the $9 entry, or DataFast when posts should tie to revenue.",
+    "headline": "Want cookieless pages, referrers, and UTMs for a blog?",
+    "note": "Fathom fits most writers who want traffic stats and many sites on one bill. Hosted plans start at $15/month for 100,000 pageviews. Referred Fathom customers get $10 off their first invoice. Add DataFast when posts should tie to revenue, or Hotjar when a ranking post has a layout question.",
     "label": "Try Fathom",
     "afterSection": "how-to-choose"
   },
   "faq": [
     {
-      "question": "What is the best analytics for a blog in 2026?",
+      "question": "What is the best analytics for a blog in 2027?",
       "answer": "A light web-analytics tool that reports sources, top posts, campaigns, and outbound clicks. For most independent blogs that is Fathom or Plausible. Add DataFast if the blog sells. Add Hotjar only for layout. Keep GA4 if you already depend on Google Ads or Search Console."
     },
     {
+      "question": "What is the best analytics for bloggers who want it free?",
+      "answer": "Standard GA4 is $0. Ahrefs Web Analytics is free up to 1 million events per verified project per month. Hotjar Experience Analytics Free is $0 for heatmaps. Microsoft Clarity is a separate $0 heatmap and recording product. Plausible Cloud starts at $9/month, not $0."
+    },
+    {
       "question": "Can I track affiliate clicks without GA4?",
-      "answer": "Yes. Plausible's outbound-links toggle, DataFast external_link and exit-clicks reports, Ahrefs outbound reports, or a Fathom trackEvent listener all cover it. GA4 enhanced measurement is the zero-code Google path when enhanced measurement is on."
+      "answer": "Yes. Plausible’s outbound-links toggle, DataFast external_link events and exit-click reports, Ahrefs outbound reports, or a Fathom trackEvent listener all cover it. GA4 enhanced measurement is the zero-code Google path when enhanced measurement is on."
     },
     {
       "question": "Do I need a cookie banner for blog analytics?",
-      "answer": "Fathom's docs say its embed does not use cookies. DataFast's default script does; its cookieless script is the banner-light option with weaker long-horizon attribution. GA4 and Hotjar or Contentsquare generally imply a consent design. This is not legal advice. Read cookieless analytics."
+      "answer": "Fathom’s docs say its embed does not use cookies. DataFast’s default script does; its cookieless script is the banner-light option with weaker long-horizon attribution. GA4 and Hotjar generally imply a consent design. This is not legal advice. Read the analytics cookie consent primer."
     },
     {
       "question": "Is Hotjar enough as the only analytics on a blog?",
@@ -71,8 +75,28 @@
       "label": "Cookieless analytics primer"
     },
     {
+      "href": "/learn/analytics-cookie-consent/",
+      "label": "Analytics cookie consent: when you need a banner"
+    },
+    {
+      "href": "/learn/fathom-and-hotjar/",
+      "label": "Fathom and Hotjar complementary stack"
+    },
+    {
       "href": "/learn/website-heatmaps/",
       "label": "Website heatmaps"
+    },
+    {
+      "href": "/learn/web-analytics-pricing/",
+      "label": "Web analytics pricing"
+    },
+    {
+      "href": "/learn/hotjar-pricing/",
+      "label": "Hotjar pricing"
+    },
+    {
+      "href": "/learn/stripe-revenue-attribution/",
+      "label": "Stripe revenue attribution"
     },
     {
       "href": "/calculators/pricing/",
@@ -94,23 +118,23 @@
       "bestFor": "Most content blogs that want cookieless traffic, top pages, UTMs, and a light script, with 50 sites on the $15/month 100k plan."
     },
     {
-      "toolId": "plausible",
-      "bestFor": "Blogs that want automatic outbound-link goals and the lowest hosted entry at $9/month for 10k pageviews."
-    },
-    {
       "toolId": "datafast",
       "bestFor": "Blogs that sell courses, SaaS, or digital products and need exit-click reports plus payment attribution."
     },
     {
       "toolId": "hotjar",
       "bestFor": "A second tool when a high-traffic post has visits but the layout, sidebar, or CTA is the question."
+    },
+    {
+      "toolId": "plausible",
+      "bestFor": "Blogs that want automatic outbound-link goals and the lowest hosted entry at $9/month for 10k pageviews."
     }
   ],
   "sections": [
     {
       "id": "verdict",
-      "title": "The short verdict",
-      "content": "The best analytics for a blog is a light pageview tool that answers traffic sources, top posts, newsletter and social referrers, and outbound or affiliate clicks without a 170 KB tag or a heatmap suite as the only dashboard.\n\nIf GA4 feels like overkill for a content site, these are the two hosted tags we would look at first. [Fathom Analytics](https://usefathom.com/ref/U4V5UE) is best when you want cookieless traffic stats and will accept a small `trackEvent` snippet for affiliate links. [Plausible](/tools/plausible/) is best when automatic outbound-link tracking and the $9 entry at 10,000 pageviews matter more than Fathom's 50-site floor. Keep GA4 only when Search Console, Google Ads, or Looker Studio is weekly work.\n\nIf the blog is a revenue funnel through Stripe, courses, or a product, use [DataFast](https://datafa.st/?via=analyticsvs). If a post already ranks but nobody clicks, add [Hotjar](https://invite.contentsquare.com/analyticsvs) for heatmaps. That is a layout tool, not a replacement for traffic analytics.\n\nFor a privacy-tool roundup with self-hosted options, use [best privacy-first analytics tools](/learn/best-privacy-first-analytics-tools/).",
+      "title": "Picks by blogger type",
+      "content": "The best analytics for a blog is a light pageview tool that answers traffic sources, top posts, newsletter and social referrers, and outbound or affiliate clicks without a heatmap suite as the only dashboard.\n\n| If you are… | Start with |\n|---|---|\n| A writer who wants **simple cookieless traffic** | [Fathom](/tools/fathom/) |\n| On a tiny budget and one site, and outbound clicks should be automatic | [Plausible](/tools/plausible/) |\n| Already in Ahrefs for SEO | [Ahrefs](/tools/ahrefs/) Web Analytics (free up to 1M events) |\n| Selling a product, course, or paid newsletter through Stripe or similar | [DataFast](/tools/datafast/) |\n| Trying to fix layout on a post that already ranks | [Hotjar](/tools/hotjar/) beside a traffic tag |\n| Living in Search Console or Google Ads every week | [GA4](/tools/google-analytics-4/) |\n\nIf GA4 feels like overkill for a content site, Fathom and Plausible are the two hosted tags we would look at first. DataFast is the revenue tool. Hotjar is the layout tool. For a privacy-tool roundup with self-hosted options, use [best privacy-first analytics tools](/learn/best-privacy-first-analytics-tools/). The cookieless-plus-heatmaps stack is [Fathom and Hotjar](/learn/fathom-and-hotjar/).",
       "inToc": true
     },
     {
@@ -122,37 +146,49 @@
     {
       "id": "price-at-blog-scale",
       "title": "Price at blog scale",
-      "content": "Run your pageviews through the [pricing calculator](/calculators/pricing/).\n\n| Tool | Public starting price | What the meter is | Blog note |\n|---|---|---|---|\n| Fathom | $15/month at 100k pageviews; 7-day trial, card required; no free plan{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} | Pageviews and custom events count together | Floor is high for a tiny blog; 50 sites included |\n| DataFast | Starter $9/month at 10k events; 14-day trial, no card{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} | Events = pageviews, payments, goals | Starter is 1 site and 1 member |\n| Plausible | Starter $9, Growth $14, Business $19 at 10k pageviews; 30-day trial, no card{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}} | Pageviews and custom events | Cheaper entry than Fathom; outbound bills as events |\n| GA4 | $0 standard; 360 custom, no list price{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} | Not pageview-priced | Cost is consent and script weight |\n| Ahrefs Web Analytics | $0 up to 1M events/project/month; $99/month at 5M{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}} | Events per verified project | Free on verified Ahrefs sites |\n| Hotjar / Contentsquare | Free $0; Growth $39/month yearly or $49/month monthly{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}} | Sessions | Not a traffic-analytics price |\n\nFathom is expensive relative to Plausible under 100,000 pageviews and cheap relative to GA4 ops once you value cookieless collection plus 50 sites.",
+      "content": "Run your pageviews through the [pricing calculator](/calculators/pricing/). The editorial map at 10k, 100k, and 1M is [web analytics pricing](/learn/web-analytics-pricing/).\n\n| Tool | Public starting price | What the meter is | Blog note |\n|---|---|---|---|\n| Fathom | $15/month at 100k pageviews; 7-day trial, card required; no free plan{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of January 1st, 2027.}} | Pageviews and custom events count together | Floor is high for a tiny blog; 50 sites included |\n| DataFast | Starter $9/month at 10k events; 14-day trial, no card{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of January 1st, 2027.}} | Events = pageviews, payments, goals | Starter is 1 site and 1 member |\n| Plausible | Starter $9, Growth $14, Business $19 at 10k pageviews; 30-day trial, no card{{cite:Based on [Plausible](https://plausible.io)'s website as of January 1st, 2027.}} | Pageviews and custom events | Cheaper entry than Fathom; outbound bills as events |\n| GA4 | $0 standard; 360 custom, no list price{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of January 1st, 2027.}} | Not pageview-priced | Cost is consent and script weight |\n| Ahrefs Web Analytics | $0 up to 1M events/project/month; $99/month at 5M{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of January 1st, 2027.}} | Events per verified project | Free on verified Ahrefs sites |\n| Hotjar / Contentsquare | Free $0; Growth $39/month yearly or $49/month monthly{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of January 1st, 2027.}} | Sessions | Not a traffic-analytics price |\n\nFathom is expensive relative to Plausible under 100,000 pageviews and cheap relative to GA4 ops once you value cookieless collection plus 50 sites. Plan-by-plan Fathom bands live on [Fathom pricing](/learn/fathom-pricing/). DataFast event bands live on [DataFast pricing](/learn/datafast-pricing/). Session packs live on [Hotjar pricing](/learn/hotjar-pricing/).",
       "inToc": true
     },
     {
       "id": "how-to-choose",
       "title": "How to choose",
-      "content": "If you mainly want cookieless traffic, top posts, and UTMs on several sites, Fathom is the simpler choice. See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf you mainly want automatic outbound-link tracking and the $9 entry at 10,000 pageviews, Plausible is the simpler choice. See [Plausible vs Fathom](/compare/plausible-vs-fathom/).\n\nIf you mainly want to see which posts bring paying customers, DataFast is the simpler choice. See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) and [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a high-traffic post has visits but the layout, sidebar, or CTA is the question, add Hotjar beside a traffic tag. See [website heatmaps](/learn/website-heatmaps/).\n\nIf Google Ads or Search Console is weekly work, keep GA4. Do not keep it as the only blog dashboard if you will not open the reports.\n\nIf the site is already verified in Ahrefs, Ahrefs Web Analytics is a free cookie-free option up to **1 million events** per project per month.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of December 29th, 2026.}} See [Google Analytics vs Ahrefs](/compare/google-analytics-vs-ahrefs/).",
+      "content": "If you mainly want cookieless traffic, top posts, and UTMs on several sites, Fathom is the simpler choice. See [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/).\n\nIf you mainly want automatic outbound-link tracking and the $9 entry at 10,000 pageviews, Plausible is the simpler choice. See [Plausible vs Fathom](/compare/plausible-vs-fathom/).\n\nIf you mainly want to see which posts bring paying customers, DataFast is the simpler choice. See [Google Analytics vs DataFast](/compare/google-analytics-vs-datafast/) and [Stripe revenue attribution](/learn/stripe-revenue-attribution/).\n\nIf a high-traffic post has visits but the layout, sidebar, or CTA is the question, add Hotjar beside a traffic tag. See [website heatmaps](/learn/website-heatmaps/).\n\nIf Google Ads or Search Console is weekly work, keep GA4. Do not keep it as the only blog dashboard if you will not open the reports.\n\nIf the site is already verified in Ahrefs, Ahrefs Web Analytics is a free cookie-free option up to **1 million events** per project per month.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of January 1st, 2027.}} See [Google Analytics vs Ahrefs](/compare/google-analytics-vs-ahrefs/).",
       "inToc": true
     },
     {
-      "id": "fathom-and-plausible",
-      "title": "Fathom and Plausible",
-      "content": "These are the two we would look at first for a typical independent blog.\n\n### Fathom\n\n[Fathom Analytics](https://usefathom.com/ref/U4V5UE) is best when you want one script, pages, referrers, and UTMs, and you will add the [external-click snippet](https://usefathom.com/docs/events/external-clicks). Hosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}} There is no free hosted plan. Custom events count as pageviews. Measurement docs cover pages, referrers, first-touch referrer, and UTM parameters.{{cite:Based on [Fathom](https://usefathom.com/docs/start/measurement)'s documentation as of November 30th, 2026.}}\n\nUse Plausible instead if outbound clicks should be automatic. Stay on GA4 if Google Ads or Search Console is weekly work.\n\n### Plausible\n\n[Plausible](/tools/plausible/) is best when automatic outbound links and the $9 entry matter. Starter is **$9/month**, Growth is **$14/month**, and Business is **$19/month** at 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of November 30th, 2026.}}\n\nThe main limitation is site count on Starter. Fathom includes 50 sites at the 100,000-pageview stop. Outbound link clicks count toward billable pageviews.{{cite:Based on [Plausible](https://plausible.io/docs/outbound-link-click-tracking)'s documentation as of November 30th, 2026.}}",
+      "id": "fathom",
+      "title": "Fathom",
+      "content": "[Fathom](/tools/fathom/) is best when you want one cookieless script, pages, referrers, and UTMs, and you will add a small snippet for affiliate links.\n\nHosted Fathom starts at **$15/month** for up to 100,000 pageviews, with a 7-day trial.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of January 1st, 2027.}} Yearly billing is 10 times the monthly price. Every plan includes the same features, unlimited team members, cookie-free analytics, UTM tracking, and at least **50** sites. Extra sites are packs of 50 for **$10/month**. Custom events count as pageviews. There is no free hosted plan. A card is required for the trial.\n\nMeasurement docs cover pages, referrers, first-touch referrer, UTM parameters, and entry pages. Conversions are attributed to the entry page even when the event fires later in the session.{{cite:Based on [Fathom](https://usefathom.com/docs/start/measurement)'s documentation as of January 1st, 2027.}}\n\nThe main limitation is outbound clicks. There is no auto outbound toggle in the docs. The [external-click guide](https://usefathom.com/docs/events/external-clicks) shows a manual `fathom.trackEvent()` listener. Those events share the pageview allowance.\n\nUse Plausible instead if outbound clicks should be automatic at the $9 floor. Use DataFast instead if which post paid is the weekly question. Stay on GA4 if Google Ads or Search Console is weekly work. Pair it with Hotjar when a ranking URL needs a heatmap: [Fathom and Hotjar](/learn/fathom-and-hotjar/).",
       "inToc": true
     },
     {
-      "id": "datafast-hotjar-ga4",
-      "title": "DataFast, Hotjar, GA4",
-      "content": "### DataFast\n\n[DataFast](https://datafa.st/?via=analyticsvs) is best when which post paid matters. The Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of November 11th, 2026.}} Starter includes 1 site, 1 member, and 3 years of retention. The tracker records `external_link` events, and exit-click reports return destination URL, unique visitors, and clicks filterable by page or UTM.{{cite:Based on [DataFast](https://datafa.st/docs/api/website/breakdowns/exit-clicks)'s documentation as of November 30th, 2026.}}\n\nUse Fathom instead if you only need cookieless traffic stats. Default DataFast uses cookies unless you switch to cookieless mode.\n\n### Hotjar\n\n[Hotjar](https://invite.contentsquare.com/analyticsvs) is best as a second install after traffic is proven. Experience Analytics Free is **$0**. Growth is **$39/month** billed yearly or **$49/month** billed monthly, with a 15-day Growth trial and no card required.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of November 30th, 2026.}}\n\nClick maps show where on a post people click. They do not replace an outbound-click report with destination URLs. Pair Hotjar with Fathom, Plausible, DataFast, or GA4.\n\n### GA4\n\n[GA4](/tools/google-analytics-4/) is best when Google Ads or Search Console is a weekly habit. Standard GA4 is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of November 30th, 2026.}} Enhanced measurement can fire a click event when a link leaves the current domain.{{cite:Based on [Google](https://support.google.com/analytics/answer/9216061)'s documentation as of November 30th, 2026.}}\n\nThe main limitation is script weight and consent work. Do not keep it as the only blog dashboard if you will not open Explorations.",
+      "id": "datafast",
+      "title": "DataFast",
+      "content": "[DataFast](/tools/datafast/) is best when which post paid matters: courses, memberships, digital products, or a paid newsletter through Stripe, Lemon Squeezy, Polar, Shopify, or similar.{{cite:Based on [DataFast](https://datafa.st/docs/connect-payment-provider)'s documentation as of January 1st, 2027.}}\n\nThe Starter plan is **$9/month** for up to 10,000 events, with a 14-day free trial and no card required.{{cite:Based on [DataFast](https://datafa.st/#pricing)'s website as of January 1st, 2027.}} Growth is **$19/month** at that same 10,000-event band. Starter includes 1 site, 1 member, and 3 years of retention. Growth includes 30 sites, 30 members, and 5+ years of retention. Events are pageviews, payments, and goals, counted together.{{cite:Based on [DataFast](https://datafa.st/tos)'s terms as of January 1st, 2027.}}\n\nThe tracker records `external_link` events. Exit-click reports return destination URL, unique visitors, and clicks, filterable by page or UTM.{{cite:Based on [DataFast](https://datafa.st/docs/api/website/breakdowns/exit-clicks)'s documentation as of January 1st, 2027.}}\n\nThe main limitation is cookies and scope. The default script uses cookies for returning visitors and stronger multi-day revenue matching. The [cookieless script](https://datafa.st/docs/gdpr-cookieless-tracking) avoids cookies for DataFast with weaker long-horizon attribution, because identifiers rotate about every 24 hours.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of January 1st, 2027.}} DataFast has no heatmaps. Use Fathom instead if you only need cookieless traffic stats. See [Fathom vs DataFast](/compare/fathom-vs-datafast/) and [DataFast pricing](/learn/datafast-pricing/).",
+      "inToc": true
+    },
+    {
+      "id": "hotjar",
+      "title": "Hotjar",
+      "content": "[Hotjar](/tools/hotjar/) is best as a second install after traffic is proven. It is sold as Contentsquare Experience Analytics. Click maps show where on a post people click. They do not replace an outbound-click report with destination URLs.\n\nExperience Analytics Free is **$0** forever with up to **200,000** monthly sessions, 1 project, 1 month of analytics data access, and heatmaps included. Replay is sampled at **5% of sessions (max 10,000)**. Growth starts at **$39/month** billed yearly (**$49/month** billed monthly) for 7,000 sessions. Growth adds 13-month data access, 3 projects, zone-based heatmaps, and a higher replay share. New accounts get a **15-day** Growth trial with no payment details.{{cite:Based on [Contentsquare](https://www.contentsquare.com/pricing/)'s website as of January 1st, 2027.}}\n\nThe main limitation is the job. Heatmaps answer layout. They do not tell you which newsletter sent the visit. Pair Hotjar with Fathom, Plausible, DataFast, or GA4. Pack dollars live on [Hotjar pricing](/learn/hotjar-pricing/). Click-map types live on [website heatmaps](/learn/website-heatmaps/).\n\nIf list price must stay $0 and you will review maps weekly, [Microsoft Clarity](https://clarity.microsoft.com/) is a free heatmap and session-recording product. The homepage says free forever with no limits on traffic.{{cite:Based on [Microsoft](https://clarity.microsoft.com/)'s website as of January 1st, 2027.}} Clarity is not in the AnalyticsVS directory, and there is no affiliate link. It is still not a traffic tag.",
+      "inToc": true
+    },
+    {
+      "id": "plausible-ahrefs-ga4",
+      "title": "Plausible, Ahrefs, GA4",
+      "content": "### Plausible\n\n[Plausible](/tools/plausible/) is best when automatic outbound links and the $9 entry matter. Starter is **$9/month**, Growth is **$14/month**, and Business is **$19/month** at 10,000 pageviews, with a 30-day trial and no card required.{{cite:Based on [Plausible](https://plausible.io)'s website as of January 1st, 2027.}} Starter is one site. Growth is up to three sites. Plausible documents no cookies and no persistent identifiers.{{cite:Based on [Plausible](https://plausible.io)'s website as of January 1st, 2027.}}\n\nOutbound link tracking is a site-settings toggle. It adds a goal named Outbound Link: Click. Those events count toward billable pageviews.{{cite:Based on [Plausible](https://plausible.io/docs/outbound-link-click-tracking)'s documentation as of January 1st, 2027.}}\n\nThe main limitation is site count on Starter. Fathom includes 50 sites at the 100,000-pageview stop.\n\n### Ahrefs Web Analytics\n\n[Ahrefs](/tools/ahrefs/) Web Analytics is best when the blog is already verified in Ahrefs. It is cookie-free, and the product page documents outbound-link capture.{{cite:Based on [Ahrefs](https://ahrefs.com/web-analytics)'s website as of January 1st, 2027.}} With a free account you can track up to **1 million events** per project per month. Paid add-ons start at **$99/month** up to 5 million events.{{cite:Based on [Ahrefs](https://docs.ahrefs.com/en/web-analytics/docs/introduction)'s documentation as of January 1st, 2027.}} Page views, link clicks, form submissions, and custom events count; bot events do not.\n\nThe main limitation is the Ahrefs workflow. It is a companion to SEO, not a Stripe join and not a heatmap tool.\n\n### GA4\n\n[GA4](/tools/google-analytics-4/) is best when Google Ads or Search Console is a weekly habit. Google’s setup docs describe insights on a website or app at no cost.{{cite:Based on [Google](https://support.google.com/analytics/answer/9304153)'s documentation as of January 1st, 2027.}} For a standard property, billable hit volume is **$0**.{{cite:Based on [Google](https://support.google.com/marketingplatform/answer/9013858)'s documentation as of January 1st, 2027.}} Enhanced measurement can fire a click event when a link leaves the current domain.{{cite:Based on [Google](https://support.google.com/analytics/answer/9216061)'s documentation as of January 1st, 2027.}}\n\nThe main limitation is script weight and consent work. Do not keep it as the only blog dashboard if you will not open Explorations. Banner design lives on [analytics cookie consent](/learn/analytics-cookie-consent/).",
       "inToc": true
     },
     {
       "id": "affiliate-and-outbound-clicks",
       "title": "Affiliate clicks",
-      "content": "This is where blog analytics usually splits. Count clicks on Amazon, sponsor, or newsletter-host links by destination and by the post they sat on.\n\nPlausible outbound-link tracking is a site-settings toggle that adds a goal named Outbound Link: Click and counts those events toward billable pageviews.{{cite:Based on [Plausible](https://plausible.io/docs/outbound-link-click-tracking)'s documentation as of November 30th, 2026.}}\n\nGA4 enhanced measurement fires a click event when a link leaves the current domain.{{cite:Based on [Google](https://support.google.com/analytics/answer/9216061)'s documentation as of November 30th, 2026.}}\n\nOn DataFast, the tracker records `external_link` events and exit-click reports.{{cite:Based on [DataFast](https://datafa.st/docs/api/website/breakdowns/exit-clicks)'s documentation as of November 30th, 2026.}}\n\nOn Fathom there is no auto outbound toggle in the docs. The [external-click guide](https://usefathom.com/docs/events/external-clicks) shows a manual `fathom.trackEvent()` listener. Those events share the pageview allowance.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of November 30th, 2026.}}\n\nHotjar click maps show where people click. They do not replace an outbound-click report with destination URLs.",
-      "inToc": true
+      "content": "This is where blog analytics usually splits. Count clicks on Amazon, sponsor, or newsletter-host links by destination and by the post they sat on.\n\nPlausible outbound-link tracking is a site-settings toggle that adds a goal named Outbound Link: Click and counts those events toward billable pageviews.{{cite:Based on [Plausible](https://plausible.io/docs/outbound-link-click-tracking)'s documentation as of January 1st, 2027.}}\n\nGA4 enhanced measurement fires a click event when a link leaves the current domain.{{cite:Based on [Google](https://support.google.com/analytics/answer/9216061)'s documentation as of January 1st, 2027.}}\n\nOn DataFast, the tracker records `external_link` events and exit-click reports.{{cite:Based on [DataFast](https://datafa.st/docs/api/website/breakdowns/exit-clicks)'s documentation as of January 1st, 2027.}}\n\nOn Fathom there is no auto outbound toggle in the docs. The [external-click guide](https://usefathom.com/docs/events/external-clicks) shows a manual `fathom.trackEvent()` listener. Those events share the pageview allowance.{{cite:Based on [Fathom](https://usefathom.com/pricing)'s website as of January 1st, 2027.}}\n\nHotjar click maps show where people click. They do not replace an outbound-click report with destination URLs.",
+      "inToc": false
     },
     {
       "id": "privacy-banners-and-script-weight",
       "title": "Privacy and script weight",
-      "content": "Blogs often already load comments, ads, fonts, and a consent platform. Cookieless collection can reduce analytics-specific banner pressure. This is not legal advice. The [cookieless analytics](/learn/cookieless-analytics/) primer covers banners. [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) is the shortlist when consent or transfers are why you want off GA4.\n\nFathom's embed script does not use cookies.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of November 30th, 2026.}} Other scripts on the page may still need a banner.\n\nDataFast's default script uses cookies for returning visitors. The [cookieless script](https://datafa.st/docs/gdpr-cookieless-tracking) avoids cookies for DataFast with weaker multi-day revenue matching. Identifiers in that mode rotate about every 24 hours.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of November 30th, 2026.}}\n\nGA4 uses cookies and Google's advertising stack. Plan for Consent Mode where you operate. Hotjar session replay and heatmaps are not a cookieless traffic tool.\n\nRecorded script weight (AnalyticsVS fixtures, Slow 4G):\n\n| Tool | Transfer size |\n|---|---|\n| Fathom (Oct 2026) | 2,757 bytes |\n| DataFast (Sep 2026) | 6,579 bytes |\n| GA4 gtag (Sep 2026) | 174,602 bytes |\n\nAhrefs claims a 2 KB script on its product page. We do not have a recorded AnalyticsVS benchmark for it.",
+      "content": "Blogs often already load comments, ads, fonts, and a consent platform. Cookieless collection can reduce analytics-specific banner pressure. This is not legal advice. The [cookieless analytics](/learn/cookieless-analytics/) primer covers banners. [Analytics cookie consent](/learn/analytics-cookie-consent/) is the practical map. [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) is the shortlist when consent or transfers are why you want off GA4.\n\nFathom’s embed script does not use cookies.{{cite:Based on [Fathom](https://usefathom.com/docs/troubleshooting/cookies)'s documentation as of January 1st, 2027.}} Other scripts on the page may still need a banner.\n\nDataFast’s default script uses cookies for returning visitors. The cookieless script avoids cookies for DataFast with weaker multi-day revenue matching. Identifiers in that mode rotate about every 24 hours.{{cite:Based on [DataFast](https://datafa.st/docs/gdpr-cookieless-tracking)'s documentation as of January 1st, 2027.}}\n\nGA4 uses cookies and Google’s advertising stack. Plan for Consent Mode where you operate. Hotjar session replay and heatmaps are not a cookieless traffic tool.\n\nRecorded script weight lives in the What we measured table on this page. Ahrefs claims a 2 KB script on its product page.{{cite:Based on [Ahrefs](https://ahrefs.com/web-analytics)'s website as of January 1st, 2027.}} We do not have a recorded AnalyticsVS benchmark for it.",
       "inToc": false
     }
   ]

@@ -69,7 +69,8 @@
   ],
   "relatedGuides": [
     "ga4-alternatives-gdpr",
-    "best-privacy-first-analytics-tools"
+    "best-privacy-first-analytics-tools",
+    "best-analytics-for-a-blog"
   ],
   "relatedLinks": [
     {
@@ -95,6 +96,10 @@
     {
       "href": "/learn/fathom-and-hotjar/",
       "label": "Fathom and Hotjar complementary stack"
+    },
+    {
+      "href": "/learn/best-analytics-for-a-blog/",
+      "label": "Best analytics for a blog"
     },
     {
       "href": "/compare/google-analytics-vs-fathom/",
@@ -135,7 +140,7 @@
       "id": "how-to-choose",
       "title": "How to choose",
       "inToc": true,
-      "content": "If you only need pages, referrers, UTMs, and goals on a marketing or content site, use a cookieless tag and skip an analytics-only consent-management platform. Fathom is the usual hosted pick when you run many sites. Plausible is the simpler $9 floor at 10,000 pageviews on one site.\n\nIf you need Stripe (or similar) revenue by channel and can accept weaker multi-day identity, use DataFast’s cookieless script. If delayed conversions are the weekly KPI, keep DataFast’s default cookies and plan a banner.\n\nIf you need click maps and session recordings, use Hotjar and treat the heatmap and recording script as a consent project. Pair it with cookieless traffic stats instead of using Hotjar as your only analytics. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nIf Google Ads remarketing or Consent Mode is weekly work, keep GA4, implement a CMP, and accept modeled data when visitors reject the banner. For an exit that drops the Google tag, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) and [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/). Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nPrice the SaaS line separately in [web analytics pricing](/learn/web-analytics-pricing/)."
+      "content": "If you only need pages, referrers, UTMs, and goals on a marketing or content site, use a cookieless tag and skip an analytics-only consent-management platform. Fathom is the usual hosted pick when you run many sites. Plausible is the simpler $9 floor at 10,000 pageviews on one site.\n\nIf you need Stripe (or similar) revenue by channel and can accept weaker multi-day identity, use DataFast’s cookieless script. If delayed conversions are the weekly KPI, keep DataFast’s default cookies and plan a banner.\n\nIf you need click maps and session recordings, use Hotjar and treat the heatmap and recording script as a consent project. Pair it with cookieless traffic stats instead of using Hotjar as your only analytics. See [Google Analytics vs Hotjar](/compare/google-analytics-vs-hotjar/).\n\nIf Google Ads remarketing or Consent Mode is weekly work, keep GA4, implement a CMP, and accept modeled data when visitors reject the banner. For an exit that drops the Google tag, read [GA4 alternatives for GDPR](/learn/ga4-alternatives-gdpr/) and [how to migrate Google Analytics to Fathom](/learn/switch-google-analytics-to-fathom/). Compare [Google Analytics vs Fathom](/compare/google-analytics-vs-fathom/) and [Fathom vs DataFast](/compare/fathom-vs-datafast/).\n\nPrice the SaaS line separately in [web analytics pricing](/learn/web-analytics-pricing/). If the site is a blog and the job is sources, top posts, and affiliate clicks with a light tag, use [best analytics for a blog](/learn/best-analytics-for-a-blog/) instead of stretching this consent map."
     },
     {
       "id": "snapshot",

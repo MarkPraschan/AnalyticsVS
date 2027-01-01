@@ -65,7 +65,8 @@
     "plausible"
   ],
   "relatedGuides": [
-    "analytics-for-a-saas-startup"
+    "analytics-for-a-saas-startup",
+    "best-analytics-for-a-blog"
   ],
   "relatedLinks": [
     {
@@ -107,6 +108,10 @@
     {
       "href": "/learn/fathom-and-hotjar/",
       "label": "Fathom and Hotjar complementary stack"
+    },
+    {
+      "href": "/learn/best-analytics-for-a-blog/",
+      "label": "Best analytics for a blog"
     },
     {
       "href": "/learn/analytics-script-performance/",
@@ -172,7 +177,7 @@
     {
       "id": "when-to-add-a-heatmap",
       "title": "When it's worth it",
-      "content": "Add a heatmap tool when all of these are true.\n\nA page already gets meaningful traffic according to your web analytics tool.\n\nA conversion on that page is stuck, and you cannot see why from events alone.\n\nSomeone on the team will watch recordings or heatmaps on a schedule, not install and forget.\n\nSkip it when you are still guessing which URL matters, when the site is mostly an API, or when policy forbids recording page content.\n\nSaaS startups often need product events more than click maps. Start with [how to choose analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/), then add Hotjar for a few marketing URLs if UX owns those pages.",
+      "content": "Add a heatmap tool when all of these are true.\n\nA page already gets meaningful traffic according to your web analytics tool.\n\nA conversion on that page is stuck, and you cannot see why from events alone.\n\nSomeone on the team will watch recordings or heatmaps on a schedule, not install and forget.\n\nSkip it when you are still guessing which URL matters, when the site is mostly an API, or when policy forbids recording page content.\n\nSaaS startups often need product events more than click maps. Start with [how to choose analytics for a SaaS startup](/learn/analytics-for-a-saas-startup/), then add Hotjar for a few marketing URLs if UX owns those pages.\n\nA blog post that already ranks but nobody clicks the in-content CTA is a common case. Traffic plus heatmap picks for that job live on [best analytics for a blog](/learn/best-analytics-for-a-blog/).",
       "inToc": true
     },
     {
